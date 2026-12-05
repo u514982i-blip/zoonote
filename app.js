@@ -125,10 +125,12 @@ function animalByName(name) {
   }
   return animalIndex.map.get(name) || null;
 }
+// Wikimedia のサムネイルは幅を指定できる。小さく出すところは小さい画像を使う
+const thumb = (url, w) => (url && url.includes('/thumb/') ? url.replace(/\/\d+px-/, `/${w}px-`) : url);
 const imgTag = (src, alt = '', extra = '') => `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async" ${extra}>`;
 function animalBadge(name, size = 40) {
   const a = animalByName(name);
-  if (a?.photoUrl) return `<span class="ani" style="width:${size}px;height:${size}px">${imgTag(a.photoUrl, '', `width="${size}" height="${size}"`)}</span>`;
+  if (a?.photoUrl) return `<span class="ani" style="width:${size}px;height:${size}px">${imgTag(thumb(a.photoUrl, 250), '', `width="${size}" height="${size}"`)}</span>`;
   const kind = faceFor(name);
   if (kind) return face(kind, size);
   const bg = PASTELS[hashIndex(name, PASTELS.length)];
@@ -205,6 +207,23 @@ async function refreshData(announce) {
   }
 }
 
+// 写真を空いている時間に先に読んでおく（Service Worker が端末に保存するので、次からはすぐ出る）
+function prefetchPhotos() {
+  if (prefetchPhotos.done || !('serviceWorker' in navigator) || navigator.connection?.saveData) return;
+  prefetchPhotos.done = true;
+  const urls = [
+    ...zoos().map(z => z.photoUrl).filter(Boolean),
+    ...zoos().map(z => thumb(z.photoUrl, 250)).filter(Boolean),
+    ...(state.data?.animals || []).map(a => thumb(a.photoUrl, 250)).filter(Boolean),
+  ];
+  const key = 'zn-prefetch-' + (state.data?.version || '') + urls.length;
+  if (localStorage.getItem('zn-prefetched') === key) return;
+  let i = 0;
+  const worker = async () => { while (i < urls.length) { const u = urls[i++]; try { await fetch(u, { mode: 'no-cors' }); } catch (e) { /* 次へ */ } } };
+  const start = () => Promise.all([worker(), worker(), worker()]).then(() => localStorage.setItem('zn-prefetched', key));
+  (window.requestIdleCallback || ((f) => setTimeout(f, 3000)))(start, { timeout: 5000 });
+}
+
 async function loadRecords() {
   const list = await db.all();
   state.records = new Map(list.map(r => [r.zooId, r]));
@@ -216,7 +235,7 @@ function pic(zooId, { rec, cls = '', size = 56 } = {}) {
   const cover = r?.photos?.[0]?.blob;
   if (cover) return `<img src="${blobUrl(cover)}" alt="">`;
   const z = zooById(zooId);
-  if (z?.photoUrl) return imgTag(z.photoUrl);
+  if (z?.photoUrl) return imgTag(size >= 90 ? z.photoUrl : thumb(z.photoUrl, 250));
   const kind = zooFaceKind(zooId);
   if (kind) return face(kind, size);
   const top = highlightsOf(zooId)[0];
@@ -928,5 +947,6 @@ window.addEventListener('hashchange', () => {
     for (const r of pending) await syncRecord(r);
   } else if ('serviceWorker' in navigator && location.protocol === 'https:') {
     navigator.serviceWorker.register('sw.js').catch(() => {});
+    navigator.serviceWorker.ready.then(() => setTimeout(prefetchPhotos, 2500));
   }
 })();
