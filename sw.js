@@ -1,5 +1,5 @@
 // 電波が弱い園内でも開けるように、アプリ本体を端末に保存しておく
-const CACHE = 'zoonote-v3';
+const CACHE = 'zoonote-v4';
 const FILES = [
   './', 'index.html', 'styles.css', 'app.js', 'db.js', 'illust.js', 'map.js', 'map-data.js',
   'data/zoos.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-180.png',
