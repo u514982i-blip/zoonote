@@ -180,6 +180,14 @@ function locate() {
   });
 }
 
+// シートの見出しの違いをそろえる（図鑑の「動物名」は animal で届くため）
+function normalize(d) {
+  if (!d) return d;
+  for (const a of d.animals || []) { if (!a.name && a.animal) a.name = a.animal; }
+  for (const z of d.zoos || []) { if (!z.kind && z['種別']) z.kind = z['種別']; }
+  return d;
+}
+
 async function loadData() {
   const cached = localStorage.getItem('zn-data');
   if (cached) { try { state.data = JSON.parse(cached); } catch (e) { /* 壊れていたら読み直す */ } }
@@ -188,6 +196,7 @@ async function loadData() {
     const res = await fetch('data/zoos.json');
     state.data = await res.json();
   }
+  normalize(state.data);
   if (IS_GAS) return;
   refreshData(false);
 }
@@ -197,7 +206,7 @@ async function refreshData(announce) {
   try {
     const json = await api.data();
     if (json.ok && json.zoos?.length) {
-      state.data = json;
+      state.data = normalize(json);
       localStorage.setItem('zn-data', JSON.stringify(json));
       if (announce) toast(`園のデータを更新しました（${json.zoos.length}園）`);
       render();
@@ -434,7 +443,7 @@ function viewZukan() {
   const zoosOf = (id) => [...new Set(hls.filter(h => h.animalId === id).map(h => h.zooId))];
   const list = (state.data?.animals || []).map(a => ({ a, zs: zoosOf(a.id) }))
     .map(x => ({ ...x, met: x.zs.some(isVisited) }))
-    .sort((x, y) => (Number(y.a.rarity) || 0) - (Number(x.a.rarity) || 0) || x.a.name.localeCompare(y.a.name, 'ja'));
+    .sort((x, y) => (Number(y.a.rarity) || 0) - (Number(x.a.rarity) || 0) || String(x.a.name).localeCompare(String(y.a.name), 'ja'));
   const met = list.filter(x => x.met).length;
   const f = state.zukanFilter || 'all';
   const shown = list.filter(x => f === 'all' || (f === 'met' ? x.met : !x.met));

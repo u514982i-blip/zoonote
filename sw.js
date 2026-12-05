@@ -1,5 +1,5 @@
 // 電波が弱い園内でも開けるように、アプリ本体を端末に保存しておく
-const CACHE = 'zoolog-v6';
+const CACHE = 'zoolog-v7';
 const IMG_CACHE = 'zoolog-img-v1';
 const FILES = [
   './', 'index.html', 'styles.css', 'app.js', 'db.js', 'illust.js', 'map.js', 'map-data.js',
