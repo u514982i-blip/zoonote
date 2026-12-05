@@ -13,12 +13,12 @@
    "lat": 43.0514,
    "lng": 141.3074,
    "opened": "1951",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 22.5,
+   "scale": "大",
+   "species": 169,
    "feature": "札幌の街なかにある北海道でいちばん古い動物園。ホッキョクグマ館の水中トンネルや、群れで暮らすアジアゾウの展示が見どころ。",
    "url": "https://www.city.sapporo.jp/zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maruyama_Zoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Maruyama_Zoo.jpg/500px-Maruyama_Zoo.jpg",
    "photoCredit": "撮影: モンモン / Public domain / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -37,7 +37,7 @@
    "species": 100,
    "feature": "動物本来の動きを引き出す「行動展示」を日本で初めて取り入れた、日本最北の動物園。",
    "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asahiyama_zoo_entrance.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Asahiyama_zoo_entrance.jpg/500px-Asahiyama_zoo_entrance.jpg",
    "photoCredit": "撮影: 欅 (Keyaki) / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -56,7 +56,7 @@
    "species": "",
    "feature": "阿寒の森に囲まれた広い園。タンチョウやシマフクロウなど、北海道の希少な鳥の保護と繁殖に力を入れている。",
    "url": "https://www.city.kushiro.lg.jp/zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kushiro-City-Zoo.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Kushiro-City-Zoo.JPG/500px-Kushiro-City-Zoo.JPG",
    "photoCredit": "撮影: Uruya / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -75,7 +75,7 @@
    "species": "",
    "feature": "帯広の緑ヶ丘公園にある十勝の動物園。冬にも開園する日があり、雪の中で過ごす動物たちが見られる。",
    "url": "https://www.city.obihiro.hokkaido.jp/zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Obihiro_ZOO.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Obihiro_ZOO.jpg/500px-Obihiro_ZOO.jpg",
    "photoCredit": "撮影: カイロス / Public domain / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -94,7 +94,7 @@
    "species": 6,
    "feature": "登別温泉からロープウェイで登る山の上の施設。たくさんのエゾヒグマを間近に見られる、クマ専門の牧場。",
    "url": "https://bearpark.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E3%81%AE%E3%81%BC%E3%82%8A%E3%81%B9%E3%81%A4%E3%82%AF%E3%83%9E%E7%89%A7%E5%A0%B41.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/%E3%81%AE%E3%81%BC%E3%82%8A%E3%81%B9%E3%81%A4%E3%82%AF%E3%83%9E%E7%89%A7%E5%A0%B41.jpg/500px-%E3%81%AE%E3%81%BC%E3%82%8A%E3%81%B9%E3%81%A4%E3%82%AF%E3%83%9E%E7%89%A7%E5%A0%B41.jpg",
    "photoCredit": "撮影: Kinden K / CC BY-SA 2.0 / Wikimedia Commons",
    "kind": "ふれあい施設"
   },
@@ -132,8 +132,8 @@
    "species": "",
    "feature": "盛岡の森の中にある動物園。2023年に「ZOOMO（ズーモ）」としてリニューアルし、森を生かした展示に生まれ変わった。",
    "url": "https://zoomo.co.jp/",
-   "photoUrl": "",
-   "photoCredit": "",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Morioka_zoological_park%2C_Iwate%2C_Japan_%288718026331%29.jpg/500px-Morioka_zoological_park%2C_Iwate%2C_Japan_%288718026331%29.jpg",
+   "photoCredit": "撮影: pelican from Tokyo / CC BY-SA 2.0 / Wikimedia Commons",
    "kind": "動物園"
   },
   {
@@ -146,12 +146,12 @@
    "lat": 38.8099,
    "lng": 141.2589,
    "opened": "2008",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 12.3,
+   "scale": "中",
+   "species": 70,
    "feature": "東北地方で数少ないサファリパーク。バスや自家用車でライオンなどの猛獣エリアを回れる。",
    "url": "https://www.iwate-safari.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Iwate_Safari_Park_1.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Iwate_Safari_Park_1.jpg/500px-Iwate_Safari_Park_1.jpg",
    "photoCredit": "撮影: Ebiebi2 / CC0 / Wikimedia Commons",
    "kind": "サファリ"
   },
@@ -170,7 +170,7 @@
    "species": 130,
    "feature": "仙台市街を見下ろす八木山にある東北最大級の動物園。地下鉄の駅の目の前にあり行きやすい。",
    "url": "https://www.city.sendai.jp/kensetsu/yagiyama/index.html",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yagiyama_Zoological_Park_Fujisaki_No_Mori.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Yagiyama_Zoological_Park_Fujisaki_No_Mori.jpg/500px-Yagiyama_Zoological_Park_Fujisaki_No_Mori.jpg",
    "photoCredit": "撮影: 広瀬川 / CC0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -186,10 +186,10 @@
    "opened": "1990",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 6,
    "feature": "放し飼いのキツネが100頭以上いる、世界でも珍しいキツネの施設。海外からの観光客にも人気。",
    "url": "http://zao-fox-village.com",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kitsune_mura_H26Dec13.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Kitsune_mura_H26Dec13.JPG/500px-Kitsune_mura_H26Dec13.JPG",
    "photoCredit": "撮影: Piccolist / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "ふれあい施設"
   },
@@ -203,12 +203,12 @@
    "lat": 39.6722,
    "lng": 140.0774,
    "opened": "1973",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 15,
+   "scale": "中",
+   "species": 93,
    "feature": "「あきぎんオモリンの森」の愛称をもつ秋田の動物園。ニホンイヌワシの繁殖など、希少な動物の保全に取り組んでいる。",
    "url": "https://www.city.akita.lg.jp/zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance_gate_of_the_Akita_Omoriyama_Zoo_20260628c.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Entrance_gate_of_the_Akita_Omoriyama_Zoo_20260628c.jpg/500px-Entrance_gate_of_the_Akita_Omoriyama_Zoo_20260628c.jpg",
    "photoCredit": "撮影: 掬茶 / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -227,7 +227,7 @@
    "species": "",
    "feature": "1953年開園の町営の小さな動物園。入園無料で、地元の子どもたちに親しまれている。",
    "url": "",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kahoku_Town_Children%27s_Zoo_1.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Kahoku_Town_Children%27s_Zoo_1.jpg/500px-Kahoku_Town_Children%27s_Zoo_1.jpg",
    "photoCredit": "撮影: Ebiebi2 / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "ふれあい施設"
   },
@@ -241,12 +241,12 @@
    "lat": 37.6386,
    "lng": 140.3667,
    "opened": "1978",
-   "areaHa": "",
-   "scale": "要確認",
+   "areaHa": 150,
+   "scale": "特大",
    "species": 140,
    "feature": "東北最大級のサファリパーク。マイカーやサファリバスで動物の間を走り、エサやり体験もできる。",
    "url": "http://tohoku-safaripark.co.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9D%B1%E5%8C%97%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%91%E3%83%BC%E3%82%AF%E5%85%A5%E5%8F%A3.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/%E6%9D%B1%E5%8C%97%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%91%E3%83%BC%E3%82%AF%E5%85%A5%E5%8F%A3.jpg/500px-%E6%9D%B1%E5%8C%97%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%91%E3%83%BC%E3%82%AF%E5%85%A5%E5%8F%A3.jpg",
    "photoCredit": "撮影: Akikotohokusafari / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "サファリ"
   },
@@ -262,10 +262,10 @@
    "opened": "1957",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 100,
    "feature": "太平洋を見わたす神峰公園にある茨城県唯一の動物園。チンパンジーの森など、動物との距離が近い展示に力を入れている。",
    "url": "https://www.city.hitachi.lg.jp/zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaminezoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Kaminezoo.jpg/500px-Kaminezoo.jpg",
    "photoCredit": "CC BY 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -284,7 +284,7 @@
    "species": 90,
    "feature": "遊園地もある民営の動物園。動物へのエサやり体験が多く、家族で一日楽しめる。",
    "url": "http://www.utsunomiya-zoo.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gate_of_Utsunomiya_Zoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Gate_of_Utsunomiya_Zoo.jpg/500px-Gate_of_Utsunomiya_Zoo.jpg",
    "photoCredit": "撮影: Indiana jo / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -303,7 +303,7 @@
    "species": "",
    "feature": "那須高原にある大型の動物テーマパーク。屋内の「王国タウン」と屋外の「王国ファーム」に分かれ、雨の日も楽しめる。",
    "url": "https://nasu-oukoku.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nasu_Animal_Kingdom_20091101_0906.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Nasu_Animal_Kingdom_20091101_0906.jpg/500px-Nasu_Animal_Kingdom_20091101_0906.jpg",
    "photoCredit": "撮影: Kanohara / Public domain / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -322,7 +322,7 @@
    "species": 70,
    "feature": "那須高原のサファリパーク。ライオンバスなど、動物にエサをあげながら回るバスが人気。",
    "url": "https://www.nasusafari.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nasu_SafariPark%27s_lion_bus.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Nasu_SafariPark%27s_lion_bus.jpg/500px-Nasu_SafariPark%27s_lion_bus.jpg",
    "photoCredit": "撮影: Yuko Honda / CC BY-SA 2.0 / Wikimedia Commons",
    "kind": "サファリ"
   },
@@ -341,7 +341,7 @@
    "species": 100,
    "feature": "約100種の動物がいる関東最大級のサファリパーク。マイカーで回れるほか、ウォーキングサファリもある。",
    "url": "https://www.safari.co.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E3%83%99%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%88%E3%83%A9%EF%BC%90%EF%BC%97%EF%BC%90%EF%BC%98%EF%BC%91%EF%BC%94%E7%BE%A4%E9%A6%AC%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF%EF%BC%91.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/%E3%83%99%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%88%E3%83%A9%EF%BC%90%EF%BC%97%EF%BC%90%EF%BC%98%EF%BC%91%EF%BC%94%E7%BE%A4%E9%A6%AC%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF%EF%BC%91.jpg/500px-%E3%83%99%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%88%E3%83%A9%EF%BC%90%EF%BC%97%EF%BC%90%EF%BC%98%EF%BC%91%EF%BC%94%E7%BE%A4%E9%A6%AC%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF%EF%BC%91.jpg",
    "photoCredit": "撮影: Ｋａｔｕｕｙａ / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "サファリ"
   },
@@ -357,10 +357,10 @@
    "opened": "1953",
    "areaHa": 4.1,
    "scale": "小",
-   "species": "",
+   "species": 67,
    "feature": "入園無料の市営動物園。となりに遊園地があり、ペンギンやキリンなど人気の動物に気軽に会える。",
    "url": "http://www.city.kiryu.lg.jp/zoo/index.html",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%A1%90%E7%94%9F%E3%81%8C%E5%B2%A1%E5%85%AC%E5%9C%92_%E9%81%8A%E5%9C%92%E5%9C%B0%E5%85%A8%E6%99%AF.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/%E6%A1%90%E7%94%9F%E3%81%8C%E5%B2%A1%E5%85%AC%E5%9C%92_%E9%81%8A%E5%9C%92%E5%9C%B0%E5%85%A8%E6%99%AF.JPG/500px-%E6%A1%90%E7%94%9F%E3%81%8C%E5%B2%A1%E5%85%AC%E5%9C%92_%E9%81%8A%E5%9C%92%E5%9C%B0%E5%85%A8%E6%99%AF.JPG",
    "photoCredit": "撮影: Salt256 / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -379,7 +379,7 @@
    "species": 160,
    "feature": "比企丘陵の森を生かした広い園。動物との距離が近いウォークイン展示や、乳しぼり・乗馬などの体験が多い。",
    "url": "https://www.parks.or.jp/sczoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kodomo-shizen-zoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kodomo-shizen-zoo.jpg/500px-Kodomo-shizen-zoo.jpg",
    "photoCredit": "撮影: Miyarin / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -393,12 +393,12 @@
    "lat": 36.0201,
    "lng": 139.7197,
    "opened": "1981",
-   "areaHa": "",
-   "scale": "要確認",
+   "areaHa": 54,
+   "scale": "特大",
    "species": "",
    "feature": "動物園・遊園地・プールがひとつになった大型のテーマパーク。ホワイトタイガーなど珍しい動物にも会える。",
    "url": "https://www.tobuzoo.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferris_wheel_in_Tobu_Zoo_Park_001.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Ferris_wheel_in_Tobu_Zoo_Park_001.jpg/500px-Ferris_wheel_in_Tobu_Zoo_Park_001.jpg",
    "photoCredit": "撮影: Ocdp / CC0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -417,7 +417,7 @@
    "species": "",
    "feature": "大宮公園の中にある入園無料の小動物園。サルの仲間や鳥など、小さな動物を間近に見られる。",
    "url": "https://www.pref.saitama.lg.jp/omiya-park/shisetsu.html",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Omiya_Park_20240117_01.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Omiya_Park_20240117_01.jpg/500px-Omiya_Park_20240117_01.jpg",
    "photoCredit": "撮影: Mytho88 / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -436,7 +436,7 @@
    "species": 100,
    "feature": "立ち姿のレッサーパンダ「風太」で全国的に有名に。サルの仲間を20種飼育していて、種類の多さは国内屈指。",
    "url": "https://www.city.chiba.jp/zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%83%E8%91%89%E5%B8%82%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92%E6%AD%A3%E9%96%80.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/%E5%8D%83%E8%91%89%E5%B8%82%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92%E6%AD%A3%E9%96%80.jpg/500px-%E5%8D%83%E8%91%89%E5%B8%82%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92%E6%AD%A3%E9%96%80.jpg",
    "photoCredit": "撮影: Misei sen / CC0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -455,7 +455,7 @@
    "species": 56,
    "feature": "大町公園の自然の中にある動植物園。レッサーパンダの繁殖で知られ、ふれあい動物園もある。",
    "url": "https://www.city.ichikawa.lg.jp/zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ichikawa_Zoo_Main_Gate_20170204.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Ichikawa_Zoo_Main_Gate_20170204.jpg/500px-Ichikawa_Zoo_Main_Gate_20170204.jpg",
    "photoCredit": "撮影: 四葉亭四迷 / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -469,12 +469,12 @@
    "lat": 35.3548,
    "lng": 140.1824,
    "opened": "1989",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 3.5,
+   "scale": "小",
+   "species": 70,
    "feature": "ゾウの頭数が日本有数の動物園。ゾウにエサをあげたり、ゾウのパフォーマンスを見たりできる。",
    "url": "https://zounokuni.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B8%82%E5%8E%9F%E3%81%9E%E3%81%86%E3%81%AE%E5%9B%BD2015.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/%E5%B8%82%E5%8E%9F%E3%81%9E%E3%81%86%E3%81%AE%E5%9B%BD2015.jpg/500px-%E5%B8%82%E5%8E%9F%E3%81%9E%E3%81%86%E3%81%AE%E5%9B%BD2015.jpg",
    "photoCredit": "撮影: Xser21 / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -493,7 +493,7 @@
    "species": "",
    "feature": "東京ドーム約50個分の広さがある観光牧場。ヒツジの大行進や乳しぼりなど、家畜とのふれあいが楽しめる。",
    "url": "https://www.motherfarm.co.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%BE%8A%E3%81%AE%E5%A4%A7%E8%A1%8C%E9%80%B2.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/%E7%BE%8A%E3%81%AE%E5%A4%A7%E8%A1%8C%E9%80%B2.jpg/500px-%E7%BE%8A%E3%81%AE%E5%A4%A7%E8%A1%8C%E9%80%B2.jpg",
    "photoCredit": "撮影: Xser21 / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "ふれあい施設"
   },
@@ -512,7 +512,7 @@
    "species": "",
    "feature": "1882年開園の日本でいちばん古い動物園。東園と西園に分かれている。ジャイアントパンダは2026年1月に中国へ返還された。",
    "url": "https://www.tokyo-zoo.net/zoo/ueno/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ueno_Zoo_20220414a1.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ueno_Zoo_20220414a1.jpg/500px-Ueno_Zoo_20220414a1.jpg",
    "photoCredit": "撮影: 江戸村のとくぞう / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -531,7 +531,7 @@
    "species": 300,
    "feature": "柵をなるべく使わない広い展示。アジア園・アフリカ園・オーストラリア園・昆虫園に分かれ、ライオンバスを世界で初めて始めた園。",
    "url": "https://www.tokyo-zoo.net/zoo/tama/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tama-zoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Tama-zoo.jpg/500px-Tama-zoo.jpg",
    "photoCredit": "撮影: Dddeco / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -550,7 +550,7 @@
    "species": 170,
    "feature": "動物園（本園）と水生物園（分園）の2つに分かれる。日本の生き物が中心で、ニホンリスの中に入れる「リスの小径」が人気。",
    "url": "https://www.tokyo-zoo.net/zoo/ino/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Inokashira-Park-Zoo_Maingate.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Inokashira-Park-Zoo_Maingate.jpg/500px-Inokashira-Park-Zoo_Maingate.jpg",
    "photoCredit": "撮影: ソバ / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -569,7 +569,7 @@
    "species": 60,
    "feature": "行船公園の中にある入園無料の動物園。レッサーパンダやオオアリクイなどに会え、ふれあいコーナーもある。",
    "url": "https://www.edogawa-kankyozaidan.jp/zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edogawa_Shizen_Zoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Edogawa_Shizen_Zoo.jpg/500px-Edogawa_Shizen_Zoo.jpg",
    "photoCredit": "撮影: しんぎんぐきゃっと / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -588,7 +588,7 @@
    "species": "",
    "feature": "童話の世界をテーマにした小さな動物園。キリンやシマウマのいる「サバンナ」もある。",
    "url": "https://hamurazoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamura_Zoo_20100425.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Hamura_Zoo_20100425.jpg/500px-Hamura_Zoo_20100425.jpg",
    "photoCredit": "撮影: Hanasakijijii / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -607,7 +607,7 @@
    "species": 60,
    "feature": "伊豆大島にある都立の入園無料の動物園。溶岩を利用したオリのない展示が特徴。",
    "url": "https://www.soumu.metro.tokyo.lg.jp/11osima/park/www/htdocs/zoo/index.html",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E5%B3%B6%E5%85%AC%E5%9C%92%E5%8B%95%E7%89%A9%E5%9C%92.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/%E5%A4%A7%E5%B3%B6%E5%85%AC%E5%9C%92%E5%8B%95%E7%89%A9%E5%9C%92.jpg/500px-%E5%A4%A7%E5%B3%B6%E5%85%AC%E5%9C%92%E5%8B%95%E7%89%A9%E5%9C%92.jpg",
    "photoCredit": "撮影: Tsuyoshi chiba / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -626,7 +626,7 @@
    "species": 100,
    "feature": "国内最大級の広さ。アジアの熱帯林からアフリカのサバンナまで8つの気候帯に分かれ、すむ環境ごと再現した展示が見どころ。",
    "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zoorasia.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Zoorasia.jpg/500px-Zoorasia.jpg",
    "photoCredit": "撮影: ウェルワィ / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -645,7 +645,7 @@
    "species": 50,
    "feature": "世界の希少な草食動物が中心。檻のない展示で、園内から東京湾を見わたせる。",
    "url": "https://www.hama-midorinokyokai.or.jp/zoo/kanazawa/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%A8%AA%E6%B5%9C%E5%B8%82%E7%AB%8B%E9%87%91%E6%B2%A2%E5%8B%95%E7%89%A9%E5%9C%92.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/%E6%A8%AA%E6%B5%9C%E5%B8%82%E7%AB%8B%E9%87%91%E6%B2%A2%E5%8B%95%E7%89%A9%E5%9C%92.jpg/500px-%E6%A8%AA%E6%B5%9C%E5%B8%82%E7%AB%8B%E9%87%91%E6%B2%A2%E5%8B%95%E7%89%A9%E5%9C%92.jpg",
    "photoCredit": "撮影: Ｋａｔｕｕｙａ / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -664,7 +664,7 @@
    "species": 93,
    "feature": "入園無料。みなとみらいを見下ろす高台にあり、動物との距離が近い展示が特徴。",
    "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nogeyama_Zoo.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Nogeyama_Zoo.JPG/500px-Nogeyama_Zoo.JPG",
    "photoCredit": "撮影: Dddeco / CC BY 2.5 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -683,7 +683,7 @@
    "species": "",
    "feature": "川崎市の丘の上にある入園無料の動物公園。キツネザルの仲間やリクガメなどに会える。",
    "url": "https://www.city.kawasaki.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yumemigasaki-doubutukouen.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Yumemigasaki-doubutukouen.jpg/500px-Yumemigasaki-doubutukouen.jpg",
    "photoCredit": "CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -702,7 +702,7 @@
    "species": "",
    "feature": "桜の名所・悠久山公園にある入園無料の小動物園。トキの仲間など鳥類の展示がある。",
    "url": "",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yukyuzan_Kouen_2019%2C05.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Yukyuzan_Kouen_2019%2C05.jpg/500px-Yukyuzan_Kouen_2019%2C05.jpg",
    "photoCredit": "撮影: Rebirth10 / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -721,7 +721,7 @@
    "species": 95,
    "feature": "呉羽丘陵の里山を生かした動物園。ライチョウの飼育など、日本の動物と里山の自然の展示に力を入れている。",
    "url": "http://www.toyama-familypark.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyama_Municipal_Family_Park_Zoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Toyama_Municipal_Family_Park_Zoo.jpg/500px-Toyama_Municipal_Family_Park_Zoo.jpg",
    "photoCredit": "撮影: TTTNIS / CC0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -737,10 +737,10 @@
    "opened": "1951",
    "areaHa": 0.5,
    "scale": "小",
-   "species": "",
+   "species": 43,
    "feature": "高岡城跡の公園の中にある入園無料の小さな動物園。フラミンゴやペンギンなどがいる。",
    "url": "http://www.takaokakojyozoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zoo_at_Takaoka_Koj%C5%8D_Park_001.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Zoo_at_Takaoka_Koj%C5%8D_Park_001.jpg/500px-Zoo_at_Takaoka_Koj%C5%8D_Park_001.jpg",
    "photoCredit": "撮影: Ocdp / CC0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -759,7 +759,7 @@
    "species": "",
    "feature": "北陸最大級の動物園。トキの分散飼育を行う施設があり、トキの公開展示も行っている。",
    "url": "https://www.ishikawazoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ishikawazoo01.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Ishikawazoo01.jpg/500px-Ishikawazoo01.jpg",
    "photoCredit": "撮影: Yamazaki8462 / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -773,12 +773,12 @@
    "lat": 35.9497,
    "lng": 136.1906,
    "opened": "1985",
-   "areaHa": "",
-   "scale": "要確認",
+   "areaHa": 0.4,
+   "scale": "小",
    "species": "",
    "feature": "入園無料の小さな市営動物園。レッサーパンダの飼育と繁殖で全国的に知られる。",
    "url": "https://www.city.sabae.fukui.jp/nishiyama_zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nishiyama%20Zoo%2001.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Nishiyama_Zoo_01.jpg/500px-Nishiyama_Zoo_01.jpg",
    "photoCredit": "撮影: Toriha / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -792,12 +792,12 @@
    "lat": 35.651,
    "lng": 138.5718,
    "opened": "1919",
-   "areaHa": "",
-   "scale": "要確認",
+   "areaHa": 1.4,
+   "scale": "小",
    "species": "",
    "feature": "1919年開園の、日本で4番目に古い動物園。街なかにあり、ゾウやライオンにも会える。",
    "url": "http://www.city.kofu.yamanashi.jp/zoo/index.html",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kofu_Yuki-park_and_Yuki-zoo_entrance.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Kofu_Yuki-park_and_Yuki-zoo_entrance.JPG/500px-Kofu_Yuki-park_and_Yuki-zoo_entrance.JPG",
    "photoCredit": "撮影: さかおり / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -816,7 +816,7 @@
    "species": 83,
    "feature": "茶臼山の斜面にある動物園。レッサーパンダの森では、すぐ近くで木登りする姿が見られる。",
    "url": "http://www.chausuyama.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chausuyamazoo.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Chausuyamazoo.JPG/500px-Chausuyamazoo.JPG",
    "photoCredit": "撮影: Zoo3 / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -835,7 +835,7 @@
    "species": "",
    "feature": "臥竜公園の中にある動物園。アカカンガルーの「ハッチ」で知られ、小さいながら工夫のある展示が人気。",
    "url": "https://www.city.suzaka.nagano.jp/suzaka_zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Suzaka_201605_%2831378130883%29.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Suzaka_201605_%2831378130883%29.jpg/500px-Suzaka_201605_%2831378130883%29.jpg",
    "photoCredit": "撮影: inunami / CC BY-SA 2.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -854,7 +854,7 @@
    "species": "",
    "feature": "北アルプスのふもとにある山の博物館。付属園で、ライチョウやニホンカモシカなど山の動物を飼育している。",
    "url": "https://www.omachi-sanpaku.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/20090502oomachisangakuhakubutsukan01.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/20090502oomachisangakuhakubutsukan01.JPG/500px-20090502oomachisangakuhakubutsukan01.JPG",
    "photoCredit": "撮影: Uryah / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "博物館"
   },
@@ -870,10 +870,10 @@
    "opened": "1953",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 60,
    "feature": "飯田の街の中心、りんご並木の近くにある入園無料の小さな動物園。",
    "url": "https://iidazoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Iida_City_Zoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Iida_City_Zoo.jpg/500px-Iida_City_Zoo.jpg",
    "photoCredit": "撮影: Qurren / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -889,10 +889,10 @@
    "opened": "1926",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 86,
    "feature": "1926年開園の、長野県でいちばん古い動物園。小諸城址懐古園の中にある。",
    "url": "https://www.city.komoro.lg.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B0%8F%E8%AB%B8%E5%B8%82%E5%8B%95%E7%89%A9%E5%9C%92%E5%85%A5%E5%8F%A32022%E5%B9%B44%E6%9C%8830%E6%97%A5.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/%E5%B0%8F%E8%AB%B8%E5%B8%82%E5%8B%95%E7%89%A9%E5%9C%92%E5%85%A5%E5%8F%A32022%E5%B9%B44%E6%9C%8830%E6%97%A5.jpg/500px-%E5%B0%8F%E8%AB%B8%E5%B8%82%E5%8B%95%E7%89%A9%E5%9C%92%E5%85%A5%E5%8F%A32022%E5%B9%B44%E6%9C%8830%E6%97%A5.jpg",
    "photoCredit": "撮影: Komoro no kaze / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -911,7 +911,7 @@
    "species": "",
    "feature": "野生のニホンザルが温泉に入ることで世界的に有名な場所。「スノーモンキー」として海外からも人が訪れる。",
    "url": "",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jigokudani_hotspring_in_Nagano_Japan_001.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Jigokudani_hotspring_in_Nagano_Japan_001.jpg/500px-Jigokudani_hotspring_in_Nagano_Japan_001.jpg",
    "photoCredit": "撮影: Yosemite / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "野生動物"
   },
@@ -930,7 +930,7 @@
    "species": "",
    "feature": "奥飛騨温泉郷にあるクマ専門の施設。たくさんのツキノワグマやヒグマに会え、エサやりもできる。",
    "url": "https://kumabokujyo.com",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/OkuHida_Bears_Park.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/OkuHida_Bears_Park.JPG/500px-OkuHida_Bears_Park.JPG",
    "photoCredit": "撮影: アラツク / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "ふれあい施設"
   },
@@ -949,7 +949,7 @@
    "species": "",
    "feature": "岐阜城のある金華山の山頂近くにある施設。手袋をはめて、放し飼いのリスにエサをあげられる。",
    "url": "http://www.kinkazan.co.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt.Kinka_Squirrel_Village.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Mt.Kinka_Squirrel_Village.jpg/500px-Mt.Kinka_Squirrel_Village.jpg",
    "photoCredit": "撮影: Tomomori / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "ふれあい施設"
   },
@@ -968,7 +968,7 @@
    "species": "",
    "feature": "日本平のふもとにある動物園。「猛獣館299」ではガラスごしにホッキョクグマやライオンを間近に見られる。",
    "url": "https://www.nhdzoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nihondaira_zoo_entrance.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Nihondaira_zoo_entrance.jpg/500px-Nihondaira_zoo_entrance.jpg",
    "photoCredit": "撮影: Halowand / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -982,12 +982,12 @@
    "lat": 34.7647,
    "lng": 137.6306,
    "opened": "1950",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 12.3,
+   "scale": "中",
+   "species": 67,
    "feature": "浜名湖のそばの舘山寺にある動物園。サルの仲間の種類がとても多いことで知られる。",
    "url": "https://hamazoo.net/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%B5%9C%E6%9D%BE%E5%B8%82%E5%8B%95%E7%89%A9%E5%9C%92%E3%82%B2%E3%83%BC%E3%83%88.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/%E6%B5%9C%E6%9D%BE%E5%B8%82%E5%8B%95%E7%89%A9%E5%9C%92%E3%82%B2%E3%83%BC%E3%83%88.jpg/500px-%E6%B5%9C%E6%9D%BE%E5%B8%82%E5%8B%95%E7%89%A9%E5%9C%92%E3%82%B2%E3%83%BC%E3%83%88.jpg",
    "photoCredit": "撮影: Mikkabie / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1006,7 +1006,7 @@
    "species": "",
    "feature": "富士山のふもとにある日本最大級のサファリパーク。ジャングルバスで動物にエサをあげながら回れる。",
    "url": "https://www.fujisafari.co.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%AF%8C%E5%A3%AB%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%91%E3%83%BC%E3%82%AF_%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B32_Fuji-safari-park-Lion2.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/%E5%AF%8C%E5%A3%AB%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%91%E3%83%BC%E3%82%AF_%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B32_Fuji-safari-park-Lion2.jpg/500px-%E5%AF%8C%E5%A3%AB%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%91%E3%83%BC%E3%82%AF_%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B32_Fuji-safari-park-Lion2.jpg",
    "photoCredit": "撮影: しんのすけ / CC BY 2.1 jp / Wikimedia Commons",
    "kind": "サファリ"
   },
@@ -1025,7 +1025,7 @@
    "species": "",
    "feature": "大室山のふもとにある動物公園。冬の「元祖カピバラの露天風呂」が有名で、多くの動物が放し飼いになっている。",
    "url": "https://izushaboten.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BC%8A%E8%B1%86%E3%82%B7%E3%83%A3%E3%83%9C%E3%83%86%E3%83%B3%E5%85%AC%E5%9C%92.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/%E4%BC%8A%E8%B1%86%E3%82%B7%E3%83%A3%E3%83%9C%E3%83%86%E3%83%B3%E5%85%AC%E5%9C%92.jpg/500px-%E4%BC%8A%E8%B1%86%E3%82%B7%E3%83%A3%E3%83%9C%E3%83%86%E3%83%B3%E5%85%AC%E5%9C%92.jpg",
    "photoCredit": "撮影: Houshimaru / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1044,7 +1044,7 @@
    "species": 66,
    "feature": "伊豆稲取にある動物園と遊園地。ホワイトタイガーやキリンなどを近くで見られる。",
    "url": "http://izu-kamori.jp/izu-biopark/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BC%8A%E8%B1%86%E3%82%A2%E3%83%8B%E3%83%9E%E3%83%AB%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%80%E3%83%A0_%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC_2_%E6%98%BC.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/%E4%BC%8A%E8%B1%86%E3%82%A2%E3%83%8B%E3%83%9E%E3%83%AB%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%80%E3%83%A0_%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC_2_%E6%98%BC.jpg/500px-%E4%BC%8A%E8%B1%86%E3%82%A2%E3%83%8B%E3%83%9E%E3%83%AB%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%80%E3%83%A0_%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC_2_%E6%98%BC.jpg",
    "photoCredit": "撮影: ユライ / CC BY-SA 2.1 jp / Wikimedia Commons",
    "kind": "サファリ"
   },
@@ -1063,7 +1063,7 @@
    "species": "",
    "feature": "花と鳥をテーマにした屋内中心の施設。鳥たちと同じ空間に入って、エサやりなどのふれあいができる。",
    "url": "https://k-hana-tori.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%8E%9B%E5%B7%9D%E8%8A%B1%E9%B3%A5%E5%9C%92_-_panoramio_%281%29.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/%E6%8E%9B%E5%B7%9D%E8%8A%B1%E9%B3%A5%E5%9C%92_-_panoramio_%281%29.jpg/500px-%E6%8E%9B%E5%B7%9D%E8%8A%B1%E9%B3%A5%E5%9C%92_-_panoramio_%281%29.jpg",
    "photoCredit": "撮影: gundam2345 / CC BY 3.0 / Wikimedia Commons",
    "kind": "鳥類園"
   },
@@ -1079,10 +1079,10 @@
    "opened": "1937",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
-   "feature": "日本最多クラスの約450種を飼育する大型の動植物園。イケメンゴリラ「シャバーニ」で有名。",
+   "species": 292,
+   "feature": "飼育する動物の種類が日本最多クラスの大型の動植物園。イケメンゴリラ「シャバーニ」で有名。",
    "url": "https://www.higashiyama.city.nagoya.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Higashiyama_Zoo_%26_Botanical_Gardens_Main_Gate_%282%29%2C_Kameiri_Tashiro-cho_Chikusa_Ward_Nagoya_2021.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Higashiyama_Zoo_%26_Botanical_Gardens_Main_Gate_%282%29%2C_Kameiri_Tashiro-cho_Chikusa_Ward_Nagoya_2021.jpg/500px-Higashiyama_Zoo_%26_Botanical_Gardens_Main_Gate_%282%29%2C_Kameiri_Tashiro-cho_Chikusa_Ward_Nagoya_2021.jpg",
    "photoCredit": "撮影: Tomio344456 / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1096,12 +1096,12 @@
    "lat": 34.7211,
    "lng": 137.4319,
    "opened": "",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 39.6,
+   "scale": "大",
+   "species": 130,
    "feature": "動物園・植物園・遊園地・自然史博物館がそろった大型の公園。愛称は「のんほいパーク」。",
    "url": "https://www.nonhoi.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Playground_BotanicalGarden.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Playground_BotanicalGarden.jpg/500px-Playground_BotanicalGarden.jpg",
    "photoCredit": "撮影: Kiyok / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1117,10 +1117,10 @@
    "opened": "1956",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 50,
    "feature": "世界最多クラスの種類のサルを飼育する、サル専門の動物園。研究と教育の拠点にもなっている。",
    "url": "http://www.j-monkey.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_Monkey_Centre_-_Visitor_Centre.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Japan_Monkey_Centre_-_Visitor_Centre.jpg/500px-Japan_Monkey_Centre_-_Visitor_Centre.jpg",
    "photoCredit": "撮影: Yanajin33 / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1139,8 +1139,8 @@
    "species": "",
    "feature": "東公園の中にある入園無料の動物園。スリランカから贈られたアジアゾウがいることで知られる。",
    "url": "https://www.city.okazaki.lg.jp/1100/1184/1170/p005344.html",
-   "photoUrl": "",
-   "photoCredit": "",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Higashi-Park-Elephant-1.jpg/500px-Higashi-Park-Elephant-1.jpg",
+   "photoCredit": "撮影: Evelyn-rose / CC0 / Wikimedia Commons",
    "kind": "動物園"
   },
   {
@@ -1158,7 +1158,7 @@
    "species": "",
    "feature": "山あいにある三重県唯一の動物園。ライオンやトラなどの猛獣から小動物まで、動物との距離が近い。",
    "url": "http://www.oouchiyama-zoo.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oouchiyama_zoo001.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Oouchiyama_zoo001.JPG/500px-Oouchiyama_zoo001.JPG",
    "photoCredit": "撮影: Opqr / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1177,7 +1177,7 @@
    "species": "",
    "feature": "ドイツの農村をイメージした農業公園。ヒツジやアルパカなどの家畜とふれあえる。",
    "url": "https://www.blumenooka.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Blumen_Hugel%2C_Nishioji%2C_Hino-cho%2C_Shiga-ken%2C_%E3%83%96%E3%83%AB%E3%83%BC%E3%83%A1%E3%81%AE%E4%B8%98_-_panoramio_%288%29.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Blumen_Hugel%2C_Nishioji%2C_Hino-cho%2C_Shiga-ken%2C_%E3%83%96%E3%83%AB%E3%83%BC%E3%83%A1%E3%81%AE%E4%B8%98_-_panoramio_%288%29.jpg/500px-Blumen_Hugel%2C_Nishioji%2C_Hino-cho%2C_Shiga-ken%2C_%E3%83%96%E3%83%AB%E3%83%BC%E3%83%A1%E3%81%AE%E4%B8%98_-_panoramio_%288%29.jpg",
    "photoCredit": "撮影: carloshonda / CC BY 3.0 / Wikimedia Commons",
    "kind": "ふれあい施設"
   },
@@ -1196,7 +1196,7 @@
    "species": 100,
    "feature": "1903年開園の、日本で2番目に古い動物園。岡崎公園にあり、ゴリラやゾウの展示が人気。",
    "url": "https://www5.city.kyoto.jp/zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8B%95%E7%89%A9%E5%9C%925030.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/%E5%8B%95%E7%89%A9%E5%9C%925030.JPG/500px-%E5%8B%95%E7%89%A9%E5%9C%925030.JPG",
    "photoCredit": "撮影: mariemon / CC BY 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1215,7 +1215,7 @@
    "species": "",
    "feature": "三段池公園の中にある小さな動物園。動物とのふれあいを大切にしている。",
    "url": "https://fukuchiyamazoo.jp",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fukuchiyama-zoo_%E7%A6%8F%E7%9F%A5%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92_DSCF3092.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Fukuchiyama-zoo_%E7%A6%8F%E7%9F%A5%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92_DSCF3092.JPG/500px-Fukuchiyama-zoo_%E7%A6%8F%E7%9F%A5%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92_DSCF3092.JPG",
    "photoCredit": "撮影: 松岡明芳 / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1234,7 +1234,7 @@
    "species": "",
    "feature": "嵐山の山頂近くで、野生のニホンザルの群れを見られる施設。京都市街を見わたせる。",
    "url": "http://www.monkeypark.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Iwatayama_Monkey_Park%2C_Kyoto_3-25_%2826396971592%29.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Iwatayama_Monkey_Park%2C_Kyoto_3-25_%2826396971592%29.jpg/500px-Iwatayama_Monkey_Park%2C_Kyoto_3-25_%2826396971592%29.jpg",
    "photoCredit": "撮影: KimonBerlin / CC BY-SA 2.0 / Wikimedia Commons",
    "kind": "野生動物"
   },
@@ -1248,12 +1248,12 @@
    "lat": 34.65,
    "lng": 135.51,
    "opened": "1915",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 11,
+   "scale": "中",
+   "species": 200,
    "feature": "1915年開園の、日本で3番目に古い動物園。通天閣のそばにあり、アフリカのサバンナを再現したゾーンが見どころ。",
    "url": "https://www.tennojizoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tennoji_zoo_entrance.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Tennoji_zoo_entrance.jpg/500px-Tennoji_zoo_entrance.jpg",
    "photoCredit": "撮影: Sakai Yayoi / CC0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1272,7 +1272,7 @@
    "species": "",
    "feature": "入園無料の小さな動物園。日本でも数少ないウォンバットに会えることで有名。",
    "url": "https://satsukiyamazoo.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Satsukiyama_zoo_Gate.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Satsukiyama_zoo_Gate.jpg/500px-Satsukiyama_zoo_Gate.jpg",
    "photoCredit": "撮影: Hiyotchi / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1291,7 +1291,7 @@
    "species": "",
    "feature": "海遊館がつくった「生きているミュージアム」。水族館に動物園の要素を合わせ、動物と同じ空間を歩ける展示もある。",
    "url": "https://www.nifrel.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NIFREL.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/NIFREL.jpg/500px-NIFREL.jpg",
    "photoCredit": "撮影: もんじゃ / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "水族館・動物園"
   },
@@ -1305,12 +1305,12 @@
    "lat": 34.71,
    "lng": 135.2144,
    "opened": "1951",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 8.1,
+   "scale": "中",
+   "species": 138,
    "feature": "神戸の市街地にある大型の動物園。コアラや、旧ハンター住宅（国の重要文化財）も見られる。",
    "url": "http://www.kobe-ojizoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/141025_Kobe_Oji_Zoo_Kobe_Japan02n.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/141025_Kobe_Oji_Zoo_Kobe_Japan02n.jpg/500px-141025_Kobe_Oji_Zoo_Kobe_Japan02n.jpg",
    "photoCredit": "撮影: 663highland / CC BY 2.5 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1329,7 +1329,7 @@
    "species": "",
    "feature": "ドライブスルーサファリ、ウォーキングサファリ、遊園地がそろった西日本最大級のテーマパーク。",
    "url": "https://www.central-park.co.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Himeji_Central_Park_entrance.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Himeji_Central_Park_entrance.jpg/500px-Himeji_Central_Park_entrance.jpg",
    "photoCredit": "撮影: KishujiRapid / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "サファリ"
   },
@@ -1348,7 +1348,7 @@
    "species": "",
    "feature": "ポートアイランドにある、花と動物と人とのふれあいがテーマの施設。屋内展示が多く、天気を気にせず楽しめる。",
    "url": "https://www.kobe-oukoku.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kobe-kacyoen4333.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Kobe-kacyoen4333.JPG/500px-Kobe-kacyoen4333.JPG",
    "photoCredit": "撮影: Nnn / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1367,7 +1367,7 @@
    "species": 107,
    "feature": "世界遺産・姫路城のすぐそばにある動物園。お城を背景に動物の写真が撮れる。",
    "url": "https://www.city.himeji.lg.jp/dobutuen/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Himeji_city_zoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Himeji_city_zoo.jpg/500px-Himeji_city_zoo.jpg",
    "photoCredit": "撮影: KENPEI / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1405,7 +1405,7 @@
    "species": "",
    "feature": "動物園・水族館・遊園地が一体になった大型テーマパーク。ペンギンの種類が多く、サファリワールドではケニア号で動物の間を回れる。",
    "url": "https://www.aws-s.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adventure_World%2C_Shirahama%2C_Wakayama_-_Apr_24%2C_2015.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Adventure_World%2C_Shirahama%2C_Wakayama_-_Apr_24%2C_2015.jpg/500px-Adventure_World%2C_Shirahama%2C_Wakayama_-_Apr_24%2C_2015.jpg",
    "photoCredit": "撮影: Hideto KOBAYASHI / CC BY 2.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1421,27 +1421,27 @@
    "opened": "1915",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 49,
    "feature": "和歌山城の敷地内にある入園無料の小さな動物園。1915年開園の歴史ある園。",
    "url": "https://wakayamajo.jp/animal/index.html",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wakayama_Park_Zoo.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Wakayama_Park_Zoo.JPG/500px-Wakayama_Park_Zoo.JPG",
    "photoCredit": "撮影: KishujiRapid / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
   {
-   "id": "tottori-minatoyama",
-   "name": "湊山公園",
-   "kana": "みなとやまこうえん",
+   "id": "tottori-shinkyoji",
+   "name": "真教寺公園",
+   "kana": "しんきょうじこうえん",
    "pref": "鳥取県",
-   "city": "米子市",
+   "city": "鳥取市",
    "region": "中国",
-   "lat": 35.4318,
-   "lng": 133.324,
+   "lat": 35.5009,
+   "lng": 134.2318,
    "opened": "",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
-   "feature": "米子城跡のふもとにある公園。小さな動物舎があり、身近な動物に会える。",
+   "species": 20,
+   "feature": "鳥取市の街なかにある入園無料の動物公園。約20種類・100匹以上の小動物がいて、動物との距離がとても近い。",
    "url": "",
    "photoUrl": "",
    "photoCredit": "",
@@ -1462,7 +1462,7 @@
    "species": "",
    "feature": "宍道湖のほとりにある、花と鳥のテーマパーク。巨大な温室の中で鳥が飛び交い、フクロウやペンギンに会える。",
    "url": "https://www.ichibata.co.jp/vogelpark/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Center_house_Matsue_Vogel_Park.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Center_house_Matsue_Vogel_Park.jpg/500px-Center_house_Matsue_Vogel_Park.jpg",
    "photoCredit": "撮影: Sumisan733 / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "鳥類園"
   },
@@ -1478,10 +1478,10 @@
    "opened": "1953",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 90,
    "feature": "京山の上にある民営の動物園。レッサーパンダやホワイトタイガーなど、多くの動物に会える。",
    "url": "https://ikedazoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%B1%A0%E7%94%B0%E5%8B%95%E7%89%A9%E5%9C%92.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/%E6%B1%A0%E7%94%B0%E5%8B%95%E7%89%A9%E5%9C%92.jpg/500px-%E6%B1%A0%E7%94%B0%E5%8B%95%E7%89%A9%E5%9C%92.jpg",
    "photoCredit": "撮影: Ｋａｔｕｕｙａ / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1495,9 +1495,9 @@
    "lat": 34.4701,
    "lng": 133.8937,
    "opened": "1989",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 10,
+   "scale": "中",
+   "species": 80,
    "feature": "瀬戸内の渋川海岸近くにある動物公園。動物とのふれあい体験が中心。",
    "url": "",
    "photoUrl": "",
@@ -1514,12 +1514,12 @@
    "lat": 34.4979,
    "lng": 132.4407,
    "opened": "1971",
-   "areaHa": "",
-   "scale": "要確認",
+   "areaHa": 51.4,
+   "scale": "特大",
    "species": "",
    "feature": "広島の山あいにある大型の動物園。オオサンショウウオの研究と繁殖で知られる。",
    "url": "http://www.asazoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asa_zoo_20261031.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Asa_zoo_20261031.jpg/500px-Asa_zoo_20261031.jpg",
    "photoCredit": "撮影: Misei sen / CC BY 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1538,7 +1538,7 @@
    "species": 67,
    "feature": "丘の上にある市立の動物園。ネコ科の動物が多く、アムールヒョウやサーバルなどに会える。",
    "url": "http://www.fukuyamazoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomitani-zoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Tomitani-zoo.jpg/500px-Tomitani-zoo.jpg",
    "photoCredit": "撮影: メルビル / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1552,12 +1552,12 @@
    "lat": 34.0614,
    "lng": 131.8149,
    "opened": "1960",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 5,
+   "scale": "小",
+   "species": 132,
    "feature": "徳山の街なかにある動物園。リニューアルが進み、ゾウやクマの新しい展示が見られる。",
    "url": "https://tokuyama-zoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokuyamazoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Tokuyamazoo.jpg/500px-Tokuyamazoo.jpg",
    "photoCredit": "CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1573,10 +1573,10 @@
    "opened": "1977",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 70,
    "feature": "秋吉台のそばにあるサファリパーク。マイカーやバスで猛獣や草食動物の間を回れる。",
    "url": "https://www.safariland.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%A7%8B%E5%90%89%E5%8F%B0%E8%87%AA%E7%84%B6%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%A9%E3%83%B3%E3%83%89%20-%20panoramio.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/%E7%A7%8B%E5%90%89%E5%8F%B0%E8%87%AA%E7%84%B6%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%A9%E3%83%B3%E3%83%89_-_panoramio.jpg/500px-%E7%A7%8B%E5%90%89%E5%8F%B0%E8%87%AA%E7%84%B6%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA%E3%83%A9%E3%83%B3%E3%83%89_-_panoramio.jpg",
    "photoCredit": "撮影: full moon69 / CC BY 3.0 / Wikimedia Commons",
    "kind": "サファリ"
   },
@@ -1614,7 +1614,7 @@
    "species": "",
    "feature": "四国最大級の動物園。北極圏ゾーンではホッキョクグマに会える。",
    "url": "http://www.city.tokushima.tokushima.jp/zoo/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokushima_Zoo_Main_Entrance.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Tokushima_Zoo_Main_Entrance.JPG/500px-Tokushima_Zoo_Main_Entrance.JPG",
    "photoCredit": "撮影: KishujiRapid / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1633,7 +1633,7 @@
    "species": "",
    "feature": "香川県の民営動物園。動物との距離が近く、エサやりなどのふれあい体験が多い。",
    "url": "http://shirotorizoo.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shirotori_Zoo_01.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Shirotori_Zoo_01.jpg/500px-Shirotori_Zoo_01.jpg",
    "photoCredit": "撮影: KQuhen / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1649,10 +1649,10 @@
    "opened": "1988",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 170,
    "feature": "四国最大級の県立動物園。人工哺育で育ったホッキョクグマ「ピース」で全国的に知られる。",
    "url": "http://www.tobezoo.com/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tobe_zoo_%E3%81%A8%E3%81%B9%E5%8B%95%E7%89%A9%E5%9C%92.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Tobe_zoo_%E3%81%A8%E3%81%B9%E5%8B%95%E7%89%A9%E5%9C%92.jpg/500px-Tobe_zoo_%E3%81%A8%E3%81%B9%E5%8B%95%E7%89%A9%E5%9C%92.jpg",
    "photoCredit": "撮影: Jeremy Hall / CC BY 2.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1671,7 +1671,7 @@
    "species": 102,
    "feature": "すむ環境ごと動物を見せる展示に力を入れた県立の動物公園。鳥や小動物の種類も多い。",
    "url": "https://noichizoo.or.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Noichi_zoo.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Noichi_zoo.jpg/500px-Noichi_zoo.jpg",
    "photoCredit": "撮影: Shoichi Masuhara / CC BY 2.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1690,7 +1690,7 @@
    "species": "",
    "feature": "入園無料の市営動物園。高知の身近な動物から世界の動物まで、間近に見られる。",
    "url": "https://www.city.kochi.kochi.jp/deeps/17/1712/animal/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Main_gate_of_Wan-Park_in_Kochi_Prefecuture.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Main_gate_of_Wan-Park_in_Kochi_Prefecuture.jpg/500px-Main_gate_of_Wan-Park_in_Kochi_Prefecuture.jpg",
    "photoCredit": "撮影: CurrenChan / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1706,10 +1706,10 @@
    "opened": "1953",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 110,
    "feature": "福岡市街を見下ろす丘にある動植物園。アジアの熱帯の森やサバンナを再現した展示がある。",
    "url": "https://zoo.city.fukuoka.lg.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gate_of_Fukuoka_Zoo_and_Botanical_Garden_1-1_Minami-k%C5%8Den_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20230427.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Gate_of_Fukuoka_Zoo_and_Botanical_Garden_1-1_Minami-k%C5%8Den_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20230427.jpg/500px-Gate_of_Fukuoka_Zoo_and_Botanical_Garden_1-1_Minami-k%C5%8Den_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20230427.jpg",
    "photoCredit": "撮影: Hirho / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1723,12 +1723,12 @@
    "lat": 33.8746,
    "lng": 130.8462,
    "opened": "2002",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 10.6,
+   "scale": "中",
+   "species": 100,
    "feature": "市民の力で再生した動物園。森の中を歩くように、動物と自然を身近に感じられる。",
    "url": "https://www.itozu-zoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Itouzu_zoo_entrance.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Itouzu_zoo_entrance.jpg/500px-Itouzu_zoo_entrance.jpg",
    "photoCredit": "撮影: Pontafon / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1744,7 +1744,7 @@
    "opened": "1941",
    "areaHa": 4.4,
    "scale": "小",
-   "species": "",
+   "species": 55,
    "feature": "動物福祉に力を入れた市立の動物園。動物が健康診断を受ける様子を見せる取り組みでも知られる。",
    "url": "http://omutacityzoo.org/",
    "photoUrl": "",
@@ -1761,12 +1761,12 @@
    "lat": 33.3194,
    "lng": 130.5282,
    "opened": "1954",
-   "areaHa": "",
-   "scale": "要確認",
+   "areaHa": 3,
+   "scale": "小",
    "species": 83,
    "feature": "鳥類を中心にした市立の施設。クジャクや水鳥など多くの鳥が見られる。",
    "url": "https://kurumekoen.org/birdc/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kurume_Bird_Center_ac_%281%29.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Kurume_Bird_Center_ac_%281%29.jpg/500px-Kurume_Bird_Center_ac_%281%29.jpg",
    "photoCredit": "撮影: Asturio Cantabrio / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "鳥類園"
   },
@@ -1785,7 +1785,7 @@
    "species": "",
    "feature": "佐賀市の公園。こども遊園地があり、家族で気軽に遊べる。",
    "url": "https://www.city.saga.lg.jp/kanko/kanko-spot/2/1820.html",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kounokouen1.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kounokouen1.JPG/500px-Kounokouen1.JPG",
    "photoCredit": "撮影: Idouglas / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "公園（小動物）"
   },
@@ -1804,7 +1804,7 @@
    "species": "",
    "feature": "動物とのふれあいが中心の動植物園。カピバラやリスザルなど、多くの動物と同じ空間を歩ける。",
    "url": "http://www.biopark.co.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Biopark-Llama0803.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Biopark-Llama0803.jpg/500px-Biopark-Llama0803.jpg",
    "photoCredit": "撮影: ふうけ / Public domain / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1818,12 +1818,12 @@
    "lat": 33.1512,
    "lng": 129.6895,
    "opened": "1961",
-   "areaHa": "",
-   "scale": "要確認",
+   "areaHa": 8.3,
+   "scale": "中",
    "species": "",
    "feature": "佐世保の高台にある動植物園。愛称は「森きらら」で、ペンギンが泳ぐ水槽などがある。",
    "url": "https://www.morikirara.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%A5%BF%E6%B5%B7%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92%E4%B9%9D%E5%8D%81%E4%B9%9D%E5%B3%B6%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92%E6%A3%AE%E3%81%8D%E3%82%89%E3%82%89.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/%E8%A5%BF%E6%B5%B7%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92%E4%B9%9D%E5%8D%81%E4%B9%9D%E5%B3%B6%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92%E6%A3%AE%E3%81%8D%E3%82%89%E3%82%89.jpg/500px-%E8%A5%BF%E6%B5%B7%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92%E4%B9%9D%E5%8D%81%E4%B9%9D%E5%B3%B6%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92%E6%A3%AE%E3%81%8D%E3%82%89%E3%82%89.jpg",
    "photoCredit": "撮影: Dyamasan / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1842,7 +1842,7 @@
    "species": "",
    "feature": "江津湖のほとりにある動植物園。熊本地震から再開し、多くの動物に会える。",
    "url": "https://www.ezooko.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ezooko_entrance_1.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Ezooko_entrance_1.jpg/500px-Ezooko_entrance_1.jpg",
    "photoCredit": "撮影: MK Products / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1861,7 +1861,7 @@
    "species": 100,
    "feature": "阿蘇の山のふもとにある動物園。動物たちのショーが有名で、クマにエサをあげることもできる。",
    "url": "http://www.cuddly.co.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cuddly_dominion1.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Cuddly_dominion1.jpg",
    "photoCredit": "撮影: 棚橋弘季 / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1880,7 +1880,7 @@
    "species": 70,
    "feature": "日本最大級の広さのサファリパーク。ジャングルバスに乗って、ライオンなどにエサをあげられる。",
    "url": "https://www.africansafari.co.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%B9%9D%E5%B7%9E%E8%87%AA%E7%84%B6%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E3%83%B3%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA1.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/%E4%B9%9D%E5%B7%9E%E8%87%AA%E7%84%B6%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E3%83%B3%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA1.jpg/500px-%E4%B9%9D%E5%B7%9E%E8%87%AA%E7%84%B6%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB%E3%83%B3%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA1.jpg",
    "photoCredit": "撮影: にほ / CC BY 2.0 / Wikimedia Commons",
    "kind": "サファリ"
   },
@@ -1899,7 +1899,7 @@
    "species": "",
    "feature": "野生のニホンザルの群れが山からおりてくる、日本でも有名なサルの観察施設。",
    "url": "https://www.takasakiyama.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Takasakiyama_s_park.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Takasakiyama_s_park.jpg/500px-Takasakiyama_s_park.jpg",
    "photoCredit": "撮影: Papyrus326 / Public domain / Wikimedia Commons",
    "kind": "野生動物"
   },
@@ -1918,7 +1918,7 @@
    "species": "",
    "feature": "日向灘に面した南国の動物園。フラミンゴショーが有名で、広い園内に遊園地もある。",
    "url": "http://www.miyazaki-city-zoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phoenix_zoological_garden.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Phoenix_zoological_garden.JPG/500px-Phoenix_zoological_garden.JPG",
    "photoCredit": "撮影: Snap55 / CC BY 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1932,12 +1932,12 @@
    "lat": 31.4642,
    "lng": 130.5014,
    "opened": "1972",
-   "areaHa": "",
-   "scale": "要確認",
-   "species": "",
+   "areaHa": 31.4,
+   "scale": "大",
+   "species": 125,
    "feature": "桜島と錦江湾が見える動物公園。コアラやホワイトタイガーなどに会える。",
    "url": "http://hirakawazoo.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kagoshima_City_Hirakawa_Zoological_Park.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Kagoshima_City_Hirakawa_Zoological_Park.JPG/500px-Kagoshima_City_Hirakawa_Zoological_Park.JPG",
    "photoCredit": "撮影: Sakoppi / CC BY 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1953,10 +1953,10 @@
    "opened": "1970",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 157,
    "feature": "沖縄県唯一の大型動物園。琉球の在来の生き物の展示にも力を入れている。",
    "url": "https://www.okzm.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Okinawa_zoo_01.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Okinawa_zoo_01.JPG/500px-Okinawa_zoo_01.JPG",
    "photoCredit": "撮影: 地図帳 / CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "動物園"
   },
@@ -1972,10 +1972,10 @@
    "opened": "1992",
    "areaHa": "",
    "scale": "要確認",
-   "species": "",
+   "species": 105,
    "feature": "名護にある動植物公園。フラミンゴの湖など、鳥や動物が放し飼いの中を歩ける。",
    "url": "https://www.neopark.co.jp/",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Neo_park_Okinawa_Collage.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Neo_park_Okinawa_Collage.jpg/500px-Neo_park_Okinawa_Collage.jpg",
    "photoCredit": "撮影: Daiju Azuma / CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "動物園"
   }
@@ -2043,7 +2043,7 @@
    "animal": "ニホンリス",
    "tag": "人気",
    "text": "「リスの小径」で中に入って観察できる",
-   "animalId": ""
+   "animalId": "japanese-squirrel"
   },
   {
    "zooId": "tokyo-inokashira",
@@ -2051,7 +2051,7 @@
    "animal": "ミヤコタナゴ",
    "tag": "激レア",
    "text": "水生物園で保護されている天然記念物の淡水魚",
-   "animalId": ""
+   "animalId": "miyako-tanago"
   },
   {
    "zooId": "kanagawa-zoorasia",
@@ -2075,7 +2075,7 @@
    "animal": "カンムリセイラン",
    "tag": "日本初",
    "text": "長い尾羽をもつキジの仲間",
-   "animalId": ""
+   "animalId": "crested-argus"
   },
   {
    "zooId": "kanagawa-kanazawa",
@@ -2187,7 +2187,7 @@
    "animal": "ゴマフアザラシ",
    "tag": "人気",
    "text": "円柱水槽をすり抜ける姿が見られる",
-   "animalId": ""
+   "animalId": "spotted-seal"
   },
   {
    "zooId": "hokkaido-asahiyama",
@@ -2195,7 +2195,7 @@
    "animal": "ペンギン",
    "tag": "人気",
    "text": "水中トンネルを泳ぐ姿。冬はペンギンの散歩も",
-   "animalId": ""
+   "animalId": "king-penguin"
   },
   {
    "zooId": "hokkaido-maruyama",
@@ -2251,7 +2251,7 @@
    "animal": "エゾシカ",
    "tag": "地元の動物",
    "text": "北海道にすむ大型のシカ",
-   "animalId": ""
+   "animalId": "ezo-sika"
   },
   {
    "zooId": "hokkaido-obihiro",
@@ -2272,10 +2272,50 @@
   {
    "zooId": "aomori-yayoi",
    "order": 1,
-   "animal": "ニホンアナグマ",
+   "animal": "ラマ",
+   "tag": "ふれあい",
+   "text": "南米生まれのラクダの仲間",
+   "animalId": "llama"
+  },
+  {
+   "zooId": "aomori-yayoi",
+   "order": 2,
+   "animal": "プレーリードッグ",
+   "tag": "人気",
+   "text": "立ち上がって見張りをする姿がかわいい",
+   "animalId": "prairie-dog"
+  },
+  {
+   "zooId": "aomori-yayoi",
+   "order": 3,
+   "animal": "インドクジャク",
+   "tag": "珍しい",
+   "text": "白いシロクジャクもいる",
+   "animalId": "peafowl"
+  },
+  {
+   "zooId": "iwate-morioka",
+   "order": 1,
+   "animal": "ツキノワグマ",
    "tag": "地元の動物",
-   "text": "東北の森にすむ穴掘り名人",
-   "animalId": ""
+   "text": "日本の動物を集めた「日本生態園」で",
+   "animalId": "asiatic-black-bear"
+  },
+  {
+   "zooId": "iwate-morioka",
+   "order": 2,
+   "animal": "ピューマ",
+   "tag": "人気",
+   "text": "アメリカ大陸の大型のネコ",
+   "animalId": "puma"
+  },
+  {
+   "zooId": "iwate-morioka",
+   "order": 3,
+   "animal": "カナダカワウソ",
+   "tag": "珍しい",
+   "text": "元気に泳ぎ回る北米のカワウソ",
+   "animalId": "river-otter"
   },
   {
    "zooId": "iwate-safari",
@@ -2315,7 +2355,7 @@
    "animal": "ギンギツネ",
    "tag": "珍しい",
    "text": "黒っぽい毛色のキツネ",
-   "animalId": ""
+   "animalId": "silver-fox"
   },
   {
    "zooId": "miyagi-kitsune",
@@ -2350,6 +2390,30 @@
    "animalId": "african-elephant"
   },
   {
+   "zooId": "yamagata-kahoku",
+   "order": 1,
+   "animal": "ツキノワグマ",
+   "tag": "地元の動物",
+   "text": "保護されたクマを2026年7月から公開",
+   "animalId": "asiatic-black-bear"
+  },
+  {
+   "zooId": "yamagata-kahoku",
+   "order": 2,
+   "animal": "オニオオハシ",
+   "tag": "珍しい",
+   "text": "2025年に新しくできた「ずーいく」で展示",
+   "animalId": "toco-toucan"
+  },
+  {
+   "zooId": "yamagata-kahoku",
+   "order": 3,
+   "animal": "インドクジャク",
+   "tag": "人気",
+   "text": "羽を広げた姿が見られることも",
+   "animalId": "peafowl"
+  },
+  {
    "zooId": "fukushima-safari",
    "order": 1,
    "animal": "ライオン",
@@ -2363,7 +2427,7 @@
    "animal": "ペンギン",
    "tag": "人気",
    "text": "ふれあいエリアで近くから見られる",
-   "animalId": ""
+   "animalId": "king-penguin"
   },
   {
    "zooId": "ibaraki-kamine",
@@ -2451,7 +2515,7 @@
    "animal": "ベンガルトラ",
    "tag": "人気",
    "text": "サファリゾーンを歩く大きなトラ",
-   "animalId": ""
+   "animalId": "bengal-tiger"
   },
   {
    "zooId": "tochigi-nasu-safari",
@@ -2571,7 +2635,7 @@
    "animal": "ヒツジ",
    "tag": "人気",
    "text": "ヒツジの大行進や毛刈りショー",
-   "animalId": ""
+   "animalId": "sheep"
   },
   {
    "zooId": "chiba-mother",
@@ -2579,7 +2643,7 @@
    "animal": "ウシ",
    "tag": "ふれあい",
    "text": "乳しぼり体験ができる",
-   "animalId": ""
+   "animalId": "cattle"
   },
   {
    "zooId": "tokyo-edogawa",
@@ -2622,12 +2686,36 @@
    "animalId": "serval"
   },
   {
+   "zooId": "tokyo-oshima",
+   "order": 1,
+   "animal": "カラスバト",
+   "tag": "激レア",
+   "text": "国内で初めて繁殖に成功した島のハト",
+   "animalId": "wood-pigeon"
+  },
+  {
+   "zooId": "tokyo-oshima",
+   "order": 2,
+   "animal": "ワオキツネザル",
+   "tag": "人気",
+   "text": "溶岩でつくった国内最大級のサル島",
+   "animalId": "ring-tailed-lemur"
+  },
+  {
+   "zooId": "tokyo-oshima",
+   "order": 3,
+   "animal": "レッサーパンダ",
+   "tag": "人気",
+   "text": "頭の上の通路を渡る姿を下から見られる",
+   "animalId": "red-panda"
+  },
+  {
    "zooId": "kanagawa-yumemigasaki",
    "order": 1,
    "animal": "エリマキキツネザル",
    "tag": "珍しい",
    "text": "マダガスカルにすむ白黒のサル",
-   "animalId": ""
+   "animalId": "ruffed-lemur"
   },
   {
    "zooId": "kanagawa-yumemigasaki",
@@ -2643,7 +2731,7 @@
    "animal": "クロトキ",
    "tag": "珍しい",
    "text": "トキの仲間の黒い頭の鳥",
-   "animalId": ""
+   "animalId": "black-headed-ibis"
   },
   {
    "zooId": "toyama-family",
@@ -2683,7 +2771,7 @@
    "animal": "ベニイロフラミンゴ",
    "tag": "人気",
    "text": "あざやかなピンクのフラミンゴ",
-   "animalId": ""
+   "animalId": "american-flamingo"
   },
   {
    "zooId": "ishikawa-zoo",
@@ -2739,7 +2827,7 @@
    "animal": "ブラジルバク",
    "tag": "珍しい",
    "text": "鼻が少し長い南米の動物",
-   "animalId": ""
+   "animalId": "lowland-tapir"
   },
   {
    "zooId": "nagano-chausuyama",
@@ -2771,7 +2859,7 @@
    "animal": "アカカンガルー",
    "tag": "人気",
    "text": "かつて「ハッチ」が全国区の人気者に",
-   "animalId": ""
+   "animalId": "red-kangaroo"
   },
   {
    "zooId": "nagano-suzaka",
@@ -2779,7 +2867,7 @@
    "animal": "ベンガルトラ",
    "tag": "人気",
    "text": "小さな園で会える大きなトラ",
-   "animalId": ""
+   "animalId": "bengal-tiger"
   },
   {
    "zooId": "nagano-omachi",
@@ -2796,6 +2884,30 @@
    "tag": "地元の動物",
    "text": "北アルプスの山にすむ特別天然記念物",
    "animalId": "japanese-serow"
+  },
+  {
+   "zooId": "nagano-iida",
+   "order": 1,
+   "animal": "ミュラーテナガザル",
+   "tag": "珍しい",
+   "text": "ボルネオ島にすむテナガザル",
+   "animalId": "mullers-gibbon"
+  },
+  {
+   "zooId": "nagano-iida",
+   "order": 2,
+   "animal": "フンボルトペンギン",
+   "tag": "人気",
+   "text": "無料の動物園で会えるペンギン",
+   "animalId": "humboldt-penguin"
+  },
+  {
+   "zooId": "nagano-iida",
+   "order": 3,
+   "animal": "アンデスコンドル",
+   "tag": "珍しい",
+   "text": "世界最大級の飛ぶ鳥",
+   "animalId": "andean-condor"
   },
   {
    "zooId": "nagano-komoro",
@@ -2835,7 +2947,7 @@
    "animal": "タイワンリス",
    "tag": "ふれあい",
    "text": "手のひらに乗ってエサを食べる",
-   "animalId": ""
+   "animalId": "taiwan-squirrel"
   },
   {
    "zooId": "shizuoka-nihondaira",
@@ -2955,7 +3067,7 @@
    "animal": "フクロウ",
    "tag": "ふれあい",
    "text": "さまざまな種類のフクロウに会える",
-   "animalId": ""
+   "animalId": "owl"
   },
   {
    "zooId": "aichi-higashiyama",
@@ -3019,7 +3131,7 @@
    "animal": "リスザル",
    "tag": "人気",
    "text": "小さくて動きのすばやいサル",
-   "animalId": ""
+   "animalId": "squirrel-monkey"
   },
   {
    "zooId": "aichi-okazaki",
@@ -3035,7 +3147,7 @@
    "animal": "ベンガルトラ",
    "tag": "人気",
    "text": "山の動物園で会える大きなトラ",
-   "animalId": ""
+   "animalId": "bengal-tiger"
   },
   {
    "zooId": "mie-ouchiyama",
@@ -3051,7 +3163,7 @@
    "animal": "ヒツジ",
    "tag": "ふれあい",
    "text": "広い牧場でのんびり過ごす",
-   "animalId": ""
+   "animalId": "sheep"
   },
   {
    "zooId": "kyoto-kyoto",
@@ -3139,7 +3251,7 @@
    "animal": "アルパカ",
    "tag": "人気",
    "text": "ふわふわの毛の人気者",
-   "animalId": ""
+   "animalId": "alpaca"
   },
   {
    "zooId": "osaka-nifrel",
@@ -3235,7 +3347,7 @@
    "animal": "ヤギ",
    "tag": "ふれあい",
    "text": "エサやりやふれあいができる",
-   "animalId": ""
+   "animalId": "goat"
   },
   {
    "zooId": "wakayama-adventure",
@@ -3259,7 +3371,55 @@
    "animal": "ケープペンギン",
    "tag": "人気",
    "text": "陸を歩く姿が見られる",
-   "animalId": ""
+   "animalId": "african-penguin"
+  },
+  {
+   "zooId": "wakayama-castle",
+   "order": 1,
+   "animal": "モモイロペリカン",
+   "tag": "人気",
+   "text": "水禽園で大きなくちばしを見られる",
+   "animalId": "pelican"
+  },
+  {
+   "zooId": "wakayama-castle",
+   "order": 2,
+   "animal": "マーラ",
+   "tag": "珍しい",
+   "text": "ウサギのような脚で走るモルモットの仲間",
+   "animalId": "mara"
+  },
+  {
+   "zooId": "wakayama-castle",
+   "order": 3,
+   "animal": "エリマキキツネザル",
+   "tag": "珍しい",
+   "text": "マダガスカルの白黒のサル",
+   "animalId": "ruffed-lemur"
+  },
+  {
+   "zooId": "tottori-shinkyoji",
+   "order": 1,
+   "animal": "ニホンザル",
+   "tag": "人気",
+   "text": "サル山の群れを間近に見られる",
+   "animalId": "japanese-macaque"
+  },
+  {
+   "zooId": "tottori-shinkyoji",
+   "order": 2,
+   "animal": "ミーアキャット",
+   "tag": "人気",
+   "text": "立ち上がって見張りをする",
+   "animalId": "meerkat"
+  },
+  {
+   "zooId": "tottori-shinkyoji",
+   "order": 3,
+   "animal": "ヤギ",
+   "tag": "ふれあい",
+   "text": "すぐそばで会える",
+   "animalId": "goat"
   },
   {
    "zooId": "shimane-vogel",
@@ -3267,7 +3427,7 @@
    "animal": "フクロウ",
    "tag": "人気",
    "text": "さまざまな種類のフクロウが見られる",
-   "animalId": ""
+   "animalId": "owl"
   },
   {
    "zooId": "shimane-vogel",
@@ -3275,7 +3435,7 @@
    "animal": "ケープペンギン",
    "tag": "人気",
    "text": "園内をお散歩する姿が見られることも",
-   "animalId": ""
+   "animalId": "african-penguin"
   },
   {
    "zooId": "okayama-ikeda",
@@ -3292,6 +3452,22 @@
    "tag": "人気",
    "text": "岡山で会える人気者",
    "animalId": "red-panda"
+  },
+  {
+   "zooId": "okayama-shibukawa",
+   "order": 1,
+   "animal": "ウマ",
+   "tag": "ふれあい",
+   "text": "乗馬体験ができる",
+   "animalId": "horse"
+  },
+  {
+   "zooId": "okayama-shibukawa",
+   "order": 2,
+   "animal": "ヤギ",
+   "tag": "ふれあい",
+   "text": "広い山の中でのびのび暮らす",
+   "animalId": "goat"
   },
   {
    "zooId": "hiroshima-asa",
@@ -3363,7 +3539,7 @@
    "animal": "テナガザル",
    "tag": "人気",
    "text": "長い腕で木から木へ移る",
-   "animalId": ""
+   "animalId": "gibbon"
   },
   {
    "zooId": "tokushima-zoo",
@@ -3380,6 +3556,30 @@
    "tag": "珍しい",
    "text": "世界最大級の飛ぶ鳥",
    "animalId": "andean-condor"
+  },
+  {
+   "zooId": "kagawa-shirotori",
+   "order": 1,
+   "animal": "ホワイトタイガー",
+   "tag": "珍しい",
+   "text": "園のロゴにもなっているトラ",
+   "animalId": "white-tiger"
+  },
+  {
+   "zooId": "kagawa-shirotori",
+   "order": 2,
+   "animal": "ライオン",
+   "tag": "人気",
+   "text": "すぐ近くで見られる",
+   "animalId": "lion"
+  },
+  {
+   "zooId": "kagawa-shirotori",
+   "order": 3,
+   "animal": "ヤギ",
+   "tag": "ふれあい",
+   "text": "ふれあい広場でエサやりができる",
+   "animalId": "goat"
   },
   {
    "zooId": "ehime-tobe",
@@ -3419,7 +3619,7 @@
    "animal": "キングペンギン",
    "tag": "人気",
    "text": "大きなペンギン",
-   "animalId": ""
+   "animalId": "king-penguin"
   },
   {
    "zooId": "kochi-noichi",
@@ -3443,7 +3643,7 @@
    "animal": "フラミンゴ",
    "tag": "人気",
    "text": "3種類のフラミンゴが見られる",
-   "animalId": ""
+   "animalId": "greater-flamingo"
   },
   {
    "zooId": "fukuoka-fukuoka",
@@ -3475,7 +3675,7 @@
    "animal": "ホオアカトキ",
    "tag": "珍しい",
    "text": "顔の赤いトキの仲間",
-   "animalId": ""
+   "animalId": "bald-ibis"
   },
   {
    "zooId": "fukuoka-itozu",
@@ -3483,7 +3683,7 @@
    "animal": "ムササビ",
    "tag": "地元の動物",
    "text": "夜に木から木へ滑空する",
-   "animalId": ""
+   "animalId": "flying-squirrel"
   },
   {
    "zooId": "fukuoka-omuta",
@@ -3515,7 +3715,15 @@
    "animal": "ケープペンギン",
    "tag": "人気",
    "text": "近くで見られるペンギン",
-   "animalId": ""
+   "animalId": "african-penguin"
+  },
+  {
+   "zooId": "saga-jinno",
+   "order": 1,
+   "animal": "ウサギ",
+   "tag": "ふれあい",
+   "text": "園内の小動物園で会える",
+   "animalId": "rabbit"
   },
   {
    "zooId": "nagasaki-biopark",
@@ -3531,7 +3739,7 @@
    "animal": "リスザル",
    "tag": "人気",
    "text": "放し飼いの島で近くから見られる",
-   "animalId": ""
+   "animalId": "squirrel-monkey"
   },
   {
    "zooId": "nagasaki-biopark",
@@ -3540,6 +3748,54 @@
    "tag": "人気",
    "text": "エサやり体験ができることも",
    "animalId": "hippo"
+  },
+  {
+   "zooId": "nagasaki-kujukushima",
+   "order": 1,
+   "animal": "フンボルトペンギン",
+   "tag": "人気",
+   "text": "日本最大級の天井水槽のペンギン館",
+   "animalId": "humboldt-penguin"
+  },
+  {
+   "zooId": "nagasaki-kujukushima",
+   "order": 2,
+   "animal": "ツシマヤマネコ",
+   "tag": "激レア",
+   "text": "繁殖にも成功した長崎の希少なヤマネコ",
+   "animalId": "tsushima-cat"
+  },
+  {
+   "zooId": "nagasaki-kujukushima",
+   "order": 3,
+   "animal": "アミメキリン",
+   "tag": "人気",
+   "text": "九十九島を望む高台のキリン",
+   "animalId": "giraffe"
+  },
+  {
+   "zooId": "kumamoto-kumamoto",
+   "order": 1,
+   "animal": "チンパンジー",
+   "tag": "人気",
+   "text": "群れで暮らす「チンパンジー愛ランド」",
+   "animalId": "chimpanzee"
+  },
+  {
+   "zooId": "kumamoto-kumamoto",
+   "order": 2,
+   "animal": "カピバラ",
+   "tag": "人気",
+   "text": "江津湖のほとりでのんびり",
+   "animalId": "capybara"
+  },
+  {
+   "zooId": "kumamoto-kumamoto",
+   "order": 3,
+   "animal": "フンボルトペンギン",
+   "tag": "人気",
+   "text": "ペンギン・カピバラエリアで会える",
+   "animalId": "humboldt-penguin"
   },
   {
    "zooId": "kumamoto-cadley",
@@ -3595,7 +3851,7 @@
    "animal": "フラミンゴ",
    "tag": "人気",
    "text": "群れで行進する「フラミンゴショー」",
-   "animalId": ""
+   "animalId": "greater-flamingo"
   },
   {
    "zooId": "miyazaki-phoenix",
@@ -3603,7 +3859,7 @@
    "animal": "アビシニアコロブス",
    "tag": "珍しい",
    "text": "白黒の長い毛のサル",
-   "animalId": ""
+   "animalId": "guereza"
   },
   {
    "zooId": "kagoshima-hirakawa",
@@ -3630,6 +3886,22 @@
    "animalId": "white-tiger"
   },
   {
+   "zooId": "okinawa-kodomo",
+   "order": 1,
+   "animal": "ホワイトライオン",
+   "tag": "激レア",
+   "text": "九州・沖縄で初めて展示された白いライオン",
+   "animalId": "white-lion"
+  },
+  {
+   "zooId": "okinawa-kodomo",
+   "order": 2,
+   "animal": "ミーアキャット",
+   "tag": "人気",
+   "text": "立ち上がって見張りをする",
+   "animalId": "meerkat"
+  },
+  {
    "zooId": "okinawa-neopark",
    "order": 1,
    "animal": "ヤンバルクイナ",
@@ -3643,7 +3915,7 @@
    "animal": "ヨーロッパフラミンゴ",
    "tag": "人気",
    "text": "放し飼いの湖で群れを見られる",
-   "animalId": ""
+   "animalId": "greater-flamingo"
   }
  ],
  "animals": [
@@ -3656,7 +3928,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 5,
    "description": "脚はシマウマのようなしま模様だが、キリンに近い仲間。長い舌で木の葉をたぐり寄せて食べる。警戒心が強く、飼育がむずかしい。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Okapia_johnstoni1.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Okapia_johnstoni1.jpg/500px-Okapia_johnstoni1.jpg",
    "photoCredit": "CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3668,7 +3940,7 @@
    "iucn": "VU（危急）",
    "rarity": 5,
    "description": "オーストラリアにすむ小型のカンガルーの仲間。笑っているような顔から「世界一しあわせな動物」と呼ばれる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Setonix_brachyurus.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Setonix_brachyurus.jpg/500px-Setonix_brachyurus.jpg",
    "photoCredit": "撮影: GregTheBusker / CC BY 2.0 / Wikimedia Commons"
   },
   {
@@ -3680,7 +3952,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 5,
    "description": "ニューカレドニアの国鳥で、ほとんど飛べない鳥。冠羽を立てたり翼を広げたりして気持ちを表す。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cagou.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Cagou.jpg/500px-Cagou.jpg",
    "photoCredit": "撮影: Glen Fergus / CC BY-SA 2.5 / Wikimedia Commons"
   },
   {
@@ -3692,7 +3964,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 5,
    "description": "翼を広げると約180cmになる世界最大級のフクロウ。川の魚をとって食べる。日本では北海道東部にわずかにすむ。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubo_blakistoni.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Bubo_blakistoni.jpg/500px-Bubo_blakistoni.jpg",
    "photoCredit": "撮影: Tokumi / Public domain / Wikimedia Commons"
   },
   {
@@ -3704,7 +3976,7 @@
    "iucn": "VU（危急）",
    "rarity": 3,
    "description": "頭のてっぺんが赤い大きなツル。つがいで鳴き交わす声と求愛ダンスが美しい。国の特別天然記念物。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandschurenkranich.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Mandschurenkranich.jpg/500px-Mandschurenkranich.jpg",
    "photoCredit": "CC BY-SA 2.0 de / Wikimedia Commons"
   },
   {
@@ -3716,7 +3988,7 @@
    "iucn": "VU（危急）",
    "rarity": 4,
    "description": "大きなくちばしをもつ鳥。獲物の魚を待ってほとんど動かないことで有名。国内で見られる園は限られる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Balaeniceps_rex_2.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Balaeniceps_rex_2.jpg",
    "photoCredit": "撮影: Tetsuru / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3728,7 +4000,7 @@
    "iucn": "VU（危急）",
    "rarity": 3,
    "description": "陸上で最大級の肉食動物。泳ぎが得意で、海氷の上でアザラシをとる。地球温暖化で数が心配されている。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Polar_Bear_ANWR_1.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Polar_Bear_ANWR_1.jpg/500px-Polar_Bear_ANWR_1.jpg",
    "photoCredit": "撮影: Alan D. Wilson / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3740,7 +4012,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 2,
    "description": "日本最大の陸上動物。北海道のヒグマはエゾヒグマと呼ばれる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brown_bear_%28Ursus_arctos_arctos%29_smiling.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Brown_bear_%28Ursus_arctos_arctos%29_smiling.jpg/500px-Brown_bear_%28Ursus_arctos_arctos%29_smiling.jpg",
    "photoCredit": "撮影: Malene Thyssen / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3752,7 +4024,7 @@
    "iucn": "VU（危急）",
    "rarity": 2,
    "description": "胸の白い三日月もようが名前の由来。木登りが得意で、木の実をよく食べる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ursus_thibetanus_3_%28Wroclaw_zoo%29.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Ursus_thibetanus_3_%28Wroclaw_zoo%29.JPG/500px-Ursus_thibetanus_3_%28Wroclaw_zoo%29.JPG",
    "photoCredit": "撮影: Guérin Nicolas / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3764,7 +4036,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 2,
    "description": "しま模様の長い尾をもつ。日本は飼育数が世界でも多い国のひとつ。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_panda_in_Chausuyama_Zoo_04.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Red_panda_in_Chausuyama_Zoo_04.jpg/500px-Red_panda_in_Chausuyama_Zoo_04.jpg",
    "photoCredit": "撮影: Douglas Perkins / CC BY 4.0 / Wikimedia Commons"
   },
   {
@@ -3776,7 +4048,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 3,
    "description": "白い毛に黒いしま模様のベンガルトラ。野生ではとてもまれな色で、動物園で人気が高い。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Standing_white_tiger.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Standing_white_tiger.jpg/500px-Standing_white_tiger.jpg",
    "photoCredit": "撮影: Basile Morin / CC BY-SA 4.0 / Wikimedia Commons"
   },
   {
@@ -3788,7 +4060,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 3,
    "description": "トラの中でいちばん大きい。寒い地域にすみ、冬は毛が長くなる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/P.t.altaica_Tomak_Male.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/P.t.altaica_Tomak_Male.jpg/500px-P.t.altaica_Tomak_Male.jpg",
    "photoCredit": "撮影: Appaloosa / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3800,7 +4072,7 @@
    "iucn": "CR（深刻な絶滅危惧）",
    "rarity": 4,
    "description": "現在いるトラの中でいちばん小さい。野生の数がとても少ない。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E3%82%B9%E3%83%9E%E3%83%88%E3%83%A9%E3%83%88%E3%83%A9%EF%BC%90%EF%BC%97%EF%BC%90%EF%BC%96%EF%BC%92%EF%BC%93%E4%B8%8A%E9%87%8E%E5%8B%95%E7%89%A9%E5%9C%92%EF%BC%92.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/%E3%82%B9%E3%83%9E%E3%83%88%E3%83%A9%E3%83%88%E3%83%A9%EF%BC%90%EF%BC%97%EF%BC%90%EF%BC%96%EF%BC%92%EF%BC%93%E4%B8%8A%E9%87%8E%E5%8B%95%E7%89%A9%E5%9C%92%EF%BC%92.jpg/500px-%E3%82%B9%E3%83%9E%E3%83%88%E3%83%A9%E3%83%88%E3%83%A9%EF%BC%90%EF%BC%97%EF%BC%90%EF%BC%96%EF%BC%92%EF%BC%93%E4%B8%8A%E9%87%8E%E5%8B%95%E7%89%A9%E5%9C%92%EF%BC%92.jpg",
    "photoCredit": "撮影: Ｋａｔｕｕｙａ / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3812,7 +4084,7 @@
    "iucn": "VU（危急）",
    "rarity": 3,
    "description": "高い山の岩場にすむヒョウ。太くて長い尾を寒さよけやバランスに使う。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lightmatter_snowleopard.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Lightmatter_snowleopard.jpg/500px-Lightmatter_snowleopard.jpg",
    "photoCredit": "CC BY 2.0 / Wikimedia Commons"
   },
   {
@@ -3824,7 +4096,7 @@
    "iucn": "CR（深刻な絶滅危惧）",
    "rarity": 5,
    "description": "野生では100頭ほどしかいないとされる、世界でも特に少ないヒョウ。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amur_Leopard_Panthera_pardus_orientalis_Facing_Forward_1761px.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Amur_Leopard_Panthera_pardus_orientalis_Facing_Forward_1761px.jpg/500px-Amur_Leopard_Panthera_pardus_orientalis_Facing_Forward_1761px.jpg",
    "photoCredit": "撮影: Derek Ramsey / CC BY-SA 2.5 / Wikimedia Commons"
   },
   {
@@ -3836,7 +4108,7 @@
    "iucn": "VU（危急）",
    "rarity": 1,
    "description": "群れ（プライド）で暮らす唯一のネコ科動物。オスのたてがみが目印。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_waiting_in_Namibia.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Lion_waiting_in_Namibia.jpg/500px-Lion_waiting_in_Namibia.jpg",
    "photoCredit": "撮影: Kevin Pluck / CC BY 2.0 / Wikimedia Commons"
   },
   {
@@ -3848,7 +4120,7 @@
    "iucn": "VU（危急）",
    "rarity": 3,
    "description": "陸上で最も速い動物。短い距離なら時速100kmほどで走る。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Africat_Cheetah.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Africat_Cheetah.jpg/500px-Africat_Cheetah.jpg",
    "photoCredit": "撮影: Falense / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3860,7 +4132,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 2,
    "description": "アフリカゾウより耳が小さく、背中が丸い。日本の動物園で多く見られるゾウ。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/In_the_spotlight_-_A_wild_tusker_photographed_at_Bardiya_National_Park.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/In_the_spotlight_-_A_wild_tusker_photographed_at_Bardiya_National_Park.jpg/500px-In_the_spotlight_-_A_wild_tusker_photographed_at_Bardiya_National_Park.jpg",
    "photoCredit": "撮影: Shadow Ayush / CC BY-SA 4.0 / Wikimedia Commons"
   },
   {
@@ -3872,7 +4144,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 3,
    "description": "陸上でいちばん大きな動物。大きな耳で体の熱を逃がす。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant_near_ndutu.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Elephant_near_ndutu.jpg/500px-Elephant_near_ndutu.jpg",
    "photoCredit": "撮影: nickandmel2006 / CC BY-SA 2.0 / Wikimedia Commons"
   },
   {
@@ -3884,7 +4156,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 1,
    "description": "網の目のような模様のキリン。長い舌で高い木の葉を食べる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giraffa_camelopardalis_camelopardalis_%28Al_Ain_Zoo%2C_UAE%29%2C_crop_%26_flip.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Giraffa_camelopardalis_camelopardalis_%28Al_Ain_Zoo%2C_UAE%29%2C_crop_%26_flip.jpg/500px-Giraffa_camelopardalis_camelopardalis_%28Al_Ain_Zoo%2C_UAE%29%2C_crop_%26_flip.jpg",
    "photoCredit": "撮影: Doug Belshaw / CC BY 2.0 / Wikimedia Commons"
   },
   {
@@ -3896,7 +4168,7 @@
    "iucn": "VU（危急）",
    "rarity": 2,
    "description": "昼は水の中で過ごし、夜に陸へ上がって草を食べる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nijlpaard.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Nijlpaard.jpg/500px-Nijlpaard.jpg",
    "photoCredit": "撮影: P. Brundel / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3908,7 +4180,7 @@
    "iucn": "CR（深刻な絶滅危惧）",
    "rarity": 4,
    "description": "とがった上くちびるで木の葉をつまんで食べる。密猟で数が激減した。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diceros_bicornis.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Diceros_bicornis.jpg/500px-Diceros_bicornis.jpg",
    "photoCredit": "撮影: Jonathunder / GFDL 1.2 / Wikimedia Commons"
   },
   {
@@ -3920,7 +4192,7 @@
    "iucn": "NT（準絶滅危惧）",
    "rarity": 3,
    "description": "幅の広い口で地面の草を食べる、サイの中でいちばん大きな種類。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceratotherium_simum_kwh_2.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Ceratotherium_simum_kwh_2.jpg/500px-Ceratotherium_simum_kwh_2.jpg",
    "photoCredit": "撮影: Kwh / CC BY-SA 2.5 / Wikimedia Commons"
   },
   {
@@ -3932,7 +4204,7 @@
    "iucn": "CR（深刻な絶滅危惧）",
    "rarity": 3,
    "description": "群れで暮らす大型の類人猿。大人のオスは背中の毛が白くなり「シルバーバック」と呼ばれる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bristol.zoo.western.lowland.gorilla.arp.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Bristol.zoo.western.lowland.gorilla.arp.jpg/500px-Bristol.zoo.western.lowland.gorilla.arp.jpg",
    "photoCredit": "撮影: Adrian Pingstone / Public domain / Wikimedia Commons"
   },
   {
@@ -3944,7 +4216,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 2,
    "description": "人間にいちばん近い動物のひとつ。道具を使ってアリを釣るなど、かしこい。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pan_troglodytes_%28male%29.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Pan_troglodytes_%28male%29.jpg/500px-Pan_troglodytes_%28male%29.jpg",
    "photoCredit": "撮影: Hans Hillewaert / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3956,7 +4228,7 @@
    "iucn": "CR（深刻な絶滅危惧）",
    "rarity": 4,
    "description": "「森の人」という意味の名前。一生のほとんどを木の上で過ごす。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Orangutan2.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Orangutan2.jpg/500px-Orangutan2.jpg",
    "photoCredit": "撮影: Ltshears / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3968,7 +4240,7 @@
    "iucn": "VU（危急）",
    "rarity": 3,
    "description": "ユーカリの葉だけを食べ、1日の大半を眠って過ごす。1984年に日本へ初めて来た。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A_koala_at_Featherdale_Wildlife_Park_2025_%286%29.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/A_koala_at_Featherdale_Wildlife_Park_2025_%286%29.jpg/500px-A_koala_at_Featherdale_Wildlife_Park_2025_%286%29.jpg",
    "photoCredit": "撮影: Sadopaul / CC BY-SA 4.0 / Wikimedia Commons"
   },
   {
@@ -3980,7 +4252,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 5,
    "description": "穴を掘って暮らす有袋類。サイコロのような四角いフンをする。日本で会える園はわずか。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vombatus_ursinus_-Maria_Island_National_Park.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Vombatus_ursinus_-Maria_Island_National_Park.jpg/500px-Vombatus_ursinus_-Maria_Island_National_Park.jpg",
    "photoCredit": "撮影: JJ Harrison / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -3992,7 +4264,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 1,
    "description": "世界最大のネズミの仲間。泳ぎが得意で、冬の温泉に入る姿が人気。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bristol.zoo.capybara.arp.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Bristol.zoo.capybara.arp.jpg/500px-Bristol.zoo.capybara.arp.jpg",
    "photoCredit": "撮影: Adrian Pingstone / Public domain / Wikimedia Commons"
   },
   {
@@ -4004,7 +4276,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 2,
    "description": "白黒のしま模様の長い尾をもつ。朝は日光浴をする姿が見られる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lemur_catta_001.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Lemur_catta_001.jpg/500px-Lemur_catta_001.jpg",
    "photoCredit": "撮影: Alex Dunkel / CC BY 3.0 / Wikimedia Commons"
   },
   {
@@ -4016,7 +4288,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 1,
    "description": "世界でいちばん北にすむサル。温泉に入る長野のサルは世界的に有名。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Macaca_fuscata_fuscata1.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Macaca_fuscata_fuscata1.jpg/500px-Macaca_fuscata_fuscata1.jpg",
    "photoCredit": "撮影: KENPEI / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4028,7 +4300,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 3,
    "description": "日本固有のウシの仲間。国の特別天然記念物。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nihonkamoshika-akita.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Nihonkamoshika-akita.JPG/500px-Nihonkamoshika-akita.JPG",
    "photoCredit": "撮影: Kei hashi / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4040,7 +4312,7 @@
    "iucn": "LC（低懸念・日本では絶滅危惧）",
    "rarity": 5,
    "description": "高い山にすむ鳥で、冬は真っ白な羽になる。国の特別天然記念物で、動物園が保護に取り組んでいる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Ptarmigan_%28Lagopus_Muta%29.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Rock_Ptarmigan_%28Lagopus_Muta%29.jpg/500px-Rock_Ptarmigan_%28Lagopus_Muta%29.jpg",
    "photoCredit": "撮影: Jan Frode Haugseth / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4052,7 +4324,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 5,
    "description": "学名は「ニッポニア・ニッポン」。日本の野生のトキは一度絶滅し、佐渡で野生復帰が進んでいる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nipponia_nippon.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Nipponia_nippon.jpg/500px-Nipponia_nippon.jpg",
    "photoCredit": "撮影: Danielinblue / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4064,7 +4336,7 @@
    "iucn": "VU（危急）",
    "rarity": 4,
    "description": "全長1mをこえる世界最大級の両生類。「生きた化石」と呼ばれる国の特別天然記念物。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_giant_salamander_in_Tottori_Prefecture%2C_Japan.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Japanese_giant_salamander_in_Tottori_Prefecture%2C_Japan.jpg/500px-Japanese_giant_salamander_in_Tottori_Prefecture%2C_Japan.jpg",
    "photoCredit": "撮影: Salamandra2021 / CC BY-SA 4.0 / Wikimedia Commons"
   },
   {
@@ -4076,7 +4348,7 @@
    "iucn": "NT（準絶滅危惧）",
    "rarity": 5,
    "description": "世界最大のペンギン（コウテイペンギン）。日本で会えるのは2か所だけ。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emperor_Penguin_Manchot_empereur.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Emperor_Penguin_Manchot_empereur.jpg/500px-Emperor_Penguin_Manchot_empereur.jpg",
    "photoCredit": "撮影: Samuel Blanc / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4088,7 +4360,7 @@
    "iucn": "VU（危急）",
    "rarity": 1,
    "description": "日本の動物園や水族館でいちばん多く見られるペンギン。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Humboldt_Penguin_RWD2.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Humboldt_Penguin_RWD2.jpg/500px-Humboldt_Penguin_RWD2.jpg",
    "photoCredit": "撮影: Dick Daniels / CC BY-SA 4.0 / Wikimedia Commons"
   },
   {
@@ -4100,7 +4372,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 5,
    "description": "砂漠にすむ小さなヤマネコ。「砂漠の天使」と呼ばれ、国内で会える園は少ない。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Felis_margarita.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Felis_margarita.jpg",
    "photoCredit": "撮影: DocTaxon / Public domain / Wikimedia Commons"
   },
   {
@@ -4112,7 +4384,7 @@
    "iucn": "VU（危急）",
    "rarity": 3,
    "description": "いちばん小さなクマ。胸の三日月もようと長い舌が特徴。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sitting_sun_bear.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Sitting_sun_bear.jpg/500px-Sitting_sun_bear.jpg",
    "photoCredit": "撮影: Tambako The Jaguar / CC BY-SA 2.0 / Wikimedia Commons"
   },
   {
@@ -4124,7 +4396,7 @@
    "iucn": "VU（危急）",
    "rarity": 3,
    "description": "長い舌でアリやシロアリをなめとって食べる。歯はない。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oso_hormiguero_%28Myrmecophaga_tridactyla%29_%288697865538%29.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Oso_hormiguero_%28Myrmecophaga_tridactyla%29_%288697865538%29.jpg/500px-Oso_hormiguero_%28Myrmecophaga_tridactyla%29_%288697865538%29.jpg",
    "photoCredit": "撮影: Fernando Flores / CC BY-SA 2.0 / Wikimedia Commons"
   },
   {
@@ -4136,7 +4408,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 4,
    "description": "長い耳と鼻をもち、シロアリを食べる。ツチブタ科はこの1種だけ。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Orycteropus_afer_by_OpenCage.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Orycteropus_afer_by_OpenCage.jpg/500px-Orycteropus_afer_by_OpenCage.jpg",
    "photoCredit": "撮影: OpenCage / CC BY-SA 2.5 / Wikimedia Commons"
   },
   {
@@ -4148,7 +4420,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 3,
    "description": "頭に「かぶと」をもつ飛べない大きな鳥。強い脚で身を守る。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Southern_Cassowary_in_rainforest.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Southern_Cassowary_in_rainforest.jpg/500px-Southern_Cassowary_in_rainforest.jpg",
    "photoCredit": "撮影: Dave Kimble / Public domain / Wikimedia Commons"
   },
   {
@@ -4160,7 +4432,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 5,
    "description": "1981年に新種として発表された、ほとんど飛べない鳥。国の天然記念物。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Okinawa_Rail_imported_from_iNaturalist_photo_388492786_on_12_June_2024.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Okinawa_Rail_imported_from_iNaturalist_photo_388492786_on_12_June_2024.jpg/500px-Okinawa_Rail_imported_from_iNaturalist_photo_388492786_on_12_June_2024.jpg",
    "photoCredit": "撮影: Wich’yanan L / CC BY 4.0 / Wikimedia Commons"
   },
   {
@@ -4172,7 +4444,7 @@
    "iucn": "LC（低懸念・日本では絶滅危惧）",
    "rarity": 4,
    "description": "翼を広げると約2mになる大きなワシ。日本では数が減り、国の天然記念物。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aquila_chrysaetos_Flickr.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Aquila_chrysaetos_Flickr.jpg/500px-Aquila_chrysaetos_Flickr.jpg",
    "photoCredit": "撮影: Rocky / CC BY 2.0 / Wikimedia Commons"
   },
   {
@@ -4184,7 +4456,7 @@
    "iucn": "VU（危急）",
    "rarity": 2,
    "description": "いちばん小さなカワウソ。器用な前足で小石で遊ぶ。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oriental_clawless_otter.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Oriental_clawless_otter.jpg/500px-Oriental_clawless_otter.jpg",
    "photoCredit": "撮影: Ivanhoe / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4196,7 +4468,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 2,
    "description": "大きな耳で獲物の音を聞き、高くジャンプしてとらえる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serval_in_Tanzania.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Serval_in_Tanzania.jpg/500px-Serval_in_Tanzania.jpg",
    "photoCredit": "CC BY-SA 2.5 / Wikimedia Commons"
   },
   {
@@ -4208,7 +4480,7 @@
    "iucn": "VU（危急）",
    "rarity": 3,
    "description": "オスの顔が赤と青のあざやかな色をしたサル。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandrill_Albert_September_2015_Zoo_Berlin_%282%29.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Mandrill_Albert_September_2015_Zoo_Berlin_%282%29.jpg/500px-Mandrill_Albert_September_2015_Zoo_Berlin_%282%29.jpg",
    "photoCredit": "撮影: Katma0601 / CC BY-SA 4.0 / Wikimedia Commons"
   },
   {
@@ -4220,7 +4492,7 @@
    "iucn": "",
    "rarity": 4,
    "description": "落ち葉のような姿で水底にひそみ、魚を吸いこんで食べるカメ。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Matamata_turtle_2048x1536.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Matamata_turtle_2048x1536.jpg/500px-Matamata_turtle_2048x1536.jpg",
    "photoCredit": "撮影: Brunobarreto / Public domain / Wikimedia Commons"
   },
   {
@@ -4232,7 +4504,7 @@
    "iucn": "VU（危急）",
    "rarity": 3,
    "description": "翼を広げると3mになる、世界最大級の飛ぶ鳥。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AndeanCondorMale.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AndeanCondorMale.jpg/500px-AndeanCondorMale.jpg",
    "photoCredit": "撮影: Greg Hume / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4244,7 +4516,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 3,
    "description": "冬は真っ白、夏は茶色っぽい毛に生え変わるキツネ。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alopex_lagopus%2C_Asahikawa_Asahiyama_Zoological_Park.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Alopex_lagopus%2C_Asahikawa_Asahiyama_Zoological_Park.jpg/500px-Alopex_lagopus%2C_Asahikawa_Asahiyama_Zoological_Park.jpg",
    "photoCredit": "撮影: 欅 (Keyaki) / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4256,7 +4528,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 1,
    "description": "北海道にすむアカギツネの仲間。ふさふさの尾が特徴。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vulpes_vulpes_laying_in_snow.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Vulpes_vulpes_laying_in_snow.jpg/500px-Vulpes_vulpes_laying_in_snow.jpg",
    "photoCredit": "撮影: Shiretoko-Shari Tourist Association / Attribution / Wikimedia Commons"
   },
   {
@@ -4268,7 +4540,7 @@
    "iucn": "VU（危急）",
    "rarity": 3,
    "description": "世界最大級のリクガメ。100年以上生きることもある。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A._gigantea_Aldabra_Giant_Tortoise.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/A._gigantea_Aldabra_Giant_Tortoise.jpg/500px-A._gigantea_Aldabra_Giant_Tortoise.jpg",
    "photoCredit": "撮影: Childzy / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4280,7 +4552,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 5,
    "description": "体重はカバの10分の1ほどの小さなカバ。森にすみ、オカピ・ジャイアントパンダとあわせて「世界三大珍獣」と呼ばれる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pygmy_hippopotamus_pair.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pygmy_hippopotamus_pair.jpg/500px-Pygmy_hippopotamus_pair.jpg",
    "photoCredit": "撮影: Chuckupd / Public domain / Wikimedia Commons"
   },
   {
@@ -4292,7 +4564,7 @@
    "iucn": "CR（日本の環境省レッドリスト）",
    "rarity": 5,
    "description": "対馬だけにすむヤマネコ。野生は100頭ほどとされ、国の天然記念物。動物園が保護増殖に協力している。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsushima_Cat_001.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Tsushima_Cat_001.jpg/500px-Tsushima_Cat_001.jpg",
    "photoCredit": "撮影: Pontafon / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4304,7 +4576,7 @@
    "iucn": "EN（絶滅危惧）",
    "rarity": 5,
    "description": "肉食の有袋類。夜に大きな声で鳴くことから「デビル」の名がついた。国内で会える園はごくわずか。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarcophilus_harrisii_taranna_edit.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Sarcophilus_harrisii_taranna_edit.jpg/500px-Sarcophilus_harrisii_taranna_edit.jpg",
    "photoCredit": "撮影: JJ Harrison / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4316,7 +4588,7 @@
    "iucn": "LC（低懸念）",
    "rarity": 4,
    "description": "白いあごひげとオレンジ色の額をもつサル。「世界一美しいサル」とも言われる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cercopithecus_neglectus.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Cercopithecus_neglectus.jpg/500px-Cercopithecus_neglectus.jpg",
    "photoCredit": "撮影: Hans Hillewaert / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4328,7 +4600,7 @@
    "iucn": "NT（準絶滅危惧）",
    "rarity": 5,
    "description": "大人でも体高30〜40cmほどの、世界最小クラスのシカ。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pudupuda_male_Lliuco_Jan05_2-PhotoJimenez.JPG?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Pudupuda_male_Lliuco_Jan05_2-PhotoJimenez.JPG/500px-Pudupuda_male_Lliuco_Jan05_2-PhotoJimenez.JPG",
    "photoCredit": "撮影: Salix / CC BY-SA 3.0 / Wikimedia Commons"
   },
   {
@@ -4340,7 +4612,7 @@
    "iucn": "NT（準絶滅危惧）",
    "rarity": 3,
    "description": "アメリカ大陸で最大のネコ科動物。かむ力がとても強く、泳ぎも得意。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Standing_jaguar.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Standing_jaguar.jpg/500px-Standing_jaguar.jpg",
    "photoCredit": "撮影: USFWS / Public domain / Wikimedia Commons"
   },
   {
@@ -4352,8 +4624,500 @@
    "iucn": "LC（低懸念）",
    "rarity": 3,
    "description": "群れで狩りをする。笑い声のような鳴き声で仲間と連絡をとる。",
-   "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Spotted_Hyena%2C_Ngorongoro.jpg?width=800",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Spotted_Hyena%2C_Ngorongoro.jpg/500px-Spotted_Hyena%2C_Ngorongoro.jpg",
    "photoCredit": "撮影: D. Gordon E. Robertson / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "red-kangaroo",
+   "name": "アカカンガルー",
+   "en": "Red kangaroo",
+   "family": "カンガルー科",
+   "habitat": "オーストラリアの乾燥地",
+   "iucn": "LC（低懸念）",
+   "rarity": 2,
+   "description": "いちばん大きなカンガルー。強い後ろ脚で1回に数mも跳ぶ。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/RedRoo.JPG/500px-RedRoo.JPG",
+   "photoCredit": "撮影: Rileypie / Public domain / Wikimedia Commons"
+  },
+  {
+   "id": "guereza",
+   "name": "アビシニアコロブス",
+   "en": "Mantled guereza",
+   "family": "オナガザル科",
+   "habitat": "アフリカ中部・東部の森林",
+   "iucn": "LC（低懸念）",
+   "rarity": 3,
+   "description": "白と黒の長い毛がマントのように垂れるサル。木の葉を食べる。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Mantled_Guereza.jpg/500px-Mantled_Guereza.jpg",
+   "photoCredit": "撮影: Cburnett / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "alpaca",
+   "name": "アルパカ",
+   "en": "Alpaca",
+   "family": "ラクダ科",
+   "habitat": "南アメリカ・アンデス（家畜）",
+   "iucn": "",
+   "rarity": 1,
+   "description": "ふわふわの毛をとるために飼われてきたラクダの仲間。おだやかな性格。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Corazon_Full.jpg/500px-Corazon_Full.jpg",
+   "photoCredit": "撮影: Notnoisy / CC BY 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "cattle",
+   "name": "ウシ",
+   "en": "Cattle",
+   "family": "ウシ科",
+   "habitat": "世界中（家畜）",
+   "iucn": "",
+   "rarity": 1,
+   "description": "牛乳やお肉のために世界中で飼われている家畜。牧場では乳しぼり体験ができることも。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Koe_zijaanzicht_2.JPG/500px-Koe_zijaanzicht_2.JPG",
+   "photoCredit": "CC BY 1.0 / Wikimedia Commons"
+  },
+  {
+   "id": "ezo-sika",
+   "name": "エゾシカ",
+   "en": "Ezo sika deer",
+   "family": "シカ科",
+   "habitat": "北海道",
+   "iucn": "LC（低懸念）",
+   "rarity": 2,
+   "description": "北海道にすむ大型のシカ。オスは秋になると立派な角をもつ。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/C.n.yesoensis--modified.jpg/500px-C.n.yesoensis--modified.jpg",
+   "photoCredit": "撮影: 100yen / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "ruffed-lemur",
+   "name": "エリマキキツネザル",
+   "en": "Black-and-white ruffed lemur",
+   "family": "キツネザル科",
+   "habitat": "マダガスカル東部の熱帯林",
+   "iucn": "CR（深刻な絶滅危惧）",
+   "rarity": 4,
+   "description": "首まわりの毛がえりまきのように見えるキツネザル。大きな声で鳴き交わす。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Black-and-White_Ruffed_Lemur%2C_Mantadia%2C_Madagascar.jpg/500px-Black-and-White_Ruffed_Lemur%2C_Mantadia%2C_Madagascar.jpg",
+   "photoCredit": "撮影: Frank Vassen / CC BY 2.0 / Wikimedia Commons"
+  },
+  {
+   "id": "crested-argus",
+   "name": "カンムリセイラン",
+   "en": "Crested argus",
+   "family": "キジ科",
+   "habitat": "ベトナム・ラオス・マレー半島の森林",
+   "iucn": "EN（絶滅危惧）",
+   "rarity": 5,
+   "description": "オスはとても長い尾羽をもつキジの仲間。国内で見られる園はごくわずか。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Tr%C4%A9_sao%2C_con_m%C3%A1i.JPG/500px-Tr%C4%A9_sao%2C_con_m%C3%A1i.JPG",
+   "photoCredit": "撮影: Nguyễn Thanh Quang / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "king-penguin",
+   "name": "キングペンギン",
+   "en": "King penguin",
+   "family": "ペンギン科",
+   "habitat": "南極周辺の島",
+   "iucn": "LC（低懸念）",
+   "rarity": 2,
+   "description": "2番目に大きなペンギン。首のオレンジ色が目印で、冬の「ペンギンの散歩」でも有名。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Penguins_Edinburgh_Zoo_2004_SMC.jpg/500px-Penguins_Edinburgh_Zoo_2004_SMC.jpg",
+   "photoCredit": "CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "silver-fox",
+   "name": "ギンギツネ",
+   "en": "Silver fox",
+   "family": "イヌ科",
+   "habitat": "北アメリカなど（アカギツネの毛色の一つ）",
+   "iucn": "LC（低懸念）",
+   "rarity": 3,
+   "description": "アカギツネのうち、黒や銀色の毛をもつものをこう呼ぶ。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Vulpes_vulpes_sitting.jpg/500px-Vulpes_vulpes_sitting.jpg",
+   "photoCredit": "撮影: National Park Service / Public domain / Wikimedia Commons"
+  },
+  {
+   "id": "black-headed-ibis",
+   "name": "クロトキ",
+   "en": "Black-headed ibis",
+   "family": "トキ科",
+   "habitat": "南アジア・東南アジアの湿地",
+   "iucn": "NT（準絶滅危惧）",
+   "rarity": 3,
+   "description": "頭と首が黒い、白いトキの仲間。長く曲がったくちばしで泥の中の生き物をとる。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Black-headed_Ibis_%288028611832%29.jpg/500px-Black-headed_Ibis_%288028611832%29.jpg",
+   "photoCredit": "撮影: Koshy Koshy / CC BY 2.0 / Wikimedia Commons"
+  },
+  {
+   "id": "african-penguin",
+   "name": "ケープペンギン",
+   "en": "African penguin",
+   "family": "ペンギン科",
+   "habitat": "アフリカ南部の海岸",
+   "iucn": "EN（絶滅危惧）",
+   "rarity": 2,
+   "description": "アフリカにすむペンギン。胸の黒い帯と点もようで1羽ずつ見分けられる。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/African.penguin.bristol.750pix_%28Pingstone%29.jpg/500px-African.penguin.bristol.750pix_%28Pingstone%29.jpg",
+   "photoCredit": "撮影: Adrian Pingstone / Public domain / Wikimedia Commons"
+  },
+  {
+   "id": "spotted-seal",
+   "name": "ゴマフアザラシ",
+   "en": "Spotted seal",
+   "family": "アザラシ科",
+   "habitat": "北太平洋・オホーツク海",
+   "iucn": "LC（低懸念）",
+   "rarity": 2,
+   "description": "ごまをふったような点もようのアザラシ。冬は北海道の流氷の上で子育てする。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Spotted_Seal_mombestu2.jpg",
+   "photoCredit": "撮影: コムケ / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "taiwan-squirrel",
+   "name": "タイワンリス",
+   "en": "Pallas's squirrel",
+   "family": "リス科",
+   "habitat": "台湾・中国南部（日本では外来種）",
+   "iucn": "LC（低懸念）",
+   "rarity": 1,
+   "description": "台湾などにすむリス。日本では一部の地域に外来種として広がっている。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Callosciurus_flavimanus.JPG/500px-Callosciurus_flavimanus.JPG",
+   "photoCredit": "CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "gibbon",
+   "name": "シロテテナガザル",
+   "en": "Lar gibbon",
+   "family": "テナガザル科",
+   "habitat": "東南アジアの熱帯林",
+   "iucn": "EN（絶滅危惧）",
+   "rarity": 2,
+   "description": "長い腕で枝から枝へ渡る小型の類人猿。夫婦で歌うように鳴き交わす。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Weisshandgibbon_tierpark_berlin.jpg/500px-Weisshandgibbon_tierpark_berlin.jpg",
+   "photoCredit": "撮影: Matthias Trautsch / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "mullers-gibbon",
+   "name": "ミュラーテナガザル",
+   "en": "Müller's gibbon",
+   "family": "テナガザル科",
+   "habitat": "ボルネオ島",
+   "iucn": "EN（絶滅危惧）",
+   "rarity": 4,
+   "description": "ボルネオ島だけにすむテナガザル。国内で見られる園は少ない。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MuellersGibbon.jpg/500px-MuellersGibbon.jpg",
+   "photoCredit": "撮影: Greg Hume / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "japanese-badger",
+   "name": "ニホンアナグマ",
+   "en": "Japanese badger",
+   "family": "イタチ科",
+   "habitat": "本州・四国・九州",
+   "iucn": "LC（低懸念）",
+   "rarity": 2,
+   "description": "日本だけにすむアナグマ。太い前足で穴を掘って暮らす。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Meles_meles_anakuma_at_Inokashira_Park_Zoo.jpg/500px-Meles_meles_anakuma_at_Inokashira_Park_Zoo.jpg",
+   "photoCredit": "撮影: Nzrst1jx / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "japanese-squirrel",
+   "name": "ニホンリス",
+   "en": "Japanese squirrel",
+   "family": "リス科",
+   "habitat": "本州・四国・九州の森",
+   "iucn": "LC（低懸念）",
+   "rarity": 2,
+   "description": "日本だけにすむリス。冬は耳の毛がのびる。クルミを上手に割って食べる。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Japanese_Squirrel_edit2.jpg/500px-Japanese_Squirrel_edit2.jpg",
+   "photoCredit": "撮影: Ma2bara / Public domain / Wikimedia Commons"
+  },
+  {
+   "id": "sheep",
+   "name": "ヒツジ",
+   "en": "Sheep",
+   "family": "ウシ科",
+   "habitat": "世界中（家畜）",
+   "iucn": "",
+   "rarity": 1,
+   "description": "毛や肉のために飼われる家畜。群れで行動し、先頭について歩く。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/500px-Flock_of_sheep.jpg",
+   "photoCredit": "撮影: Keith Weller / Public domain / Wikimedia Commons"
+  },
+  {
+   "id": "owl",
+   "name": "フクロウ",
+   "en": "Ural owl",
+   "family": "フクロウ科",
+   "habitat": "日本・ユーラシアの森",
+   "iucn": "LC（低懸念）",
+   "rarity": 2,
+   "description": "夜に狩りをする鳥。音をたてずに飛び、顔の形で小さな音も聞き分ける。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Strix_uralensis%2C_Kotka%2C_Finland_1.jpg/500px-Strix_uralensis%2C_Kotka%2C_Finland_1.jpg",
+   "photoCredit": "撮影: Jyrki Salmi / CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  {
+   "id": "greater-flamingo",
+   "name": "ヨーロッパフラミンゴ",
+   "en": "Greater flamingo",
+   "family": "フラミンゴ科",
+   "habitat": "アフリカ・南ヨーロッパ・西アジア",
+   "iucn": "LC（低懸念）",
+   "rarity": 1,
+   "description": "いちばん大きなフラミンゴ。淡いピンク色で、片足で立って休む。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Phoenicopterus_roseus_%28Walvis_Bay%29.jpg/500px-Phoenicopterus_roseus_%28Walvis_Bay%29.jpg",
+   "photoCredit": "撮影: Hans Hillewaert / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "american-flamingo",
+   "name": "ベニイロフラミンゴ",
+   "en": "American flamingo",
+   "family": "フラミンゴ科",
+   "habitat": "カリブ海沿岸",
+   "iucn": "LC（低懸念）",
+   "rarity": 2,
+   "description": "いちばん色の濃いフラミンゴ。食べ物にふくまれる色素で赤くなる。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Caribbean_flamingo10.jpg/500px-Caribbean_flamingo10.jpg",
+   "photoCredit": "撮影: Martin Pettitt / CC BY 2.0 / Wikimedia Commons"
+  },
+  {
+   "id": "lowland-tapir",
+   "name": "ブラジルバク",
+   "en": "South American tapir",
+   "family": "バク科",
+   "habitat": "南アメリカの森林",
+   "iucn": "VU（危急）",
+   "rarity": 3,
+   "description": "少し長い鼻をもつ南米の動物。泳ぎが得意で、水辺で暮らす。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Brazilian_tapir_zoo.JPG/500px-Brazilian_tapir_zoo.JPG",
+   "photoCredit": "撮影: LadyofHats / Public domain / Wikimedia Commons"
+  },
+  {
+   "id": "bengal-tiger",
+   "name": "ベンガルトラ",
+   "en": "Bengal tiger",
+   "family": "ネコ科",
+   "habitat": "インド・バングラデシュなど",
+   "iucn": "EN（絶滅危惧）",
+   "rarity": 2,
+   "description": "インドなどにすむトラ。ホワイトタイガーはこのベンガルトラの白い毛のもの。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg/500px-Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg",
+   "photoCredit": "撮影: Charles J. Sharp / CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  {
+   "id": "bald-ibis",
+   "name": "ホオアカトキ",
+   "en": "Northern bald ibis",
+   "family": "トキ科",
+   "habitat": "モロッコ・中東",
+   "iucn": "EN（絶滅危惧）",
+   "rarity": 4,
+   "description": "頭に羽がなく、顔が赤いトキの仲間。野生ではとても数が少ない。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Ibis_chauve_calviac.JPG/500px-Ibis_chauve_calviac.JPG",
+   "photoCredit": "撮影: Rapha-Hëll / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "miyako-tanago",
+   "name": "ミヤコタナゴ",
+   "en": "Tokyo bitterling",
+   "family": "コイ科",
+   "habitat": "関東地方の小川（ごく一部）",
+   "iucn": "",
+   "rarity": 5,
+   "description": "関東地方だけにすむ小さな淡水魚で、国の天然記念物。野生ではほとんど見られない。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Tanakia_tanago_KamoSea.jpg/500px-Tanakia_tanago_KamoSea.jpg",
+   "photoCredit": "撮影: Totti / CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  {
+   "id": "flying-squirrel",
+   "name": "ムササビ",
+   "en": "Japanese giant flying squirrel",
+   "family": "リス科",
+   "habitat": "本州・四国・九州の森",
+   "iucn": "LC（低懸念）",
+   "rarity": 3,
+   "description": "手足の間の膜を広げて、木から木へ100m以上も滑空する。夜行性。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Pteromys_leucogenys_fauna_japonica.jpg/500px-Pteromys_leucogenys_fauna_japonica.jpg",
+   "photoCredit": "Public domain / Wikimedia Commons"
+  },
+  {
+   "id": "goat",
+   "name": "ヤギ",
+   "en": "Goat",
+   "family": "ウシ科",
+   "habitat": "世界中（家畜）",
+   "iucn": "",
+   "rarity": 1,
+   "description": "乳や毛のために飼われる家畜。高いところに登るのが得意。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Irish_Goat.jpg/500px-Irish_Goat.jpg",
+   "photoCredit": "撮影: Steve Ford Elliott / CC BY 2.0 / Wikimedia Commons"
+  },
+  {
+   "id": "squirrel-monkey",
+   "name": "リスザル",
+   "en": "Squirrel monkey",
+   "family": "オマキザル科",
+   "habitat": "南アメリカの熱帯林",
+   "iucn": "LC（低懸念）",
+   "rarity": 1,
+   "description": "群れで暮らす小さなサル。すばやく木の上を動き回る。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Common.squirrel.monkey.arp.jpg/500px-Common.squirrel.monkey.arp.jpg",
+   "photoCredit": "撮影: Adrian Pingstone / Public domain / Wikimedia Commons"
+  },
+  {
+   "id": "llama",
+   "name": "ラマ",
+   "en": "Llama",
+   "family": "ラクダ科",
+   "habitat": "南アメリカ・アンデス（家畜）",
+   "iucn": "",
+   "rarity": 1,
+   "description": "荷物を運ぶために飼われてきたラクダの仲間。アルパカより大きい。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Llama_La_Paz_Bolivia.jpg/500px-Llama_La_Paz_Bolivia.jpg",
+   "photoCredit": "CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "prairie-dog",
+   "name": "プレーリードッグ",
+   "en": "Black-tailed prairie dog",
+   "family": "リス科",
+   "habitat": "北アメリカの草原",
+   "iucn": "LC（低懸念）",
+   "rarity": 1,
+   "description": "地下に巣穴の「町」をつくって暮らすリスの仲間。立ち上がって見張りをする。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Cynomys_ludovicianus5.jpg/500px-Cynomys_ludovicianus5.jpg",
+   "photoCredit": "CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "peafowl",
+   "name": "インドクジャク",
+   "en": "Indian peafowl",
+   "family": "キジ科",
+   "habitat": "インド・スリランカ",
+   "iucn": "LC（低懸念）",
+   "rarity": 1,
+   "description": "オスは長く美しい飾り羽を広げて求愛する。白い品種はシロクジャクと呼ばれる。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Pavo_cristatus_male.jpg/500px-Pavo_cristatus_male.jpg",
+   "photoCredit": "撮影: Bautsch / Public domain / Wikimedia Commons"
+  },
+  {
+   "id": "puma",
+   "name": "ピューマ",
+   "en": "Puma",
+   "family": "ネコ科",
+   "habitat": "南北アメリカ",
+   "iucn": "LC（低懸念）",
+   "rarity": 3,
+   "description": "山から砂漠まで広くすむ大型のネコ。ジャンプ力がとても強い。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Puma_concolor_in_shizuoka_city_nihondaira_zoo2.jpg/500px-Puma_concolor_in_shizuoka_city_nihondaira_zoo2.jpg",
+   "photoCredit": "撮影: Misei sen / CC BY 4.0 / Wikimedia Commons"
+  },
+  {
+   "id": "river-otter",
+   "name": "カナダカワウソ",
+   "en": "North American river otter",
+   "family": "イタチ科",
+   "habitat": "北アメリカの川や湖",
+   "iucn": "LC（低懸念）",
+   "rarity": 3,
+   "description": "北アメリカにすむカワウソ。泳ぎが得意で、仲間と遊ぶように泳ぐ。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Northern_River_Otter_on_Seedskadee_NWR_%2822802102984%29.jpg/500px-Northern_River_Otter_on_Seedskadee_NWR_%2822802102984%29.jpg",
+   "photoCredit": "撮影: USFWS Mountain-Prairie / Public domain / Wikimedia Commons"
+  },
+  {
+   "id": "toco-toucan",
+   "name": "オニオオハシ",
+   "en": "Toco toucan",
+   "family": "オオハシ科",
+   "habitat": "南アメリカ",
+   "iucn": "LC（低懸念）",
+   "rarity": 3,
+   "description": "体の3分の1ほどもある大きなオレンジ色のくちばしが特徴の鳥。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/500px-006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+   "photoCredit": "撮影: Giles Laurent / CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  {
+   "id": "wood-pigeon",
+   "name": "カラスバト",
+   "en": "Japanese wood pigeon",
+   "family": "ハト科",
+   "habitat": "日本の島々の森",
+   "iucn": "NT（準絶滅危惧）",
+   "rarity": 4,
+   "description": "黒っぽい体に緑や紫のつやがある大きなハト。伊豆諸島などの島にすむ天然記念物。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Columba_janthina_nitens_inokashira_1.jpg/500px-Columba_janthina_nitens_inokashira_1.jpg",
+   "photoCredit": "撮影: Totti / CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  {
+   "id": "pelican",
+   "name": "モモイロペリカン",
+   "en": "Great white pelican",
+   "family": "ペリカン科",
+   "habitat": "アフリカ・南ヨーロッパ・アジア",
+   "iucn": "LC（低懸念）",
+   "rarity": 2,
+   "description": "大きなのど袋で魚をすくって食べる。繁殖期には体がうすいピンク色になる。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Pelecanus_onocrotalus_Great_White_Pelecan_Liesbeek.JPG/500px-Pelecanus_onocrotalus_Great_White_Pelecan_Liesbeek.JPG",
+   "photoCredit": "撮影: Andrew massyn / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "mara",
+   "name": "マーラ",
+   "en": "Patagonian mara",
+   "family": "テンジクネズミ科",
+   "habitat": "アルゼンチンの草原",
+   "iucn": "NT（準絶滅危惧）",
+   "rarity": 3,
+   "description": "ウサギのような長い脚で走る、モルモットの仲間。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Mara_1.jpg/500px-Mara_1.jpg",
+   "photoCredit": "撮影: Diana / CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  {
+   "id": "horse",
+   "name": "ウマ",
+   "en": "Horse",
+   "family": "ウマ科",
+   "habitat": "世界中（家畜）",
+   "iucn": "",
+   "rarity": 1,
+   "description": "人と長く暮らしてきた家畜。乗馬体験ができる施設も多い。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Biandintz_eta_zaldiak_-_modified2.jpg/500px-Biandintz_eta_zaldiak_-_modified2.jpg",
+   "photoCredit": "撮影: Mikel Ortega / CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  {
+   "id": "rabbit",
+   "name": "ウサギ",
+   "en": "Domestic rabbit",
+   "family": "ウサギ科",
+   "habitat": "世界中（家畜）",
+   "iucn": "",
+   "rarity": 1,
+   "description": "長い耳でまわりの音を聞く。ふれあいコーナーの人気者。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Pet_rabbit_white_2009.JPG/500px-Pet_rabbit_white_2009.JPG",
+   "photoCredit": "撮影: Steven Lek / Public domain / Wikimedia Commons"
+  },
+  {
+   "id": "white-lion",
+   "name": "ホワイトライオン",
+   "en": "White lion",
+   "family": "ネコ科",
+   "habitat": "南アフリカ（ライオンの白変種）",
+   "iucn": "VU（危急）",
+   "rarity": 4,
+   "description": "白っぽい毛のライオン。アルビノではなく、毛の色の遺伝による。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/White_Lion.jpg/500px-White_Lion.jpg",
+   "photoCredit": "撮影: Stano Novak / CC BY 2.5 / Wikimedia Commons"
+  },
+  {
+   "id": "meerkat",
+   "name": "ミーアキャット",
+   "en": "Meerkat",
+   "family": "マングース科",
+   "habitat": "アフリカ南部の乾燥地",
+   "iucn": "LC（低懸念）",
+   "rarity": 1,
+   "description": "群れで暮らし、後ろ足で立って見張りをするマングースの仲間。",
+   "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/WPKiW_-_ZOO_-_Surykatka.jpg/500px-WPKiW_-_ZOO_-_Surykatka.jpg",
+   "photoCredit": "撮影: Lestat (Jan Mehlich) / CC BY-SA 3.0 / Wikimedia Commons"
   }
  ],
  "routes": [

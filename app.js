@@ -1,5 +1,5 @@
 import { db, resizeImage, blobToBase64, base64ToBlob } from './db.js';
-import { face, stampFace, hashIndex, PASTELS, STAMP_COLORS, ANIMALS } from './illust.js';
+import { face, stampFace, hashIndex, PASTELS, STAMP_COLORS, ANIMALS, giraffeLine, paw } from './illust.js';
 import { japanMap, MAP_CREDIT } from './map.js';
 
 // ---------------------------------------------------------------- 状態
@@ -101,6 +101,8 @@ const totalZoos = () => Number(state.data?.totalZoos) || zoos().length;
 const zooColor = (id) => PASTELS[hashIndex(id, PASTELS.length)];
 const zooAnimal = (id) => ANIMALS[hashIndex(id + 'a', ANIMALS.length)];
 const stampColor = (id) => STAMP_COLORS[hashIndex(id + 's', STAMP_COLORS.length)];
+const zooKind = (z) => { const k = z.kind || z['種別'] || ''; return k && k !== '動物園' ? k : ''; };
+const scaleLabel = (z) => (z.scale && z.scale !== '要確認' ? z.scale : '—');
 const shortName = (z) => {
   const n = String(z.name).replace(/(動物園|動物公園|自然文化園|動物自然公園|動植物園)$/, '');
   const m = n.replace(/^(恩賜|旭川市|横浜市立|千葉市|埼玉県|よこはま動物園)/, '');
@@ -109,7 +111,24 @@ const shortName = (z) => {
 // 動物名から、手持ちのイラストに合うものを選ぶ（合わなければ null）
 const FACE_WORDS = [['ライオン', 'lion'], ['ゾウ', 'elephant'], ['キリン', 'giraffe'], ['ペンギン', 'penguin'], ['ホッキョクグマ', 'bear'], ['シロクマ', 'bear'], ['パンダ', 'panda']];
 const faceFor = (name) => (FACE_WORDS.find(([w]) => String(name).includes(w) && !String(name).includes('レッサー')) || [])[1] || null;
+// 動物名 → 図鑑の動物（おすすめに書かれた名前も含める）
+const animalIndex = { data: null, map: new Map() };
+function animalByName(name) {
+  if (animalIndex.data !== state.data) {
+    animalIndex.data = state.data;
+    animalIndex.map = new Map();
+    for (const a of state.data?.animals || []) animalIndex.map.set(a.name, a);
+    for (const h of state.data?.highlights || []) {
+      const a = h.animalId && animalById(h.animalId);
+      if (a && !animalIndex.map.has(h.animal)) animalIndex.map.set(h.animal, a);
+    }
+  }
+  return animalIndex.map.get(name) || null;
+}
+const imgTag = (src, alt = '', extra = '') => `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async" ${extra}>`;
 function animalBadge(name, size = 40) {
+  const a = animalByName(name);
+  if (a?.photoUrl) return `<span class="ani" style="width:${size}px;height:${size}px">${imgTag(a.photoUrl, '', `width="${size}" height="${size}"`)}</span>`;
   const kind = faceFor(name);
   if (kind) return face(kind, size);
   const bg = PASTELS[hashIndex(name, PASTELS.length)];
@@ -197,7 +216,7 @@ function pic(zooId, { rec, cls = '', size = 56 } = {}) {
   const cover = r?.photos?.[0]?.blob;
   if (cover) return `<img src="${blobUrl(cover)}" alt="">`;
   const z = zooById(zooId);
-  if (z?.photoUrl) return `<img src="${esc(z.photoUrl)}" alt="" loading="lazy">`;
+  if (z?.photoUrl) return imgTag(z.photoUrl);
   const kind = zooFaceKind(zooId);
   if (kind) return face(kind, size);
   const top = highlightsOf(zooId)[0];
@@ -221,7 +240,7 @@ function zooRow(z, right = '') {
   const km = distanceKm(z);
   return `<a class="list-item" href="#/zoo/${encodeURIComponent(z.id)}">
     <div class="thumb dots" style="background-color:${zooColor(z.id)}">${pic(z.id, { size: 40 })}</div>
-    <div class="grow"><div class="title">${esc(z.name)}</div><div class="desc">${esc(z.pref)} ${esc(z.city)}${km != null ? ` · ${fmtKm(km)}` : ''}${z.scale ? ` · 規模 ${esc(z.scale)}` : ''}</div></div>
+    <div class="grow"><div class="title">${esc(z.name)}</div><div class="desc">${esc(z.pref)} ${esc(z.city)}${km != null ? ` · ${fmtKm(km)}` : ''}${z.scale && z.scale !== '要確認' ? ` · 規模 ${esc(z.scale)}` : ''}</div></div>
     ${right || (isVisited(z.id) ? '<span class="chip primary">行った</span>' : '<span class="chip">まだ</span>')}
   </a>`;
 }
@@ -241,6 +260,27 @@ function backBtn(href = null) {
   return `<button class="icon-btn" data-action="back" ${href ? `data-href="${href}"` : ''} aria-label="もどる">${icon.back}</button>`;
 }
 
+// ホームのタイトル：ポラロイドを散らした ZOOLOG のロゴ
+function brandHeader() {
+  const mine = [...state.records.values()].sort((a, b) => String(b.date).localeCompare(String(a.date)))
+    .flatMap(r => (r.photos || []).slice(0, 1).map(p => p.blob)).filter(Boolean).slice(0, 4);
+  const fill = [
+    { bg: '#D3E5DC', html: giraffeLine(62) },
+    { bg: '#E8C9A6', html: `<div style="padding-bottom:10px">${paw(34, '#FFFFFF')}</div>` },
+    { bg: '#B9D3E4', html: `<div style="padding-bottom:10px">${paw(34, '#FFFFFF')}</div>` },
+    { bg: '#DCE8C8', html: giraffeLine(58) },
+  ];
+  const pol = (i) => {
+    const b = mine[i];
+    const inner = b ? `<img src="${blobUrl(b)}" alt="">` : fill[i].html;
+    return `<div class="bp bp${i}" aria-hidden="true"><div class="in" style="background:${fill[i].bg}">${inner}</div></div>`;
+  };
+  return `<header class="brand">${pol(0)}${pol(1)}${pol(2)}${pol(3)}
+    <span class="bd" style="left:28%;top:18px" aria-hidden="true"></span><span class="bd" style="right:27%;bottom:20px;width:9px;height:9px" aria-hidden="true"></span>
+    <div class="bt"><h1 class="logo">ZOOLOG</h1><div class="tag">どうぶつえんの きろく</div></div>
+  </header>`;
+}
+
 // ---------------------------------------------------------------- 画面
 function viewHome() {
   const prefs = visitedPrefs().size;
@@ -253,7 +293,9 @@ function viewHome() {
   const suggest = [...wished, ...recs.filter(z => !state.wish.has(z.id))].slice(0, 6);
   const recent = [...state.records.values()].sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);
 
-  const routeCards = routesList().map(r => {
+  const allRoutes = routesList().map(r => ({ ...r, done: r.stops.filter(s => isVisited(s.zooId)).length }))
+    .sort((x, y) => (y.done > 0) - (x.done > 0) || (y.done / y.stops.length) - (x.done / x.stops.length));
+  const routeCards = allRoutes.slice(0, 3).map(r => {
     const done = r.stops.filter(s => isVisited(s.zooId)).length;
     return `<a class="list-item" href="#/route/${encodeURIComponent(r.id)}">
       <div class="thumb" style="background:#ECEAF8">${icon.route}</div>
@@ -261,16 +303,14 @@ function viewHome() {
   }).join('');
 
   return `<main class="page top">
-    <div class="between">
-      <div><div class="sub">${d.getMonth() + 1}月${d.getDate()}日（${wd}）</div><h1>つぎは どこ行く？</h1></div>
-      <a class="icon-btn" href="#/settings" aria-label="設定">${icon.gear}</a>
-    </div>
+    <div class="between" style="margin-bottom:-8px"><span class="sub">${d.getMonth() + 1}月${d.getDate()}日（${wd}）</span><a class="icon-btn" style="width:36px;height:36px" href="#/settings" aria-label="設定">${icon.gear}</a></div>
+    ${brandHeader()}
     <a class="card" href="#/rally" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
       <div class="stack"><div class="sub">都道府県スタンプラリー</div><div><span style="font-size:24px;font-weight:800">${prefs}</span><span class="sub"> / 47</span></div><div class="bar"><span style="width:${(prefs / 47) * 100}%"></span></div></div>
       <div class="stack"><div class="sub">全国の動物園</div><div><span style="font-size:24px;font-weight:800">${visited}</span><span class="sub"> / ${total}</span></div><div class="bar mint"><span style="width:${Math.min(100, (visited / total) * 100)}%"></span></div></div>
     </a>
     <section class="stack-lg">
-      <div class="between"><h2>おすすめの園</h2>
+      <div class="between"><h2>つぎは どこ行く？</h2>
         ${state.pos ? '<span class="sub">まだ行ってない · 近い順</span>' : `<button class="btn ghost small" data-action="locate">${icon.pin}近い順にする</button>`}
       </div>
       ${suggest.length ? `<div class="hscroll">${suggest.map(z => {
@@ -289,7 +329,7 @@ function viewHome() {
             <span class="chip">${esc(z.pref)}</span></div></div></a>`;
       }).join('')}</div>` : '<div class="empty-state">登録されている園はぜんぶ行きました！</div>'}
     </section>
-    <section class="stack"><h2>巡るルート</h2>${routeCards}</section>
+    <section class="stack"><div class="between"><h2>巡るルート</h2>${allRoutes.length > 3 ? `<a class="sub" style="color:var(--primary-ink);padding:8px 0" href="#/route/${encodeURIComponent(allRoutes[0].id)}">ぜんぶ見る（${allRoutes.length}本）</a>` : ''}</div>${routeCards}</section>
     ${recent.length ? `<section class="stack"><h2>さいきんの記録</h2>${recent.map(r => {
       const z = zooById(r.zooId);
       return z ? `<a class="list-item" href="#/album/${encodeURIComponent(z.id)}"><div class="thumb dots" style="background-color:${zooColor(z.id)}">${pic(z.id, { size: 40 })}</div><div class="grow"><div class="title">${esc(z.name)}</div><div class="desc">${esc(fmtDate(r.date))} · 写真 ${r.photos?.length || 0}枚</div></div>${icon.chevron}</a>` : '';
@@ -336,26 +376,28 @@ function viewZoo(id) {
   const wished = state.wish.has(id);
   return `<main>
     <div class="hero dots" style="background-color:${zooColor(id)};display:flex;align-items:center;justify-content:center">
-      ${pic(id, { size: 120 })}
+      ${pic(id, { size: 120 }).replace('loading="lazy"', 'fetchpriority="high"')}
       <button class="icon-btn back" data-action="back" aria-label="もどる">${icon.back}</button>
       ${!r?.photos?.length && z.photoUrl && z.photoCredit ? `<div class="hero-credit">${esc(z.photoCredit)}</div>` : ''}
     </div>
     <div class="sheet page">
       <div class="between" style="align-items:flex-start">
-        <div><h1 style="font-size:24px">${esc(z.name)}</h1><div class="sub" style="font-weight:500;margin-top:4px">${esc(z.pref)} ${esc(z.city)}${z.opened ? ` · ${esc(z.opened)}年開園` : ''}</div></div>
+        <div>${zooKind(z) ? `<span class="chip lav" style="margin-bottom:6px">${esc(zooKind(z))}</span>` : ''}<h1 style="font-size:24px">${esc(z.name)}</h1><div class="sub" style="font-weight:500;margin-top:4px">${esc(z.pref)} ${esc(z.city)}${z.opened ? ` · ${esc(z.opened)}年開園` : ''}</div></div>
         ${stampHtml(id, 76)}
       </div>
-      <div class="facts">
-        <div><div class="k">規模</div><div class="v" style="color:#C25A3A">${esc(z.scale || '—')}</div></div>
-        <div><div class="k">面積</div><div class="v">${z.areaHa ? `${esc(z.areaHa)}<small>ha</small>` : '—'}</div></div>
-        <div><div class="k">動物</div><div class="v">${z.species ? `約${esc(z.species)}<small>種</small>` : '—'}</div></div>
-      </div>
+      ${(() => {
+        const f = [];
+        if (scaleLabel(z) !== '—') f.push(['規模', `<span style="color:#C25A3A">${esc(z.scale)}</span>`]);
+        if (z.areaHa) f.push(['面積', `${esc(z.areaHa)}<small>ha</small>`]);
+        if (z.species) f.push(['動物', `約${esc(z.species)}<small>種</small>`]);
+        if (z.opened && f.length < 3) f.push(['開園', `${esc(z.opened)}<small>年</small>`]);
+        return f.length ? `<div class="facts" style="grid-template-columns:repeat(${f.length},minmax(0,1fr))">${f.map(([k, v]) => `<div><div class="k">${k}</div><div class="v">${v}</div></div>`).join('')}</div>` : '';
+      })()}
       ${z.feature ? `<p style="margin:0;line-height:1.75">${esc(z.feature)}</p>` : ''}
       ${hl.length ? `<section class="stack"><div class="between"><h2>ここは見て！おすすめ${hl.length}頭</h2>${face('elephant', 34)}</div>
         ${hl.map(h => {
           const tagCls = /激レア|ここだけ/.test(h.tag) ? 'primary' : /日本初|珍しい/.test(h.tag) ? 'mint' : '';
-          const ap = (state.data?.animals || []).find(a => a.id === h.animalId)?.photoUrl;
-          const inner = `<div class="thumb" style="background:none">${ap ? `<img src="${esc(ap)}" alt="" loading="lazy" style="width:48px;height:48px;border-radius:14px;object-fit:cover">` : animalBadge(h.animal, 48)}</div>
+          const inner = `<div class="thumb" style="background:none">${animalBadge(h.animal, 52)}</div>
             <div class="grow"><div class="row" style="gap:6px"><span class="title">${esc(h.animal)}</span>${h.tag ? `<span class="chip ${tagCls}">${esc(h.tag)}</span>` : ''}</div><div class="desc">${esc(h.text)}</div></div>`;
           return h.animalId ? `<a class="list-item" href="#/animal/${encodeURIComponent(h.animalId)}">${inner}${icon.chevron}</a>` : `<div class="list-item">${inner}</div>`;
         }).join('')}</section>` : ''}
@@ -369,28 +411,27 @@ function viewZoo(id) {
 }
 
 function viewZukan() {
-  const animals = state.data?.animals || [];
-  const all = new Map();
-  for (const h of state.data?.highlights || []) {
-    if (!all.has(h.animal)) all.set(h.animal, { name: h.animal, zoos: [], animalId: h.animalId, tag: h.tag });
-    all.get(h.animal).zoos.push(h.zooId);
-    if (h.animalId) all.get(h.animal).animalId = h.animalId;
-  }
-  const seen = (zs) => zs.some(isVisited);
+  const hls = state.data?.highlights || [];
+  const zoosOf = (id) => [...new Set(hls.filter(h => h.animalId === id).map(h => h.zooId))];
+  const list = (state.data?.animals || []).map(a => ({ a, zs: zoosOf(a.id) }))
+    .map(x => ({ ...x, met: x.zs.some(isVisited) }))
+    .sort((x, y) => (Number(y.a.rarity) || 0) - (Number(x.a.rarity) || 0) || x.a.name.localeCompare(y.a.name, 'ja'));
+  const met = list.filter(x => x.met).length;
+  const f = state.zukanFilter || 'all';
+  const shown = list.filter(x => f === 'all' || (f === 'met' ? x.met : !x.met));
+  const groups = [[5, '★5 激レア'], [4, '★4 なかなか会えない'], [3, '★3 ちょっとレア'], [2, '★2 人気者'], [1, '★1 なじみの動物']];
+  const card = ({ a, zs, met }) => `<a class="zk ${met ? 'met' : ''}" href="#/animal/${encodeURIComponent(a.id)}">
+      ${animalBadge(a.name, 76)}${met ? '<span class="zk-met">会った</span>' : ''}
+      <span class="zk-name">${esc(a.name)}</span><span class="zk-sub">会える園 ${zs.length}</span></a>`;
+  const seg = (key, label) => `<button data-action="zukan-filter" data-value="${key}" aria-pressed="${f === key}">${label}</button>`;
   return `<main class="page top">
-    <h1>どうぶつ図鑑</h1>
-    ${animals.length ? `<section class="stack"><h2>珍しい動物</h2>${animals.map(a => {
-      const zs = (state.data.highlights || []).filter(h => h.animalId === a.id).map(h => h.zooId);
-      return `<a class="list-item" href="#/animal/${encodeURIComponent(a.id)}"><div class="thumb" style="background:none">${animalBadge(a.name, 48)}</div>
-        <div class="grow"><div class="row" style="gap:6px"><span class="title">${esc(a.name)}</span><span class="chip primary">${'★'.repeat(Number(a.rarity) || 0)}</span></div><div class="desc">${esc(a.habitat)} · 会える園 ${zs.length}</div></div>
-        ${seen(zs) ? '<span class="chip mint">会った</span>' : ''}</a>`;
-    }).join('')}</section>` : ''}
-    <section class="stack"><h2>各園のおすすめ動物</h2>${[...all.values()].map(a => {
-      const href = a.animalId ? `#/animal/${encodeURIComponent(a.animalId)}` : `#/zoo/${encodeURIComponent(a.zoos[0])}`;
-      return `<a class="list-item" href="${href}"><div class="thumb" style="background:none">${animalBadge(a.name, 44)}</div>
-        <div class="grow"><div class="title">${esc(a.name)}</div><div class="desc">${a.zoos.map(id => esc(zooById(id)?.name || id)).join('、')}</div></div>
-        ${seen(a.zoos) ? '<span class="chip mint">会った</span>' : ''}</a>`;
-    }).join('')}</section>
+    <div class="between"><h1>どうぶつ図鑑</h1><div><span style="font-size:22px;font-weight:800">${met}</span><span class="sub"> / ${list.length}種 会った</span></div></div>
+    <div class="bar mint"><span style="width:${list.length ? (met / list.length) * 100 : 0}%"></span></div>
+    <div class="seg" role="group" aria-label="しぼりこみ">${seg('all', 'すべて')}${seg('met', '会った')}${seg('todo', 'まだ')}</div>
+    ${groups.map(([r, label]) => {
+      const g = shown.filter(x => (Number(x.a.rarity) || 1) === r);
+      return g.length ? `<section class="stack-lg"><h2 style="font-size:17px">${label}<span class="sub" style="margin-left:6px">${g.length}種</span></h2><div class="zk-grid">${g.map(card).join('')}</div></section>` : '';
+    }).join('') || '<div class="empty-state">まだありません</div>'}
   </main>${nav('zukan')}`;
 }
 
@@ -401,7 +442,7 @@ function viewAnimal(id) {
   return `<main class="page top">
     <div class="row">${backBtn()}<span class="sub">どうぶつ図鑑</span></div>
     <div class="dots" style="height:200px;border-radius:24px;background-color:${PASTELS[hashIndex(a.id, 5)]};display:flex;align-items:center;justify-content:center;overflow:hidden">
-      ${a.photoUrl ? `<img src="${esc(a.photoUrl)}" alt="${esc(a.name)}" style="width:100%;height:100%;object-fit:cover">` : animalBadge(a.name, 120)}
+      ${a.photoUrl ? `<img src="${esc(a.photoUrl)}" alt="${esc(a.name)}" decoding="async" fetchpriority="high" style="width:100%;height:100%;object-fit:cover">` : animalBadge(a.name, 120)}
     </div>
     ${a.photoCredit ? `<div class="credit">写真: ${esc(a.photoCredit)}</div>` : ''}
     <div class="between" style="align-items:flex-end">
@@ -425,7 +466,7 @@ function viewRoute(id) {
   const nextIdx = r.stops.findIndex(s => !isVisited(s.zooId));
   return `<main class="page top">
     <div class="row">${backBtn('#/home')}<span class="sub">巡るルート</span></div>
-    ${routes.length > 1 ? `<div class="seg" role="group">${routes.map(x => `<button data-action="go" data-href="#/route/${encodeURIComponent(x.id)}" aria-pressed="${x.id === r.id}">${esc(x.title)}</button>`).join('')}</div>` : ''}
+    ${routes.length > 1 ? `<div class="chip-scroll" role="group" aria-label="ルートをえらぶ">${routes.map(x => `<a class="chip ${x.id === r.id ? 'primary' : ''}" href="#/route/${encodeURIComponent(x.id)}" ${x.id === r.id ? 'aria-current="page"' : ''}>${esc(x.title)}</a>`).join('')}</div>` : ''}
     <div class="between"><div><h1 style="font-size:24px">${esc(r.title)}</h1><div class="sub" style="font-weight:500">${esc(r.summary)}</div></div>${face('penguin', 44)}</div>
     <div class="row"><div class="bar" style="flex:1"><span style="width:${(done / r.stops.length) * 100}%"></span></div><b>${done} / ${r.stops.length}</b></div>
     <div class="timeline">${r.stops.map((s, i) => {
@@ -541,11 +582,12 @@ function viewRally() {
   const total = totalZoos();
   const scales = ['特大', '大', '中', '小'];
   const by = scales.map(s => ({ s, all: zoos().filter(z => z.scale === s).length, done: zoos().filter(z => z.scale === s && isVisited(z.id)).length }));
+  const unk = zoos().filter(z => !scales.includes(z.scale));
+  if (unk.length) by.push({ s: '調査中', all: unk.length, done: unk.filter(z => isVisited(z.id)).length });
   const rare = zoos().filter(z => isVisited(z.id) && highlightsOf(z.id).some(h => /激レア|ここだけ/.test(h.tag))).length;
   const regions = [...new Set(zoos().map(z => z.region))];
   const doneRegions = regions.filter(rg => { const l = zoos().filter(z => z.region === rg); return l.length && l.every(z => isVisited(z.id)); });
   const badge = (ok, label, progress, kind) => `<div class="badge-item ${ok ? '' : 'locked'}"><div class="ring" style="${ok ? 'background:#F8E3DA;border-color:#E98E6E' : ''}">${ok ? face(kind, 40) : progress}</div>${label}</div>`;
-  const all = sortZoos(zoos());
   return `<main class="page top">
     <h1>制覇の記録</h1>
     <section class="card stack-lg">
@@ -556,7 +598,7 @@ function viewRally() {
     <section class="card stack-lg">
       <div class="between"><div class="sub">全国の動物園</div><div><span style="font-size:24px;font-weight:800">${visited}</span><span class="sub"> / ${total}園</span></div></div>
       <div class="bar mint"><span style="width:${Math.min(100, (visited / total) * 100)}%"></span></div>
-      <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;text-align:center">${by.map(b => `<div style="background:var(--bg);border-radius:12px;padding:8px 0"><div class="sub">${b.s}</div><b>${b.done}</b><small class="muted">/${b.all}</small></div>`).join('')}</div>
+      <div style="display:grid;grid-template-columns:repeat(${by.length},minmax(0,1fr));gap:6px;text-align:center">${by.map(b => `<div style="background:var(--bg);border-radius:12px;padding:8px 0"><div class="sub">${b.s}</div><b>${b.done}</b><small class="muted">/${b.all}</small></div>`).join('')}</div>
     </section>
     <section class="stack-lg"><h2>称号</h2><div class="badges">
       ${badge(visited >= 1, 'はじめの<br>一歩', `${visited}/1`, 'lion')}
@@ -564,7 +606,14 @@ function viewRally() {
       ${badge(rare >= 3, '珍獣<br>ハンター', `${rare}/3`, 'giraffe')}
       ${badge(doneRegions.length > 0, doneRegions.length ? `${esc(doneRegions[0])}<br>制覇` : '地方<br>制覇', '0', 'elephant')}
     </div></section>
-    <section class="stack-lg"><h2>スタンプ帳</h2><div class="stamp-grid">${all.map(z => `<a class="cell" href="#/zoo/${encodeURIComponent(z.id)}">${stampHtml(z.id, 84)}<span class="name">${esc(shortName(z))}</span></a>`).join('')}</div></section>
+    <section class="stack-lg"><h2>スタンプ帳</h2>
+      ${regions.map(rg => {
+        const l = zoos().filter(z => z.region === rg);
+        const d = l.filter(z => isVisited(z.id)).length;
+        return `<details class="rg" ${d ? 'open' : ''}><summary><span>${esc(rg)}</span><span class="sub">${d} / ${l.length}園</span></summary>
+          <div class="stamp-grid">${l.map(z => `<a class="cell" href="#/zoo/${encodeURIComponent(z.id)}">${stampHtml(z.id, 84)}<span class="name">${esc(shortName(z))}</span></a>`).join('')}</div></details>`;
+      }).join('')}
+    </section>
   </main>${nav('rally')}`;
 }
 
@@ -626,6 +675,7 @@ function render() {
   bindInputs();
   if (keepScroll) window.scrollTo(0, y); else window.scrollTo(0, 0);
   render.sameRoute = location.hash;
+  app.querySelector('.chip-scroll [aria-current]')?.scrollIntoView({ inline: 'center', block: 'nearest' });
 }
 
 function bindInputs() {
@@ -664,6 +714,7 @@ document.addEventListener('click', async (ev) => {
   if (a === 'locate') { await locate(); render(); }
   if (a === 'filter') { state.filter = el.dataset.value; render(); }
   if (a === 'region') { state.region = el.dataset.value; render(); }
+  if (a === 'zukan-filter') { state.zukanFilter = el.dataset.value; render(); }
   if (a === 'wish') {
     const id = el.dataset.id;
     state.wish.has(id) ? state.wish.delete(id) : state.wish.add(id);
@@ -842,7 +893,7 @@ async function saveAlbumImage(zooId) {
   ctx.font = font(800, 40); ctx.fillText(shortName(z), 0, 15);
   ctx.font = font(700, 22); ctx.fillText(fmtDate(r.date), 0, 55);
   ctx.restore();
-  ctx.fillStyle = '#6E6981'; ctx.font = font(700, 26); ctx.textAlign = 'left'; ctx.fillText('ズーノート', 96, H - 96);
+  ctx.fillStyle = '#6E6981'; ctx.font = font(700, 26); ctx.textAlign = 'left'; ctx.fillText('ZOOLOG', 96, H - 96);
 
   const blob = await new Promise(res => cv.toBlob(res, 'image/jpeg', 0.9));
   const file = new File([blob], `${z.id}-${r.date}.jpg`, { type: 'image/jpeg' });

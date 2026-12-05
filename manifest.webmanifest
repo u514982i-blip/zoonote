@@ -1,12 +1,12 @@
 {
-  "name": "ズーノート",
-  "short_name": "ズーノート",
-  "description": "全国の動物園の記録とスタンプラリー",
+  "name": "ZOOLOG（ズーログ）",
+  "short_name": "ZOOLOG",
+  "description": "どうぶつえんの きろく。全国の動物園の記録とスタンプラリー",
   "lang": "ja",
   "start_url": "./#/home",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#FAF6EF",
+  "background_color": "#FBF8F1",
   "theme_color": "#FAF6EF",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },

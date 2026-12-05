@@ -48,3 +48,12 @@ export function stampFace(kind, color, size = 40) {
   };
   return `<svg width="${size}" height="${size}" viewBox="0 0 60 60" aria-hidden="true">${shapes[kind] || shapes.lion}</svg>`;
 }
+
+// ZOOLOG のロゴまわり：線画のキリンと肉球（オリジナル）
+const LINE = '#3A3836';
+export function giraffeLine(size = 80, vb = '0 0 100 100') {
+  return `<svg width="${size}" height="${size}" viewBox="${vb}" aria-hidden="true" style="display:block"><path d="M40 100V58c0-8-6-12-14-14-8-2-10-10-4-14 6-4 16-2 24 4l12 10c4 3 6 8 6 14v42" fill="#F3D9A0" stroke="${LINE}" stroke-width="2.4" stroke-linejoin="round"/><path d="M34 30l-2-14M44 32l3-14" stroke="${LINE}" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="14" r="3.5" fill="#8C6A2F" stroke="${LINE}" stroke-width="2"/><circle cx="47" cy="16" r="3.5" fill="#8C6A2F" stroke="${LINE}" stroke-width="2"/><path d="M50 36q8-6 12 0q-6 4-12 0z" fill="#F3D9A0" stroke="${LINE}" stroke-width="2" stroke-linejoin="round"/><circle cx="36" cy="37" r="2" fill="${LINE}"/><path d="M20 42q3 2 6 0" fill="none" stroke="${LINE}" stroke-width="2" stroke-linecap="round"/><path d="M46 66l8 2-2 8-8-2zM44 84l9 1-1 9-8-1zM56 52l6 3-3 6-5-3z" fill="#8C6A2F" opacity="0.75"/></svg>`;
+}
+export function paw(size = 40, color = '#8C6A2F') {
+  return `<svg width="${size}" height="${size}" viewBox="0 0 40 40" aria-hidden="true" style="display:block"><g fill="${color}"><ellipse cx="20" cy="27" rx="9" ry="7.5"/><circle cx="9" cy="17" r="4"/><circle cx="16" cy="10" r="4"/><circle cx="24" cy="10" r="4"/><circle cx="31" cy="17" r="4"/></g></svg>`;
+}

@@ -157,3 +157,47 @@ input[type=date].input { min-height: 48px; display: block; }
 .empty-state { text-align: center; color: var(--sub); padding: 24px 0; }
 .credit { font-size: 10px; color: var(--sub); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ZOOLOG ロゴのヘッダー */
+.brand { position: relative; height: 156px; background: #FFFFFF; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; }
+.brand .bp { position: absolute; width: 76px; height: 88px; padding: 5px 5px 14px; background: #FFF; border: 2.5px solid #9A9A9A; }
+.brand .bp .in { width: 100%; height: 100%; display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+.brand .bp img { width: 100%; height: 100%; object-fit: cover; }
+.brand .bp0 { left: -22px; top: -18px; transform: rotate(-8deg); }
+.brand .bp1 { left: -18px; bottom: -26px; transform: rotate(6deg); }
+.brand .bp2 { right: -24px; top: -20px; transform: rotate(7deg); }
+.brand .bp3 { right: -18px; bottom: -28px; transform: rotate(-6deg); }
+.brand .bd { position: absolute; width: 7px; height: 7px; border-radius: 50%; background: #8DAA3E; }
+.brand .bt { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+.brand .logo { font-size: 38px; font-weight: 800; letter-spacing: 0.14em; color: #8C6A2F; line-height: 1; margin: 0 0 0 0.14em; }
+.brand .tag { font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #8C6A2F; }
+.brand .gear { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; background: rgba(255,255,255,0.92); }
+@media (max-width: 370px) { .brand .logo { font-size: 32px; } .brand .bp { width: 66px; height: 78px; } }
+
+/* 動物の写真バッジ */
+.ani { display: inline-block; border-radius: 50%; overflow: hidden; background: var(--soft); flex-shrink: 0; }
+.ani img { width: 100%; height: 100%; object-fit: cover; }
+.list-item .thumb .ani { border-radius: 14px; }
+
+/* 図鑑 */
+.zk-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 8px; }
+.zk { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.zk .ani { box-shadow: 0 0 0 3px #FFF, 0 0 0 4px var(--line); }
+.zk:not(.met) .ani img { filter: saturate(0.55); opacity: 0.85; }
+.zk.met .ani { box-shadow: 0 0 0 3px #FFF, 0 0 0 5px #2F7A62; }
+.zk-met { position: absolute; top: 56px; background: var(--mint-ink); color: #FFF; font-size: 10px; font-weight: 800; border-radius: 8px; padding: 1px 6px; }
+.zk-name { font-size: 12px; font-weight: 800; line-height: 1.3; margin-top: 4px; }
+.zk-sub { font-size: 10px; color: var(--sub); font-weight: 700; }
+
+/* スタンプ帳の地方ごとの折りたたみ */
+details.rg { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 0 12px; }
+details.rg summary { list-style: none; display: flex; justify-content: space-between; align-items: center; padding: 12px 0; font-weight: 800; cursor: pointer; }
+details.rg summary::-webkit-details-marker { display: none; }
+details.rg summary::after { content: ''; width: 8px; height: 8px; border-right: 2px solid var(--sub); border-bottom: 2px solid var(--sub); transform: rotate(45deg); margin-left: 8px; }
+details.rg[open] summary::after { transform: rotate(-135deg); }
+details.rg summary > span:first-child { flex: 1; }
+details.rg .stamp-grid { padding: 4px 0 16px; }
+
+.chip-scroll { display: flex; gap: 6px; overflow-x: auto; margin: 0 -20px; padding: 2px 20px 6px; overscroll-behavior-x: contain; scrollbar-width: none; }
+.chip-scroll::-webkit-scrollbar { display: none; }
+.chip-scroll .chip { padding: 8px 12px; font-size: 12px; border-radius: 14px; flex-shrink: 0; }
