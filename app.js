@@ -463,7 +463,7 @@ function viewAnimal(id) {
     <div class="dots" style="height:200px;border-radius:24px;background-color:${PASTELS[hashIndex(a.id, 5)]};display:flex;align-items:center;justify-content:center;overflow:hidden">
       ${a.photoUrl ? `<img src="${esc(a.photoUrl)}" alt="${esc(a.name)}" decoding="async" fetchpriority="high" style="width:100%;height:100%;object-fit:cover">` : animalBadge(a.name, 120)}
     </div>
-    ${a.photoCredit ? `<div class="credit">写真: ${esc(a.photoCredit)}</div>` : ''}
+    ${a.photoCredit ? `<div class="credit">${esc(a.photoCredit)}</div>` : ''}
     <div class="between" style="align-items:flex-end">
       <div><h1>${esc(a.name)}</h1><div class="sub" style="font-weight:500">${esc(a.en)} · ${esc(a.family)}</div></div>
       <div class="stack" style="align-items:flex-end;gap:4px"><span class="chip primary">レア度 ${'★'.repeat(Number(a.rarity) || 0)}</span>${a.iucn ? `<span class="sub">${esc(a.iucn)}</span>` : ''}</div>
