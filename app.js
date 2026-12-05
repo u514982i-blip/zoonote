@@ -338,6 +338,7 @@ function viewZoo(id) {
     <div class="hero dots" style="background-color:${zooColor(id)};display:flex;align-items:center;justify-content:center">
       ${pic(id, { size: 120 })}
       <button class="icon-btn back" data-action="back" aria-label="もどる">${icon.back}</button>
+      ${!r?.photos?.length && z.photoUrl && z.photoCredit ? `<div class="hero-credit">${esc(z.photoCredit)}</div>` : ''}
     </div>
     <div class="sheet page">
       <div class="between" style="align-items:flex-start">
@@ -353,7 +354,8 @@ function viewZoo(id) {
       ${hl.length ? `<section class="stack"><div class="between"><h2>ここは見て！おすすめ${hl.length}頭</h2>${face('elephant', 34)}</div>
         ${hl.map(h => {
           const tagCls = /激レア|ここだけ/.test(h.tag) ? 'primary' : /日本初|珍しい/.test(h.tag) ? 'mint' : '';
-          const inner = `<div class="thumb" style="background:none">${animalBadge(h.animal, 48)}</div>
+          const ap = (state.data?.animals || []).find(a => a.id === h.animalId)?.photoUrl;
+          const inner = `<div class="thumb" style="background:none">${ap ? `<img src="${esc(ap)}" alt="" loading="lazy" style="width:48px;height:48px;border-radius:14px;object-fit:cover">` : animalBadge(h.animal, 48)}</div>
             <div class="grow"><div class="row" style="gap:6px"><span class="title">${esc(h.animal)}</span>${h.tag ? `<span class="chip ${tagCls}">${esc(h.tag)}</span>` : ''}</div><div class="desc">${esc(h.text)}</div></div>`;
           return h.animalId ? `<a class="list-item" href="#/animal/${encodeURIComponent(h.animalId)}">${inner}${icon.chevron}</a>` : `<div class="list-item">${inner}</div>`;
         }).join('')}</section>` : ''}
@@ -588,7 +590,7 @@ function viewSettings() {
       <div class="muted">園のデータ：${zoos().length}園（${esc(state.data?.version || '')}版）</div>
       <button class="btn block ghost" data-action="reload-data" ${settings.apiUrl || IS_GAS ? '' : 'disabled'}>園のデータを読み直す</button>
     </section>
-    <p class="credit">${MAP_CREDIT}。園の情報は各園の公式サイト・自治体資料をもとにしています。開園時間などは公式サイトで確認してください。</p>
+    <p class="credit">${MAP_CREDIT}。園の情報は各園の公式サイト・自治体資料・Wikipediaをもとにしています。写真はWikimedia Commonsの自由に使える写真で、撮影者とライセンスを各写真に表示しています。開園時間などは公式サイトで確認してください。</p>
   </main>`;
 }
 
