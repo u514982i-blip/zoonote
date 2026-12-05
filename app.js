@@ -699,7 +699,13 @@ function render() {
   if (!state.data) return;
   const keepScroll = render.sameRoute === location.hash;
   const y = window.scrollY;
-  app.innerHTML = route();
+  try {
+    app.innerHTML = route();
+  } catch (e) {
+    console.error(e);
+    app.innerHTML = `<main class="page top"><div class="empty-state">${face('penguin', 80)}<p>表示でエラーが起きました。<br>アプリを開き直すと直ることがあります。</p><button class="btn" data-action="hard-reload">読み込み直す</button></div></main>`;
+    return;
+  }
   bindInputs();
   if (keepScroll) window.scrollTo(0, y); else window.scrollTo(0, 0);
   render.sameRoute = location.hash;
@@ -739,6 +745,7 @@ document.addEventListener('click', async (ev) => {
   const a = el.dataset.action;
   if (a === 'back') { ev.preventDefault(); if (history.length > 1 && !el.dataset.href) history.back(); else location.hash = el.dataset.href || '#/home'; }
   if (a === 'go') location.hash = el.dataset.href;
+  if (a === 'hard-reload') { localStorage.removeItem('zn-data'); location.reload(); }
   if (a === 'locate') { await locate(); render(); }
   if (a === 'filter') { state.filter = el.dataset.value; render(); }
   if (a === 'region') { state.region = el.dataset.value; render(); }

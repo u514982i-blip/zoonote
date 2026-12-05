@@ -1,8 +1,8 @@
 // 電波が弱い園内でも開けるように、アプリ本体を端末に保存しておく
-const CACHE = 'zoolog-v7';
+const CACHE = 'zoolog-v8';
 const IMG_CACHE = 'zoolog-img-v1';
 const FILES = [
-  './', 'index.html', 'styles.css', 'app.js', 'db.js', 'illust.js', 'map.js', 'map-data.js',
+  './', 'index.html', 'styles.css?v=8', 'app.js?v=8', 'app.js', 'styles.css', 'db.js', 'illust.js', 'map.js', 'map-data.js',
   'data/zoos.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-180.png', 'icons/favicon-48.png',
 ];
 
@@ -20,7 +20,7 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || url.hostname.endsWith('script.google.com') || url.hostname.endsWith('googleusercontent.com')) return;
   if (url.origin === location.origin) {
     // 自分のファイル：まずネット、だめなら保存分
-    e.respondWith(fetch(e.request).then(res => {
+    e.respondWith(fetch(e.request.mode === 'navigate' ? e.request : new Request(e.request, { cache: 'no-cache' })).then(res => {
       const copy = res.clone();
       caches.open(CACHE).then(c => c.put(e.request, copy));
       return res;
