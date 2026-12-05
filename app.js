@@ -459,7 +459,7 @@ function viewRecord(zooId) {
       <div class="thumb" style="background:#E3F2EC;color:#2F7A62">${icon.pin}</div>
       <div class="grow" style="flex:1;min-width:0">
         <label class="sr" for="zoo-select">動物園</label>
-        <select id="zoo-select" class="input" style="border:0;padding:4px 0;font-weight:800">
+        <select id="zoo-select" class="input" style="border:0;padding:4px 0;font-weight:800;font-size:16px">
           <option value="">動物園をえらぶ</option>
           ${options.map(o => `<option value="${esc(o.id)}" ${o.id === d.zooId ? 'selected' : ''}>${esc(o.name)}${distanceKm(o) != null ? `（${fmtKm(distanceKm(o))}）` : ''}${isVisited(o.id) && o.id !== zooId ? '・記録あり' : ''}</option>`).join('')}
         </select>
