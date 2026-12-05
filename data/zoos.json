@@ -1,0 +1,501 @@
+{
+ "ok": true,
+ "version": "2026-12-05",
+ "totalZoos": 250,
+ "zoos": [
+  {
+   "id": "tokyo-ueno",
+   "name": "恩賜上野動物園",
+   "kana": "おんしうえのどうぶつえん",
+   "pref": "東京都",
+   "city": "台東区",
+   "region": "関東",
+   "lat": 35.7164,
+   "lng": 139.7713,
+   "opened": "1882",
+   "areaHa": "",
+   "scale": "要確認",
+   "species": "",
+   "feature": "1882年開園の日本でいちばん古い動物園。東園と西園に分かれている。ジャイアントパンダは2026年1月に中国へ返還された。",
+   "url": "https://www.tokyo-zoo.net/zoo/ueno/"
+  },
+  {
+   "id": "tokyo-tama",
+   "name": "多摩動物公園",
+   "kana": "たまどうぶつこうえん",
+   "pref": "東京都",
+   "city": "日野市",
+   "region": "関東",
+   "lat": 35.6497,
+   "lng": 139.4036,
+   "opened": "1958",
+   "areaHa": 52.3,
+   "scale": "特大",
+   "species": 300,
+   "feature": "柵をなるべく使わない広い展示。アジア園・アフリカ園・オーストラリア園・昆虫園に分かれ、ライオンバスを世界で初めて始めた園。",
+   "url": "https://www.tokyo-zoo.net/zoo/tama/"
+  },
+  {
+   "id": "tokyo-inokashira",
+   "name": "井の頭自然文化園",
+   "kana": "いのかしらしぜんぶんかえん",
+   "pref": "東京都",
+   "city": "武蔵野市",
+   "region": "関東",
+   "lat": 35.7005,
+   "lng": 139.5754,
+   "opened": "1942",
+   "areaHa": "",
+   "scale": "要確認",
+   "species": 170,
+   "feature": "動物園（本園）と水生物園（分園）の2つに分かれる。日本の生き物が中心で、ニホンリスの中に入れる「リスの小径」が人気。",
+   "url": "https://www.tokyo-zoo.net/zoo/ino/"
+  },
+  {
+   "id": "kanagawa-zoorasia",
+   "name": "よこはま動物園ズーラシア",
+   "kana": "よこはまどうぶつえんずーらしあ",
+   "pref": "神奈川県",
+   "city": "横浜市旭区",
+   "region": "関東",
+   "lat": 35.4952,
+   "lng": 139.5263,
+   "opened": "1999",
+   "areaHa": 45.3,
+   "scale": "特大",
+   "species": 100,
+   "feature": "国内最大級の広さ。アジアの熱帯林からアフリカのサバンナまで8つの気候帯に分かれ、すむ環境ごと再現した展示が見どころ。",
+   "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/"
+  },
+  {
+   "id": "kanagawa-kanazawa",
+   "name": "横浜市立金沢動物園",
+   "kana": "よこはましりつかなざわどうぶつえん",
+   "pref": "神奈川県",
+   "city": "横浜市金沢区",
+   "region": "関東",
+   "lat": 35.338,
+   "lng": 139.61,
+   "opened": "1982",
+   "areaHa": 12.8,
+   "scale": "中",
+   "species": 50,
+   "feature": "世界の希少な草食動物が中心。檻のない展示で、園内から東京湾を見わたせる。",
+   "url": "https://www.hama-midorinokyokai.or.jp/zoo/kanazawa/"
+  },
+  {
+   "id": "kanagawa-nogeyama",
+   "name": "横浜市立野毛山動物園",
+   "kana": "よこはましりつのげやまどうぶつえん",
+   "pref": "神奈川県",
+   "city": "横浜市西区",
+   "region": "関東",
+   "lat": 35.4462,
+   "lng": 139.6236,
+   "opened": "1951",
+   "areaHa": 3.3,
+   "scale": "小",
+   "species": 93,
+   "feature": "入園無料。みなとみらいを見下ろす高台にあり、動物との距離が近い展示が特徴。",
+   "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/"
+  },
+  {
+   "id": "chiba-chiba",
+   "name": "千葉市動物公園",
+   "kana": "ちばしどうぶつこうえん",
+   "pref": "千葉県",
+   "city": "千葉市若葉区",
+   "region": "関東",
+   "lat": 35.6385,
+   "lng": 140.1505,
+   "opened": "1985",
+   "areaHa": 33.97,
+   "scale": "大",
+   "species": 100,
+   "feature": "立ち姿のレッサーパンダ「風太」で全国的に有名に。サルの仲間を20種飼育していて、種類の多さは国内屈指。",
+   "url": "https://www.city.chiba.jp/zoo/"
+  },
+  {
+   "id": "saitama-kodomo",
+   "name": "埼玉県こども動物自然公園",
+   "kana": "さいたまけんこどもどうぶつしぜんこうえん",
+   "pref": "埼玉県",
+   "city": "東松山市",
+   "region": "関東",
+   "lat": 35.988,
+   "lng": 139.395,
+   "opened": "",
+   "areaHa": 46,
+   "scale": "特大",
+   "species": 160,
+   "feature": "比企丘陵の森を生かした広い園。動物との距離が近いウォークイン展示や、乳しぼり・乗馬などの体験が多い。",
+   "url": "https://www.parks.or.jp/sczoo/"
+  },
+  {
+   "id": "hokkaido-asahiyama",
+   "name": "旭川市旭山動物園",
+   "kana": "あさひかわしあさひやまどうぶつえん",
+   "pref": "北海道",
+   "city": "旭川市",
+   "region": "北海道",
+   "lat": 43.7685,
+   "lng": 142.4799,
+   "opened": "1967",
+   "areaHa": 15,
+   "scale": "中",
+   "species": 100,
+   "feature": "動物本来の動きを引き出す「行動展示」を日本で初めて取り入れた、日本最北の動物園。",
+   "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/"
+  }
+ ],
+ "highlights": [
+  {
+   "zooId": "tokyo-ueno",
+   "order": 1,
+   "animal": "コビトカバ",
+   "tag": "激レア",
+   "text": "世界三大珍獣のひとつ。小さなカバの仲間",
+   "animalId": ""
+  },
+  {
+   "zooId": "tokyo-ueno",
+   "order": 2,
+   "animal": "ニシゴリラ",
+   "tag": "人気",
+   "text": "「ゴリラ・トラの森」で群れの暮らしが見られる",
+   "animalId": ""
+  },
+  {
+   "zooId": "tokyo-ueno",
+   "order": 3,
+   "animal": "ハシビロコウ",
+   "tag": "人気",
+   "text": "ほとんど動かないことで有名な大きな鳥",
+   "animalId": ""
+  },
+  {
+   "zooId": "tokyo-tama",
+   "order": 1,
+   "animal": "ボルネオオランウータン",
+   "tag": "人気",
+   "text": "高さ約15mのロープを渡る「スカイウォーク」",
+   "animalId": ""
+  },
+  {
+   "zooId": "tokyo-tama",
+   "order": 2,
+   "animal": "ユキヒョウ",
+   "tag": "人気",
+   "text": "アジア園で会える高山のネコ",
+   "animalId": ""
+  },
+  {
+   "zooId": "tokyo-tama",
+   "order": 3,
+   "animal": "タスマニアデビル",
+   "tag": "激レア",
+   "text": "オーストラリア園にいる珍しい有袋類",
+   "animalId": ""
+  },
+  {
+   "zooId": "tokyo-inokashira",
+   "order": 1,
+   "animal": "ツシマヤマネコ",
+   "tag": "激レア",
+   "text": "長崎県の対馬だけにすむ絶滅危惧種",
+   "animalId": ""
+  },
+  {
+   "zooId": "tokyo-inokashira",
+   "order": 2,
+   "animal": "ニホンリス",
+   "tag": "人気",
+   "text": "「リスの小径」で中に入って観察できる",
+   "animalId": ""
+  },
+  {
+   "zooId": "tokyo-inokashira",
+   "order": 3,
+   "animal": "ミヤコタナゴ",
+   "tag": "激レア",
+   "text": "水生物園で保護されている天然記念物の淡水魚",
+   "animalId": ""
+  },
+  {
+   "zooId": "kanagawa-zoorasia",
+   "order": 1,
+   "animal": "オカピ",
+   "tag": "激レア",
+   "text": "世界三大珍獣。国内で会えるのは横浜の2園だけ。2026年9月に赤ちゃんが誕生",
+   "animalId": "okapi"
+  },
+  {
+   "zooId": "kanagawa-zoorasia",
+   "order": 2,
+   "animal": "インドライオン",
+   "tag": "日本初",
+   "text": "この園が日本で初めて迎えたライオン",
+   "animalId": ""
+  },
+  {
+   "zooId": "kanagawa-zoorasia",
+   "order": 3,
+   "animal": "カンムリセイラン",
+   "tag": "日本初",
+   "text": "長い尾羽をもつキジの仲間",
+   "animalId": ""
+  },
+  {
+   "zooId": "kanagawa-kanazawa",
+   "order": 1,
+   "animal": "オカピ",
+   "tag": "激レア",
+   "text": "国内で会えるのは横浜の2園だけ",
+   "animalId": "okapi"
+  },
+  {
+   "zooId": "kanagawa-kanazawa",
+   "order": 2,
+   "animal": "インドゾウ",
+   "tag": "人気",
+   "text": "国内最大級の長い牙をもつオス「ボン」",
+   "animalId": ""
+  },
+  {
+   "zooId": "kanagawa-kanazawa",
+   "order": 3,
+   "animal": "コアラ",
+   "tag": "人気",
+   "text": "ユーカリを食べるランチタイムが見どころ",
+   "animalId": ""
+  },
+  {
+   "zooId": "kanagawa-nogeyama",
+   "order": 1,
+   "animal": "カグー",
+   "tag": "国内ここだけ",
+   "text": "日本ではここでしか見られない飛べない鳥",
+   "animalId": "kagu"
+  },
+  {
+   "zooId": "kanagawa-nogeyama",
+   "order": 2,
+   "animal": "インドライオン",
+   "tag": "人気",
+   "text": "お食事タイムの迫力がすごい",
+   "animalId": ""
+  },
+  {
+   "zooId": "kanagawa-nogeyama",
+   "order": 3,
+   "animal": "レッサーパンダ",
+   "tag": "人気",
+   "text": "柵がなく写真を撮りやすい展示",
+   "animalId": ""
+  },
+  {
+   "zooId": "chiba-chiba",
+   "order": 1,
+   "animal": "レッサーパンダ",
+   "tag": "人気",
+   "text": "立ち姿で有名になった「風太」の園",
+   "animalId": ""
+  },
+  {
+   "zooId": "chiba-chiba",
+   "order": 2,
+   "animal": "ハシビロコウ",
+   "tag": "人気",
+   "text": "動かない鳥として有名",
+   "animalId": ""
+  },
+  {
+   "zooId": "chiba-chiba",
+   "order": 3,
+   "animal": "ブラッザグエノン",
+   "tag": "珍しい",
+   "text": "世界でいちばん美しいサルとも言われる",
+   "animalId": ""
+  },
+  {
+   "zooId": "saitama-kodomo",
+   "order": 1,
+   "animal": "クオッカ",
+   "tag": "国内ここだけ",
+   "text": "「世界一しあわせな動物」。日本ではこの園だけ",
+   "animalId": "quokka"
+  },
+  {
+   "zooId": "saitama-kodomo",
+   "order": 2,
+   "animal": "コアラ",
+   "tag": "人気",
+   "text": "埼玉に初めて来てから40年",
+   "animalId": ""
+  },
+  {
+   "zooId": "saitama-kodomo",
+   "order": 3,
+   "animal": "プーズー",
+   "tag": "珍しい",
+   "text": "大人になっても体高30〜40cmの世界最小のシカ",
+   "animalId": ""
+  },
+  {
+   "zooId": "hokkaido-asahiyama",
+   "order": 1,
+   "animal": "ホッキョクグマ",
+   "tag": "人気",
+   "text": "ほっきょくぐま館でダイブを間近に見られる",
+   "animalId": ""
+  },
+  {
+   "zooId": "hokkaido-asahiyama",
+   "order": 2,
+   "animal": "ゴマフアザラシ",
+   "tag": "人気",
+   "text": "円柱水槽をすり抜ける姿が見られる",
+   "animalId": ""
+  },
+  {
+   "zooId": "hokkaido-asahiyama",
+   "order": 3,
+   "animal": "ペンギン",
+   "tag": "人気",
+   "text": "水中トンネルを泳ぐ姿。冬はペンギンの散歩も",
+   "animalId": ""
+  }
+ ],
+ "animals": [
+  {
+   "id": "okapi",
+   "name": "オカピ",
+   "en": "Okapi",
+   "family": "キリン科",
+   "habitat": "コンゴ民主共和国の熱帯雨林",
+   "iucn": "EN（絶滅危惧）",
+   "rarity": 5,
+   "description": "脚はシマウマのようなしま模様だが、キリンに近い仲間。長い舌で木の葉をたぐり寄せて食べる。警戒心が強く、飼育がむずかしい。"
+  },
+  {
+   "id": "quokka",
+   "name": "クオッカ",
+   "en": "Quokka",
+   "family": "カンガルー科",
+   "habitat": "オーストラリア",
+   "iucn": "",
+   "rarity": 5,
+   "description": "オーストラリアにすむ小型のカンガルーの仲間。笑っているような顔から「世界一しあわせな動物」と呼ばれる。"
+  },
+  {
+   "id": "kagu",
+   "name": "カグー",
+   "en": "Kagu",
+   "family": "カグー科",
+   "habitat": "ニューカレドニア",
+   "iucn": "",
+   "rarity": 5,
+   "description": "ニューカレドニアの国鳥で、ほとんど飛べない鳥。冠羽を立てたり翼を広げたりして気持ちを表す。"
+  }
+ ],
+ "routes": [
+  {
+   "routeId": "kanto-meien",
+   "title": "関東の名園めぐり",
+   "summary": "関東の大きな動物園を順に回る",
+   "order": 1,
+   "zooId": "tokyo-ueno"
+  },
+  {
+   "routeId": "kanto-meien",
+   "title": "関東の名園めぐり",
+   "summary": "関東の大きな動物園を順に回る",
+   "order": 2,
+   "zooId": "tokyo-tama"
+  },
+  {
+   "routeId": "kanto-meien",
+   "title": "関東の名園めぐり",
+   "summary": "関東の大きな動物園を順に回る",
+   "order": 3,
+   "zooId": "tokyo-inokashira"
+  },
+  {
+   "routeId": "kanto-meien",
+   "title": "関東の名園めぐり",
+   "summary": "関東の大きな動物園を順に回る",
+   "order": 4,
+   "zooId": "kanagawa-zoorasia"
+  },
+  {
+   "routeId": "kanto-meien",
+   "title": "関東の名園めぐり",
+   "summary": "関東の大きな動物園を順に回る",
+   "order": 5,
+   "zooId": "kanagawa-nogeyama"
+  },
+  {
+   "routeId": "kanto-meien",
+   "title": "関東の名園めぐり",
+   "summary": "関東の大きな動物園を順に回る",
+   "order": 6,
+   "zooId": "kanagawa-kanazawa"
+  },
+  {
+   "routeId": "kanto-meien",
+   "title": "関東の名園めぐり",
+   "summary": "関東の大きな動物園を順に回る",
+   "order": 7,
+   "zooId": "chiba-chiba"
+  },
+  {
+   "routeId": "kanto-meien",
+   "title": "関東の名園めぐり",
+   "summary": "関東の大きな動物園を順に回る",
+   "order": 8,
+   "zooId": "saitama-kodomo"
+  },
+  {
+   "routeId": "chinju",
+   "title": "珍獣めぐり",
+   "summary": "国内でもめったに会えない動物がいる園",
+   "order": 1,
+   "zooId": "kanagawa-zoorasia"
+  },
+  {
+   "routeId": "chinju",
+   "title": "珍獣めぐり",
+   "summary": "国内でもめったに会えない動物がいる園",
+   "order": 2,
+   "zooId": "kanagawa-nogeyama"
+  },
+  {
+   "routeId": "chinju",
+   "title": "珍獣めぐり",
+   "summary": "国内でもめったに会えない動物がいる園",
+   "order": 3,
+   "zooId": "saitama-kodomo"
+  },
+  {
+   "routeId": "chinju",
+   "title": "珍獣めぐり",
+   "summary": "国内でもめったに会えない動物がいる園",
+   "order": 4,
+   "zooId": "tokyo-tama"
+  },
+  {
+   "routeId": "chinju",
+   "title": "珍獣めぐり",
+   "summary": "国内でもめったに会えない動物がいる園",
+   "order": 5,
+   "zooId": "tokyo-ueno"
+  },
+  {
+   "routeId": "chinju",
+   "title": "珍獣めぐり",
+   "summary": "国内でもめったに会えない動物がいる園",
+   "order": 6,
+   "zooId": "tokyo-inokashira"
+  }
+ ]
+}
