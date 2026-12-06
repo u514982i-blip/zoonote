@@ -590,7 +590,7 @@ function viewAlbum(zooId) {
       <div style="position:absolute;left:-8px;top:-18px;transform:rotate(-12deg)">${face('lion', 50)}</div>
       <div style="text-align:center;font-size:20px;font-weight:800">${esc(shortName(z))}のおもいで</div>
       <div class="polaroids">
-        ${photos.length ? photos.map((p, i) => `<div class="polaroid" style="transform:rotate(${[-3, 2, -1, 3, -2, 1][i % 6]}deg)"><span class="tape" style="background:${tapes[i % 4]};transform:rotate(${[-4, 5, -3, 4][i % 4]}deg)"></span><img src="${blobUrl(p.blob)}" alt="写真${i + 1}"></div>`).join('') : '<div class="empty-state">写真はまだありません</div>'}
+        ${photos.length ? photos.map((p, i) => `<div class="polaroid" style="transform:rotate(${[-3, 2, -1, 3, -2, 1][i % 6]}deg)"><span class="tape" style="background:${tapes[i % 4]};transform:rotate(${[-4, 5, -3, 4][i % 4]}deg)"></span><img src="${blobUrl(p.blob)}" alt="写真${i + 1}"></div>`).join('') : (r.photosPending ? '<div class="empty-state">写真を読み込んでいます…</div>' : '<div class="empty-state">写真はまだありません</div>')}
       </div>
       ${r.memo ? `<p style="margin:4px 8px 0;line-height:1.7">${esc(r.memo)}</p>` : ''}
       <div class="row" style="justify-content:flex-end;margin-top:8px">${stampHtml(zooId, 68)}</div>
@@ -600,7 +600,7 @@ function viewAlbum(zooId) {
       <a class="sub" style="color:#2F7A62;padding:8px" href="#/record/${encodeURIComponent(zooId)}">記録をなおす</a>
       <button class="sub" style="color:#9A4429;padding:8px;border:0;background:none" data-action="delete-record" data-id="${esc(zooId)}">記録を消す</button>
     </div>
-    ${r.synced ? '<div class="credit" style="text-align:center">ドライブに保存済み</div>' : api.enabled ? '<div class="credit" style="text-align:center">まだドライブに保存されていません（設定から送れます）</div>' : ''}
+    ${r.synced ? '<div class="credit" style="text-align:center">みんなの記録に保存済み</div>' : api.enabled ? '<div class="credit" style="text-align:center">まだ送れていません（つながると自動で送ります）</div>' : '<div class="credit" style="text-align:center">この端末だけの記録です（設定から家族とつなげられます）</div>'}
   </main>${nav('home')}`;
 }
 
@@ -647,26 +647,34 @@ function viewRally() {
 
 function viewSettings() {
   const unsynced = [...state.records.values()].filter(r => !r.synced).length;
+  const last = sync.last ? new Date(sync.last) : null;
+  const shared = IS_GAS || api.enabled;
+  const share = shared ? `<section class="card stack-lg">
+      <h3>みんなの記録（家族で共有）</h3>
+      <p class="muted" style="margin:0">記録と写真はGoogleドライブに保存され、つながっている端末・ブラウザ・タブで同じ記録が見られます。開いたときと1分ごとに自動で読み込みます。</p>
+      <div class="muted">記録：${state.records.size}園${unsynced ? ` · まだ送れていない記録：${unsynced}件` : ''}${last ? ` · 最終同期 ${last.getHours()}:${String(last.getMinutes()).padStart(2, '0')}` : ''}${sync.error ? `<br><span style="color:#C25A3A">同期できませんでした：${esc(sync.error)}</span>` : ''}</div>
+      <button class="btn block" data-action="sync-now">今すぐ同期する</button>
+      ${IS_GAS ? '' : `<button class="btn block ghost" data-action="invite">家族を招待する（リンクを送る）</button>
+      <p class="credit" style="margin:0">招待リンクを開いた人は、記録を見たり付けたりできます。家族など信頼できる人だけに送ってください。</p>`}
+    </section>` : `<section class="card stack">
+      <h3>みんなの記録（家族で共有）</h3>
+      <p class="muted" style="margin:0">いまの記録はこのブラウザの中だけにあります。家族から届いた<strong>招待リンク</strong>を開くと、同じ記録が見られるようになります。この端末の記録も、つながったときにみんなの記録へ送られます。</p>
+      <p class="credit" style="margin:0">ホーム画面に追加したアプリで使っているときは、リンクを長押しでコピーして、ここに貼り付けてください。</p>
+      <label class="field"><span>招待リンクを貼り付け</span><input id="join-input" class="input" type="url" autocomplete="off" placeholder="https://…#/join/…"></label>
+      <button class="btn block" data-action="join-paste">つなぐ</button>
+    </section>`;
   return `<main class="page top">
     <div class="row">${backBtn('#/home')}<h1 style="font-size:24px">設定</h1></div>
-    ${IS_GAS ? '<section class="card stack"><h3>ドライブ保存</h3><p class="muted" style="margin:0">記録と写真は、Googleドライブの「動物園アプリ」フォルダ内の「ズーノート写真」と、スプレッドシートの「きろく」タブに自動で保存されます。</p></section>' : `<section class="card stack-lg">
-      <h3>ドライブ保存（GAS）</h3>
-      <p class="muted" style="margin:0">GASのウェブアプリURLと、スクリプト プロパティに登録した API_KEY を入れると、記録と写真をGoogleドライブにも保存します。園のデータもスプレッドシートから読み込みます。</p>
-      <label class="field"><span>ウェブアプリURL</span><input id="api-url" class="input" type="url" placeholder="https://script.google.com/macros/s/…/exec" value="${esc(settings.apiUrl)}"></label>
-      <label class="field"><span>API_KEY</span><input id="api-key" class="input" type="password" autocomplete="off" value="${esc(settings.apiKey)}"></label>
-      <button class="btn block" data-action="save-settings">保存して園のデータを読み込む</button>
-    </section>`}
-    <section class="card stack-lg">
-      <h3>同期</h3>
-      <div class="muted">ドライブに未保存の記録：${unsynced}件</div>
-      <button class="btn block ghost" data-action="sync-all" ${unsynced && api.enabled ? '' : 'disabled'}>未保存の記録を送る</button>
-      <button class="btn block ghost" data-action="restore" ${api.enabled ? '' : 'disabled'}>ドライブから記録を復元する</button>
-    </section>
+    ${share}
     <section class="card stack">
       <h3>データ</h3>
       <div class="muted">園のデータ：${zoos().length}園（${esc(state.data?.version || '')}版）</div>
       <button class="btn block ghost" data-action="reload-data" ${settings.apiUrl || IS_GAS ? '' : 'disabled'}>園のデータを読み直す</button>
     </section>
+    ${IS_GAS ? '' : `<details class="card"><summary style="font-weight:800;cursor:pointer">詳しい設定（接続先）</summary><div class="stack-lg" style="margin-top:12px">
+      <label class="field"><span>ウェブアプリURL</span><input id="api-url" class="input" type="url" placeholder="https://script.google.com/macros/s/…/exec" value="${esc(settings.apiUrl)}"></label>
+      <label class="field"><span>合言葉（API_KEY）</span><input id="api-key" class="input" type="password" autocomplete="off" value="${esc(settings.apiKey)}"></label>
+      <button class="btn block ghost" data-action="save-settings">保存してつなぐ</button></div></details>`}
     <p class="credit">${MAP_CREDIT}。園の情報は各園の公式サイト・自治体資料・Wikipediaをもとにしています。写真はWikimedia Commonsの自由に使える写真で、撮影者とライセンスを各写真に表示しています。開園時間などは公式サイトで確認してください。</p>
   </main>`;
 }
@@ -772,6 +780,7 @@ document.addEventListener('click', async (ev) => {
     await db.remove(id);
     state.records.delete(id);
     if (api.enabled) api.remove(id).catch(() => {});
+    notifyTabs();
     toast('記録を消しました');
     location.hash = '#/home';
   }
@@ -781,11 +790,26 @@ document.addEventListener('click', async (ev) => {
     settings.apiKey = document.getElementById('api-key').value;
     toast('保存しました');
     await refreshData(true);
+    await fullSync({ silent: false });
     render();
   }
   if (a === 'reload-data') await refreshData(true);
   if (a === 'sync-all') await syncAll();
   if (a === 'restore') await restoreFromDrive();
+  if (a === 'join-paste') {
+    const v = (document.getElementById('join-input')?.value || '').trim();
+    const key = v.includes('#/join/') ? v.split('#/join/')[1] : v;
+    if (!key) { toast('招待リンクを貼り付けてください'); return; }
+    await joinWithKey(key);
+  }
+  if (a === 'sync-now') { toast('同期しています…'); await fullSync({ silent: false }); if (!sync.error) toast('同期しました'); render(); }
+  if (a === 'invite') {
+    const url = `${location.origin}${location.pathname}#/join/${encodeURIComponent(settings.apiKey)}`;
+    try {
+      if (navigator.share) await navigator.share({ title: 'ZOOLOG', text: 'ZOOLOGでいっしょに動物園の記録をつけよう。このリンクを開くと同じ記録が見られます。', url });
+      else { await navigator.clipboard.writeText(url); toast('招待リンクをコピーしました'); }
+    } catch (e) { if (e.name !== 'AbortError') { await navigator.clipboard?.writeText(url).catch(() => {}); toast('招待リンクをコピーしました'); } }
+  }
 });
 
 // 記録を消すときだけ確認する（ブラウザ標準の確認ではなく2回押し）
@@ -808,6 +832,8 @@ async function saveRecord() {
     memo: d.memo || '',
     photos: d.photos.map(p => ({ blob: p.blob, name: p.name || '' })),
     synced: false,
+    driveIds: prev?.driveIds,
+    serverUpdatedAt: prev?.serverUpdatedAt,
     createdAt: prev?.createdAt || new Date().toISOString(),
     updatedAt: new Date().toISOString(),
   };
@@ -815,7 +841,8 @@ async function saveRecord() {
   state.records.set(d.zooId, record);
   state.draft = null;
   location.hash = prev ? `#/album/${encodeURIComponent(d.zooId)}` : `#/stamp/${encodeURIComponent(d.zooId)}`;
-  if (api.enabled) syncRecord(record).then(ok => { if (ok) toast('ドライブにも保存しました'); });
+  notifyTabs();
+  if (api.enabled) fullSync().then(() => { if (state.records.get(d.zooId)?.synced) toast('みんなの記録に保存しました'); });
 }
 
 async function postApi(body) {
@@ -829,7 +856,7 @@ async function postApi(body) {
   return json;
 }
 
-async function syncRecord(record) {
+async function syncRecord(record, silent = false) {
   try {
     const photos = [];
     for (let i = 0; i < record.photos.length; i++) {
@@ -839,10 +866,11 @@ async function syncRecord(record) {
     if (!json.ok) throw new Error(json.error || 'error');
     record.synced = true;
     record.driveIds = json.photoIds;
+    record.serverUpdatedAt = undefined;  // 次の読み込みでサーバーの更新日時を覚え直す
     await db.put(record);
     return true;
   } catch (e) {
-    toast(`ドライブに保存できませんでした：${e.message}`);
+    if (!silent) toast(`ドライブに保存できませんでした：${e.message}`);
     return false;
   }
 }
@@ -853,6 +881,132 @@ async function syncAll() {
   for (const r of list) if (await syncRecord(r)) ok++;
   toast(`${ok}件をドライブに保存しました`);
   render();
+}
+
+// ---------------------------------------------------------------- みんなで同じ記録を見る（同期）
+// タブどうし：同じ端末の別タブに「記録が変わった」と知らせる
+const bc = 'BroadcastChannel' in window ? new BroadcastChannel('zoolog') : null;
+function notifyTabs() { bc?.postMessage('records'); }
+bc?.addEventListener('message', async (e) => {
+  if (e.data !== 'records') return;
+  await loadRecords();
+  if (!location.hash.startsWith('#/record')) render();
+});
+
+const splitIds = (v) => (Array.isArray(v) ? v : String(v || '').split(',')).map(s => String(s).trim()).filter(Boolean);
+const sameIds = (x, y) => splitIds(x).join(',') === splitIds(y).join(',');
+
+async function downloadPhotos(ids) {
+  const out = [];
+  for (const id of ids) {
+    try { const pr = await api.photo(id); if (pr.ok) out.push({ blob: base64ToBlob(pr.base64, pr.mime), name: pr.name }); } catch (e) { /* 次へ */ }
+  }
+  return out;
+}
+
+// 同じ園の記録が、この端末とほかの端末の両方にあるときは、写真とひとことを合わせる
+async function mergeFromServer(rec, sv) {
+  const ids = splitIds(sv.photoIds);
+  const theirs = await downloadPhotos(ids);
+  rec.photos = [...theirs, ...(rec.photos || [])];
+  const m1 = String(sv.memo || '').trim(), m2 = String(rec.memo || '').trim();
+  rec.memo = m1 && m2 && m1 !== m2 ? `${m1}\n${m2}` : (m2 || m1);
+  const d1 = String(sv.date || ''), d2 = String(rec.date || '');
+  rec.date = d1 && d2 ? (d1 < d2 ? d1 : d2) : (d2 || d1);
+  rec.mergedFrom = String(sv.updatedAt || '');  // 同じ内容を二重に合わせないように
+  await db.put(rec);
+}
+
+async function loadPendingPhotos(rec) {
+  rec.photos = await downloadPhotos(splitIds(rec.driveIds));
+  rec.photosPending = false;
+  await db.put(rec);
+  state.records.set(rec.zooId, rec);
+  notifyTabs();
+  if (!location.hash.startsWith('#/record')) render();
+}
+
+const sync = { running: null, last: 0, error: '' };
+async function fullSync({ silent = true } = {}) {
+  if (!api.enabled) return;
+  if (sync.running) return sync.running;
+  const job = async () => {
+    try {
+      const pull = async () => {
+        const json = await api.records();
+        if (!json.ok) throw new Error(json.error || 'error');
+        const rows = json.records.filter(r => r.zooId);
+        return { rows, byZoo: new Map(rows.map(r => [r.zooId, r])) };
+      };
+      let { rows, byZoo } = await pull();
+      let changed = false;
+
+      // 1) この端末だけにある記録・変更を送る
+      const dirty = [...state.records.values()].filter(r => !r.synced);
+      for (const rec of dirty) {
+        const sv = byZoo.get(rec.zooId);
+        const su = String(sv?.updatedAt || '');
+        if (sv && !sameIds(rec.driveIds, sv.photoIds) && su !== rec.serverUpdatedAt && su !== rec.mergedFrom) await mergeFromServer(rec, sv);
+        if (await syncRecord(rec, true)) changed = true;
+      }
+      if (dirty.length) ({ rows, byZoo } = await pull());
+
+      // 2) ほかの端末で付けた記録・直した記録を取り込む
+      const pending = [];
+      for (const sv of rows) {
+        const loc = state.records.get(sv.zooId);
+        const su = String(sv.updatedAt || '');
+        if (loc && !loc.synced) continue;
+        if (loc && loc.serverUpdatedAt === su) continue;
+        if (loc && sameIds(loc.driveIds, sv.photoIds) && loc.date === String(sv.date || '') && (loc.memo || '') === (sv.memo || '')) {
+          loc.serverUpdatedAt = su; await db.put(loc); continue;
+        }
+        const ids = splitIds(sv.photoIds);
+        const keep = loc && sameIds(loc.driveIds, ids) && loc.photos?.length ? loc.photos : null;
+        const rec = {
+          zooId: sv.zooId, date: String(sv.date || ''), memo: sv.memo || '', photos: keep || [],
+          driveIds: ids, synced: true, serverUpdatedAt: su, photosPending: !keep && ids.length > 0,
+          createdAt: loc?.createdAt || new Date().toISOString(), updatedAt: new Date().toISOString(),
+        };
+        await db.put(rec);
+        state.records.set(rec.zooId, rec);
+        if (rec.photosPending) pending.push(rec);
+        changed = true;
+      }
+
+      // 3) ほかの端末で消された記録を消す
+      for (const loc of [...state.records.values()]) {
+        if (loc.synced && loc.serverUpdatedAt !== undefined && !byZoo.has(loc.zooId)) {
+          await db.remove(loc.zooId); state.records.delete(loc.zooId); changed = true;
+        }
+      }
+      sync.last = Date.now(); sync.error = '';
+      if (changed) { notifyTabs(); if (!location.hash.startsWith('#/record')) render(); }
+      for (const rec of pending) await loadPendingPhotos(rec);
+    } catch (e) {
+      sync.error = e.message;
+      if (!silent) toast(`みんなの記録と同期できませんでした：${e.message}`);
+    } finally {
+      sync.running = null;
+    }
+  };
+  // 同じ端末のほかのタブと同時に同期しないように順番待ちする
+  sync.running = navigator.locks ? navigator.locks.request('zoolog-sync', job) : job();
+  return sync.running;
+}
+
+// 画面に戻ったとき・1分ごとに、ほかの人の記録を取り込む
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - sync.last > 15000) fullSync(); });
+setInterval(() => { if (document.visibilityState === 'visible') fullSync(); }, 60000);
+
+// 家族の招待リンク（#/join/合言葉）を開いたとき
+async function joinWithKey(key) {
+  settings.apiKey = decodeURIComponent(key);
+  history.replaceState(null, '', location.pathname + location.search + '#/home');
+  toast('みんなの記録につなぎました。読み込んでいます…');
+  render();
+  await fullSync({ silent: false });
+  if (!sync.error) toast(`みんなの記録：${state.records.size}園`);
 }
 
 async function restoreFromDrive(silent = false) {
@@ -948,12 +1102,16 @@ function roundRect(ctx, x, y, w, h, r) {
 
 // ---------------------------------------------------------------- 起動
 window.addEventListener('hashchange', () => {
+  const join = location.hash.match(/^#\/join\/(.+)$/);
+  if (join) { joinWithKey(join[1]); return; }
   if (!location.hash.startsWith('#/record')) state.draft = null;
   render();
 });
 
 (async function start() {
   if (!location.hash) location.hash = '#/home';
+  const join = location.hash.match(/^#\/join\/(.+)$/);
+  if (join) { settings.apiKey = decodeURIComponent(join[1]); history.replaceState(null, '', location.pathname + location.search + '#/home'); }
   await Promise.all([loadData(), loadRecords()]);
   render();
   if (IS_GAS) {
@@ -964,5 +1122,10 @@ window.addEventListener('hashchange', () => {
   } else if ('serviceWorker' in navigator && location.protocol === 'https:') {
     navigator.serviceWorker.register('sw.js').catch(() => {});
     navigator.serviceWorker.ready.then(() => setTimeout(prefetchPhotos, 2500));
+  }
+  if (!IS_GAS && api.enabled) {
+    if (join) toast('みんなの記録につなぎました。読み込んでいます…');
+    await fullSync({ silent: !join });
+    if (join && !sync.error) toast(`みんなの記録：${state.records.size}園`);
   }
 })();

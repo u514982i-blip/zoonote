@@ -1,8 +1,8 @@
 // 電波が弱い園内でも開けるように、アプリ本体を端末に保存しておく
-const CACHE = 'zoolog-v8';
+const CACHE = 'zoolog-v9';
 const IMG_CACHE = 'zoolog-img-v1';
 const FILES = [
-  './', 'index.html', 'styles.css?v=8', 'app.js?v=8', 'app.js', 'styles.css', 'db.js', 'illust.js', 'map.js', 'map-data.js',
+  './', 'index.html', 'styles.css?v=9', 'app.js?v=9', 'app.js', 'styles.css', 'db.js', 'illust.js', 'map.js', 'map-data.js',
   'data/zoos.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-180.png', 'icons/favicon-48.png',
 ];
 
