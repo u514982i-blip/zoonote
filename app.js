@@ -894,6 +894,9 @@ bc?.addEventListener('message', async (e) => {
 });
 
 const splitIds = (v) => (Array.isArray(v) ? v : String(v || '').split(',')).map(s => String(s).trim()).filter(Boolean);
+// サーバーの記録の「版」：保存のたびに写真のファイルIDが変わるので、ID・日付・ひとことで見分ける
+const memoOf = (sv) => String(sv?.memo ?? sv?.text ?? '');
+const svRev = (sv) => (sv ? [splitIds(sv.photoIds).join(','), String(sv.date || ''), memoOf(sv)].join('|') : '');
 const sameIds = (x, y) => splitIds(x).join(',') === splitIds(y).join(',');
 
 async function downloadPhotos(ids) {
@@ -909,11 +912,11 @@ async function mergeFromServer(rec, sv) {
   const ids = splitIds(sv.photoIds);
   const theirs = await downloadPhotos(ids);
   rec.photos = [...theirs, ...(rec.photos || [])];
-  const m1 = String(sv.memo || '').trim(), m2 = String(rec.memo || '').trim();
+  const m1 = memoOf(sv).trim(), m2 = String(rec.memo || '').trim();
   rec.memo = m1 && m2 && m1 !== m2 ? `${m1}\n${m2}` : (m2 || m1);
   const d1 = String(sv.date || ''), d2 = String(rec.date || '');
   rec.date = d1 && d2 ? (d1 < d2 ? d1 : d2) : (d2 || d1);
-  rec.mergedFrom = String(sv.updatedAt || '');  // 同じ内容を二重に合わせないように
+  rec.mergedFrom = svRev(sv);  // 同じ内容を二重に合わせないように
   await db.put(rec);
 }
 
@@ -945,7 +948,7 @@ async function fullSync({ silent = true } = {}) {
       const dirty = [...state.records.values()].filter(r => !r.synced);
       for (const rec of dirty) {
         const sv = byZoo.get(rec.zooId);
-        const su = String(sv?.updatedAt || '');
+        const su = svRev(sv);
         if (sv && !sameIds(rec.driveIds, sv.photoIds) && su !== rec.serverUpdatedAt && su !== rec.mergedFrom) await mergeFromServer(rec, sv);
         if (await syncRecord(rec, true)) changed = true;
       }
@@ -955,16 +958,16 @@ async function fullSync({ silent = true } = {}) {
       const pending = [];
       for (const sv of rows) {
         const loc = state.records.get(sv.zooId);
-        const su = String(sv.updatedAt || '');
+        const su = svRev(sv);
         if (loc && !loc.synced) continue;
         if (loc && loc.serverUpdatedAt === su) continue;
-        if (loc && sameIds(loc.driveIds, sv.photoIds) && loc.date === String(sv.date || '') && (loc.memo || '') === (sv.memo || '')) {
+        if (loc && sameIds(loc.driveIds, sv.photoIds) && loc.date === String(sv.date || '') && (loc.memo || '') === memoOf(sv)) {
           loc.serverUpdatedAt = su; await db.put(loc); continue;
         }
         const ids = splitIds(sv.photoIds);
         const keep = loc && sameIds(loc.driveIds, ids) && loc.photos?.length ? loc.photos : null;
         const rec = {
-          zooId: sv.zooId, date: String(sv.date || ''), memo: sv.memo || '', photos: keep || [],
+          zooId: sv.zooId, date: String(sv.date || ''), memo: memoOf(sv), photos: keep || [],
           driveIds: ids, synced: true, serverUpdatedAt: su, photosPending: !keep && ids.length > 0,
           createdAt: loc?.createdAt || new Date().toISOString(), updatedAt: new Date().toISOString(),
         };
