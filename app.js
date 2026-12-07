@@ -18,7 +18,8 @@ const settings = {
   // デプロイ済みの保存係のURL（設定画面で変えられる）。API_KEY はここには書かない
   get apiUrl() { return localStorage.getItem('zn-api-url') || 'https://script.google.com/macros/s/AKfycbxQKmzRkd1f7aFEWSgWIH3FIYSjo9fmD9oBn0-a0gYU6v2ZDtSQgWj76Hv6EZMGSu2nCw/exec'; },
   set apiUrl(v) { localStorage.setItem('zn-api-url', v.trim()); },
-  get apiKey() { return localStorage.getItem('zn-api-key') || ''; },
+  // 家族2人だけで使うので、どの端末でも最初から「みんなの記録」につながる合言葉を入れておく
+  get apiKey() { return localStorage.getItem('zn-api-key') || 'zoolog-family'; },
   set apiKey(v) { localStorage.setItem('zn-api-key', v.trim()); },
 };
 const urlCache = new WeakMap();
@@ -651,11 +652,10 @@ function viewSettings() {
   const shared = IS_GAS || api.enabled;
   const share = shared ? `<section class="card stack-lg">
       <h3>みんなの記録（家族で共有）</h3>
-      <p class="muted" style="margin:0">記録と写真はGoogleドライブに保存され、つながっている端末・ブラウザ・タブで同じ記録が見られます。開いたときと1分ごとに自動で読み込みます。</p>
+      <p class="muted" style="margin:0">記録と写真はGoogleドライブに保存され、どの端末・ブラウザ・タブで開いても同じ記録が見られます。開いたときと1分ごとに自動で読み込みます。</p>
       <div class="muted">記録：${state.records.size}園${unsynced ? ` · まだ送れていない記録：${unsynced}件` : ''}${last ? ` · 最終同期 ${last.getHours()}:${String(last.getMinutes()).padStart(2, '0')}` : ''}${sync.error ? `<br><span style="color:#C25A3A">同期できませんでした：${esc(sync.error)}</span>` : ''}</div>
       <button class="btn block" data-action="sync-now">今すぐ同期する</button>
-      ${IS_GAS ? '' : `<button class="btn block ghost" data-action="invite">家族を招待する（リンクを送る）</button>
-      <p class="credit" style="margin:0">招待リンクを開いた人は、記録を見たり付けたりできます。家族など信頼できる人だけに送ってください。</p>`}
+
     </section>` : `<section class="card stack">
       <h3>みんなの記録（家族で共有）</h3>
       <p class="muted" style="margin:0">いまの記録はこのブラウザの中だけにあります。家族から届いた<strong>招待リンク</strong>を開くと、同じ記録が見られるようになります。この端末の記録も、つながったときにみんなの記録へ送られます。</p>
